@@ -1,10 +1,11 @@
 {
- "generated": "2026-12-04T16:57:23.499220+00:00",
+ "generated": "2026-12-04T23:39:10.060012+00:00",
  "count": 95,
  "sources": [
   "123Telugu.com",
   "Cinema Express",
   "DT Next",
+  "Dailyhunt",
   "EkSukoon",
   "Filmibeat",
   "Filmibeat Tamil",
@@ -16,35 +17,36 @@
   "India TV News",
   "India Today",
   "Indian Broadcasting World",
+  "Kerala TV",
   "Koimoi",
   "M9.news",
   "MensXP",
   "Moneycontrol.com",
-  "Movie Crow",
   "NDTV",
   "NDTV Profit",
   "News Today",
   "News18",
   "Newswav",
   "Oneindia",
-  "Only Kollywood",
-  "Pinkvilla",
   "Ratopati",
-  "Telugu360",
+  "Telangana Today",
+  "Telugu Bullet",
   "The Economic Times",
   "The Hindu",
   "The Hollywood Reporter India",
   "The Times of India",
   "The Week",
   "Times of India",
+  "UrduPoint",
   "Varnam Malaysia",
   "Vi",
   "YouTube",
   "Zoom TV",
-  "https://www.cinemaspeak.in/"
+  "https://www.cinemaspeak.in/",
+  "iDiva"
  ],
  "images": {
-  "total": 36,
+  "total": 32,
   "scraped": 24
  },
  "feeds": [
@@ -54,7 +56,7 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.19
+   "seconds": 0.14
   },
   {
    "name": "News18",
@@ -62,23 +64,23 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.26
+   "seconds": 0.14
   },
   {
    "name": "Cinema Express",
    "url": "https://www.cinemaexpress.com/feed",
-   "items": 1,
+   "items": 0,
    "ok": true,
    "error": null,
-   "seconds": 0.21
+   "seconds": 0.22
   },
   {
    "name": "Hindustan Times",
    "url": "https://www.hindustantimes.com/feeds/rss/entertainment/tamil-cinema/rssfeed.xml",
-   "items": 5,
+   "items": 4,
    "ok": true,
    "error": null,
-   "seconds": 0.16
+   "seconds": 0.38
   },
   {
    "name": "Indian Express",
@@ -86,7 +88,7 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.05
+   "seconds": 0.08
   },
   {
    "name": "The Hindu",
@@ -94,7 +96,7 @@
    "items": 2,
    "ok": true,
    "error": null,
-   "seconds": 0.38
+   "seconds": 0.32
   },
   {
    "name": "Filmibeat Tamil",
@@ -102,23 +104,23 @@
    "items": 24,
    "ok": true,
    "error": null,
-   "seconds": 0.33
+   "seconds": 0.12
   },
   {
    "name": "DT Next",
    "url": "https://www.dtnext.in/feed",
-   "items": 1,
+   "items": 0,
    "ok": true,
    "error": null,
-   "seconds": 0.29
+   "seconds": 0.46
   },
   {
    "name": "Times of India",
    "url": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
-   "items": 3,
+   "items": 2,
    "ok": true,
    "error": null,
-   "seconds": 0.61
+   "seconds": 0.14
   },
   {
    "name": "Google News",
@@ -126,7 +128,7 @@
    "items": 12,
    "ok": true,
    "error": null,
-   "seconds": 0.38
+   "seconds": 0.49
   },
   {
    "name": "Google News",
@@ -134,7 +136,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.33
+   "seconds": 0.49
   },
   {
    "name": "Google News",
@@ -142,7 +144,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "name": "Google News",
@@ -150,7 +152,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.47
+   "seconds": 0.53
   },
   {
    "name": "Google News",
@@ -158,15 +160,15 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.44
+   "seconds": 0.45
   },
   {
    "name": "Google News",
    "url": "https://news.google.com/rss/search?q=%22tamil%22+(teaser+OR+trailer+OR+%22first+look%22+OR+%22title+announcement%22)+film+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "items": 6,
+   "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.33
+   "seconds": 0.49
   },
   {
    "name": "Google News",
@@ -174,20 +176,24 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.39
+   "seconds": 0.51
   }
  ],
  "trending": [
   {
    "term": "Scene",
-   "count": 12
+   "count": 13
   },
   {
    "term": "Review",
    "count": 10
   },
   {
-   "term": "Suriya",
+   "term": "Mookuthi Amman",
+   "count": 7
+  },
+  {
+   "term": "Suriya's",
    "count": 7
   },
   {
@@ -195,19 +201,7 @@
    "count": 6
   },
   {
-   "term": "Suriya's",
-   "count": 6
-  },
-  {
-   "term": "Mookuthi Amman",
-   "count": 5
-  },
-  {
-   "term": "Gladiators",
-   "count": 5
-  },
-  {
-   "term": "Pongal",
+   "term": "Netflix",
    "count": 5
   },
   {
@@ -219,29 +213,47 @@
    "count": 4
   },
   {
-   "term": "Ajith Kumar's",
+   "term": "Gladiators",
    "count": 4
   },
   {
-   "term": "Mysskin",
-   "count": 4
-  },
-  {
-   "term": "Netflix",
+   "term": "Pongal",
    "count": 4
   },
   {
    "term": "Box Office Collection",
    "count": 3
+  },
+  {
+   "term": "Rajan Vagaiyaraa",
+   "count": 3
+  },
+  {
+   "term": "Allu Arjun",
+   "count": 3
+  },
+  {
+   "term": "Releases This Week",
+   "count": 2
   }
  ],
  "articles": [
   {
+   "title": "Tamil OTT Releases This Week : Mookuthi Amman 2 on JioHotstar, Suriya’s Scene on Netflix",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KV3BlbGVuRlNGaGIzWGZMMmlFRktTMi1seEltOG5UR2tWMWd2UjA2Z2JiR2FVSFp6SDBpNzBWZnFQYnFzNHN1czgyNmpaUDRsdkV1WW5YcmxaMEZDVFp6YlhIX1VsUTY3V0g2SkVWc3g2aHlpNU1MbNIBfkFVX3lxTE45c0NaajJYYnEwWndNZVVZNnZYbzRBYUhXdE5RdUk4cERRUzdEYUpWaVlxOW9ydTdFQU1hNWlvcWV4aGkyREhuSFIxaHR4RTNmSVh2N2NOOGpfVDU4ZGNVZndaRXBqZkZtZVR6ZnF0VDZvQXIxZnhhS1U3dDZpdw?oc=5",
+   "source": "Kerala TV",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-04T17:46:30+00:00",
+   "ts": 1796406390.0,
+   "category": "ott"
+  },
+  {
    "title": "Lokesh Kanagaraj provides update on Allu Arjun film",
-   "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/04/lokesh-kanagaraj-provides-update-on-allu-arjun-film",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWo3YU1YUXpGRmw0ODBURUNlV2pySEFUQU9PSXo2TldvRWRJeWplQUlVa0hYb0h5RU9DYnRaS1F0Y1hjWDg2ZmxmRHFhaUVrSkNxTlFCS05HS0w5Uml2TzRVLUUyRDBaQ1NsMTRtbE9TZkxnOFV2YXJlU0h6MEdKSzF5ZURxX0FvWUlLZ2Q5T09COFgtcjNhQS02QzVKRm1FczltM254MFHSAbYBQVVfeXFMT1Z0Zi04WEx2cTdKXy1waERNdk5xeWVtSTYtY1lNR0gtS2g5bWlHZWVjTUJhSDkwTEt1d3FrUG1wck5EaC1Eek5VMHBtV3otZlh6WmRKUUlYVlQ2YmhuUDg3RGk5bGtWRVNaN09yMEk1T0NETjVpZEdRVHpINlg0YUlnUzRVQ010WDlMc2pTVHFnc0lKdVV5TjVsZVZId2luSG1ZaHA1LThQNGNtWUV0NHBOXzNxQlE?oc=5",
    "source": "Cinema Express",
-   "summary": "Director Lokesh Kanagaraj has provided an update about his upcoming film, which will be headlined by Allu Arjun. The upcoming film will be Allu Arjun's 23rd as a lead. During a recent interaction, director Lokesh said that the upcoming film, which is tentatively titled AA23 , is…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-10-12/18qz9jip/LK-Aa.jpg",
+   "summary": "",
+   "image": "",
    "published": "2026-12-04T16:13:13+00:00",
    "ts": 1796400793.0,
    "category": "buzz"
@@ -275,16 +287,6 @@
    "published": "2026-12-04T15:26:00+00:00",
    "ts": 1796397960.0,
    "category": "box-office"
-  },
-  {
-   "title": "Train Twitter Review: 9 Tweets to read before watching Vijay Sethupathi’s actioner with Mysskin",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVnlJTUZKZlNkb0J2RVU3TXRfU1ZpM2ZYalgtQ0FXUmgteEdoa3UzOURiaGZsRDJrMzZPcDJ6WTY4MGpXQ0hFMTUyYms1cWxLQlZXMXBVWlRvYlNtY3BfSEtSTXNySkRiZUkxRXRvNEpCTVU0aVZadWk4OVhGd1NxMDRSWWFmMXdjTGE4cTJ1eTEwMjJ5SzcxRk9tdmxIWHlRTkY1SGhGWjhnZjM0U24wcnAtRWVJMFpOemZ6anRYa1dPWHBvZTBHSE5HUGlhNEU2SXFCOUVvVWRDdG1XMHRmRdIB5gFBVV95cUxPOGxmQlJIeXdjN0NUTG9JTVZfMkp6aXpjWUxVTjc1VVBFdy15U1pXNXk3TmFWM3UwYTdDQWZhUy1EN042Y0cwUGRNZ3d3TjZqQ2ZsdlFabGRBbXROaUphUGg2eHhJcHZKWEZueTRUYVg0YkJjRTlnU1dNZExJSm11aVJzamxVQlpQQ2RTN0tVeG8zTkxJSklYVVNMQU1rWGpmS0FYZlVTLUY0QnUzRzZXSjlpUlk0VDc3RXlXbXBJc2hkeDVoN2l4V2czbTVmZHBwd3c0b0VDbkVtSFBaMnNFcURtMXJFQQ?oc=5",
-   "source": "Pinkvilla",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-04T15:23:19+00:00",
-   "ts": 1796397799.0,
-   "category": "reviews"
   },
   {
    "title": "OTT Releases This Week Tamil (இந்த வாரம் தமிழ் OTT வெளியீல்கள்) – 5th Dec to 11th Dec",
@@ -347,16 +349,6 @@
    "category": "ott"
   },
   {
-   "title": "Train movie review: Mysskin’s film begins on an intriguing note but loses steam midway",
-   "url": "https://www.dtnext.in/entertainment/cinema/train-movie-review-mysskins-film-begins-on-an-intriguing-note-but-loses-steam-midway-2",
-   "source": "DT Next",
-   "summary": "CHENNAI: Director Mysskin returns to the director’s chair after six years with Train, starring Vijay Sethupathi. Set almost entirely inside a moving train, the film attempts to weave a murder mystery around an ensemble of unusual characters while exploring human greed. The film…",
-   "image": "https://media.assettype.com/dt-next/2026-12-04/qenw9mcv/Untitled-Design-3.png",
-   "published": "2026-12-04T13:34:01+00:00",
-   "ts": 1796391241.0,
-   "category": "reviews"
-  },
-  {
    "title": "Allu Arjun's AA23 to go on floors in March 2027, Lokesh Kanagaraj shares filming update",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdUJnaml5NWp3cFZuMXZQRHVCQzNQazZYbmNhWi1RVlljUExvT1U5UVk2X05ETm5hUTFLWGhvQ09YLWdRUHJNek1vcTBSc3lWdEdCMTAyZWtPN1A3RWRic3RxTUJydEZFMHVkT1BtRTM1TGNEa1dDNDlUMWVNR2dpaVhtMWRUWUZaRks3dzRLRzNPY2VfYlNKUEstbVZiOXZOaFBXSXFQbXRvRm9lOXZhcVhQY0Zab05QV0JzUTFqRENEbkFBLUZSZlg4MDZldDBFUk01UUxRRGhMVnp1dzBVb0N3SE1KaExtU1dB0gHrAUFVX3lxTE51QmdqaXk1andwVm4xdlBEdUJDM1BrNlhuY2FaLVFWWWNQTG9PVTlRWTZfTkRObmFRMUtYaG9DT1gtZ1FQck16TW9xMFJzeVZ0R0IxMDJla083UDdFZGJzdHFNQnJ0RkUwdWRPUG1FMzVMY0RrV0M0OVQxZU1HZ2lpWG0xZFRZRlpGSzd3NEtHM09jZV9iU0pQSy1tVmI5dk5oUFdJcVBtdG9Gb2U5dmFxWFBjRlpvTlBXQnNRMWpEQ0RuQUEtRlJmWDgwNmV0MEVSTTVRTFFEaExWenV3MFVvQ3dITUpoTG1TV0E?oc=5",
    "source": "Moneycontrol.com",
@@ -365,16 +357,6 @@
    "published": "2026-12-04T13:06:56+00:00",
    "ts": 1796389616.0,
    "category": "casting"
-  },
-  {
-   "title": "Train Box Office Collection Day 1: Vijay Sethupathi, Shruti Haasan Starrer Opens At Rs 1.11 Crore",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT3h4dlN2Z3o4d0xkRjF0LTU2UHpjdDg3Wnp0eVZ3VmVPNXVZUlZyYVBQOS0xSWoxNHBwUzNBX2tTN0lfQnQ4MVhLSmNKREtpR2F5QzFfRHNEdjl0NzNNbnl5WE9FSXNfM0RSQTFkd1pPQmZ6ZlZpYzc2aHhQU215T2c4YzZEcTJPbDNqV1ZIUFgtU0xnbWFjRzBHdE9MOWVQWmExelZEc0N1YVVmOURIZHJnRGZsOWlJbS1rYV9KYjJxQVV6aHFUOVA0UnhOalJVLTEwR2FlWTd2NHJhaHc?oc=5",
-   "source": "NDTV Profit",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-04T12:54:54+00:00",
-   "ts": 1796388894.0,
-   "category": "box-office"
   },
   {
    "title": "Hello Kadhal Review: ஹலோ காதல் விமர்சனம்.. ஜாலி ஆர்யா.. 2 ஹீரோயினுடன் ரொமான்ஸ் எப்படி?",
@@ -457,6 +439,16 @@
    "category": "buzz"
   },
   {
+   "title": "Train Audience Reactions: Vijay Sethupathi’s Film Gets Praise For Twists, But Suspense Divides Viewers",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd0Qta1Z2SHhGRVFPanozTmtweFJXYndtbnJJUWR0SHJxSnpKSnNJU3lUSE83c0JBVlZMOU85ZURsbTczRWowWmc2WTQ0SFJZRFVVMWNBZzNXdkg2MzMtZTFWekU4VUlGVlQwaDJtcGNIamJvQXpYMENxUjR2bTcweTlIS0JndVJseFNtSTgxenF2WFFIX1FTMEgxVnY4aGxrLTNTMHE3NkdfejlMVGlhaTMzdUlOOTQtSDVJT0FQaDVzTUNwTGJ3M25zUDRUUE91QU9BQVN4aFVUSWwzOXVSaTZ4N3hLNEtk0gHuAUFVX3lxTE1hVERHSlZlSXhMQUEwS1F2UG0xOUZyRU5nMk9tZTY4TlZ3QW9yMnk5WklvdGxlaE4td3FTYUNXTlB0V0hfRzlsZzBUeTk1QWlhUXREczZzTlM2V19hSkZ5REc1ck1aVGRKV1JVaXFIdzBORWNMZkExd2Z4MDJQU01xUVplYWI3ZWlhZ3JGV3RFME8zM25qYjRWQXNDcG45TjZ5QTVGSnpMQ2g0RGtnb2FybVNJOE1meUVKN244Sno5dEJaZElGVDNSTzRESWM2bERlZmNGX1FaQXNsYUxVb3Fyc1Q5WGZSZmNKaWg2eGc?oc=5",
+   "source": "iDiva",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-04T11:31:47+00:00",
+   "ts": 1796383907.0,
+   "category": "buzz"
+  },
+  {
    "title": "'Gladiators': Ajith Kumar's Racing Documentary Set For Pongal 2027 Arrival",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVl9mbFBYSWZzVmN6S3Q0VGdKY1RwUlRNS0xTY2R2MzNYaVpRYkdURzR1YVg0VWRkWkVjTmdLWl9HUHdEX3pFeDFtUWFnOEJnMWM0T0xzeUw2Nk1reWdCTVJhZXlpT2YyZHZMVFpsVi1waVRyeVp0di16T3lWRFVZZExfdmp1bHRVbC1tM3hPOVRaQ1Q3dGFXdFBFZzhoNzlIcXNpa3F1anBkcTVKRmVMbjJwV3hLdFZlNFFBYXBESGdCMUtM0gHSAUFVX3lxTE11cHl3b3Ftc21rWFRmelFNZDRCZE0wdjRYYWNkX3Jpd1FMa2Q0Ukx0X2N5Y2U4NnJBUk1YZlFRS1FyekVKRlBwa2UzZC1uYzJEcG80eXkwT3B1dEMwa19tMUI2MG9zMzNVYTFFYUt0cjAwNVRXN1pBOFNwbHBoYXZyRTFGSkNhMWhYWXlqUTl0OUpxWW10clJyMGFLRGdGaktnR3BDbGR3ZV9nb0NEV2U1MS1tdzdCVmpyejJKLUNKM2FrbnpPRWg2VHNRN25rSWdvQQ?oc=5",
    "source": "The Hollywood Reporter India",
@@ -502,8 +494,8 @@
    "source": "Ratopati",
    "summary": "",
    "image": "",
-   "published": "2026-12-04T10:58:58+00:00",
-   "ts": 1796381938.0,
+   "published": "2026-12-04T11:00:37+00:00",
+   "ts": 1796382037.0,
    "category": "buzz"
   },
   {
@@ -537,16 +529,6 @@
    "category": "buzz"
   },
   {
-   "title": "Lokesh Kanagaraj Taking Up One More Lead Role",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JQXlLRG5OZTVrQUU2OUYxU0VPXzRuSkVEQ0NBdU0yNE1MMWQ3eld1RGIxV3NBS3VNYkpFZWpTSUpDQU1mdlByV3R6LXdZaFdzSGFMYnM1UlpXcVJrVXE1VmV4SlRuOHpvWW1feTZjTDBaQ0FJR0N0VHdLWEs?oc=5",
-   "source": "Telugu360",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-04T09:51:20+00:00",
-   "ts": 1796377880.0,
-   "category": "buzz"
-  },
-  {
    "title": "Makkal Kaavalan Public Review - மக்கள் காவலன் பப்ளிக் விமர்சனம்.. மணிகண்டனுக்கு ஹிட் கிடைத்ததா?",
    "url": "https://tamil.filmibeat.com/reviews/makkal-kaavalan-public-review-manikandans-film-gets-positive-response-187917.html",
    "source": "Filmibeat Tamil",
@@ -565,6 +547,16 @@
    "published": "2026-12-04T09:26:33+00:00",
    "ts": 1796376393.0,
    "category": "reviews"
+  },
+  {
+   "title": "‘Aasa Athaan’ first single from Vijay Sethupathi’s ‘Pocket Novel’ released",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUxfRzc4c1poMDBZMGhEMGYyWndPWlplLU0yRjlDOFB0eG82dS1NTXRIb1hyakNSOU0wNHUzN1U5Mkgwb1Fha0NUOEJTVExEdFl6RUxONjhLcTNWLXFZSHBSSTZIVWw5Mmt4Z1ZHeks4bm5vSlhQT3BTWXMzazJvR09YTm05ZWlTT3hfWDZPWTZvaVZGVGNOVWV1S0JPckduWHphVVE3OVk3Zw?oc=5",
+   "source": "News Today",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-04T09:20:39+00:00",
+   "ts": 1796376039.0,
+   "category": "music"
   },
   {
    "title": "முகமூடியில் பிரான்ஸ் தப்பும் ஸ்ரேயா.. இறந்துபோனவரின் பெயரில் டிக்கெட்.. கார்த்திகை தீபம் திருப்பம்!",
@@ -587,16 +579,6 @@
    "category": "reviews"
   },
   {
-   "title": "Ajith Kumar's docufilm 'Gladiators' to hit screens for Pongal next year",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX0twdXZNWElROWx4MnFndWt3WGd3SmdjdlJ4bGU3TzlQSGowTzR0QnRFYldQYm5wSTl1ZjA3aGRUdnIwTDBXSDA2VFJjLUJqeU1qOGF0T296dXRsanJyZkJRWmU5ek1oQlU1TkZTaDFOd1gxRlMzaVlfUGIxMWJ0UWJ0NDQ1YmhLRlpYbjl6Q1BWdmZndEZnallZdWtoMlktZnp4LWw3QVFpUGx6R3R0OdIBvgFBVV95cUxPRS13bEZxVjRvTjg1QTc0QmRmN1REWXNMMmhfM1RDd3p0QmtNTEl2ZERBSFhNcXpxdnlTX21obHBZdjZwbWtGQmw2cWpmYUJKc09RbU5FRWhsSnlhRVJLR2xycDN5Zm9jelRibDVSb0gxLUE1LVNOT083YlZ1THZOOGhyV3I4VzViVHhIbkxWdng2RWtiaVF1QS14SWpnTlpEcVU0a3M5QkEzT2oteEd2ZFVFbkJwUjEtT0RZRVlR?oc=5",
-   "source": "DT Next",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-04T09:03:34+00:00",
-   "ts": 1796375014.0,
-   "category": "buzz"
-  },
-  {
    "title": "Gladiators release date out: Ajith Kumar's racing documentary by AL Vijay to hit screens on Pongal 2027",
    "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/gladiators-release-date-out-ajith-kumar-racing-documentary-by-al-vijay-to-hit-screens-for-pongal-2027-101796371622320.html",
    "source": "Hindustan Times",
@@ -607,14 +589,14 @@
    "category": "trailers"
   },
   {
-   "title": "Ajith Kumar's racing documentary 'Gladiators' locks Pongal 2027 release",
-   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/ajith-kumars-gladiators-locks-pongal-2027-release-racing-documentary-to-hit-theatres-worldwide/articleshow/136446490.cms",
-   "source": "Times of India",
-   "summary": "Ajith Kumar is set to unveil his passion for motorsports through an exciting documentary named 'Gladiators'. This film, directed by Vijay, will chronicle his journey as a professional racer, showcasing exhilarating moments on international circuits along with insights into his…",
-   "image": "https://static.toiimg.com/photo/msid-136446561,imgsize-242985.cms",
-   "published": "2026-12-04T08:36:30+00:00",
-   "ts": 1796373390.0,
-   "category": "reviews"
+   "title": "Scene OTT Release: Suriya’s Rs. 302 Crore Grosser Now Streaming on Netflix",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT2YtZndVQS1Cb285b2J4NWtUNHFDVHBMZUdRVmVyLVZYckdRcE1uU09YekNVVkdtcHNYYjBhUExqM05mUVhBMWxObGZzanhBdk5RVGxzYXlYOVpYdEJMa0I5Sl9WXzhBRDAxeVA0enAwTk9OQlpZd3RCV2tnYjhNaGZVVHpiQnNUcGUxTE8yYUVhY0xwSUh0ZU5ucUtGdw?oc=5",
+   "source": "Telugu Bullet",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-04T08:42:46+00:00",
+   "ts": 1796373766.0,
+   "category": "box-office"
   },
   {
    "title": "Ajith Kumar's 'Gladiators' locks Pongal 2027 release; racing documentary to hit theatres worldwide",
@@ -627,6 +609,16 @@
    "category": "buzz"
   },
   {
+   "title": "Train Twitter Review: Vijay Sethupathi's performance, intriguing climax win praise, netizens call...",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRG1FakRqZFhzVURWZVhlaHA4VFJYWXZMMVVyeTh3YjZ6UEctQW5aMklZWXYwZTVYSjNVMloyeW9odENLUkl4dHNoLUlrSVdTU3lXUUlBRnA5dGJFd2cxbXRYY1JrTjVnYVRsdnNfY2FXREVNM2JBajhJUHRXRVpSYlR2QlBzMkdubWVHaG1FNUhpcFBWWldRMVQ5M3ZIdWROX0xScnVmNW5zLWVTTkZHQUpaU2IwM3VPUDRHVmg1QjJJd0xXbU9EZmtCTGhGdjZIS25fa0hxOUtMY3FhYmU4SGNEZlBxOGNNaXVJbi1jZU9rWGVwMkVuN2U4UHRvY3FOSDYya2Y5X1NMOFNjaUZHcG41czY2aElm0gGYAkFVX3lxTE9EbUVqRGpkWHNVRFZlWGVocDhUUlhZdkwxVXJ5OHdiNnpQRy1BbloySVlZdjBlNVhKM1UyWjJ5b2h0Q0tSSXh0c2gtSWtJV1NTeVdRSUFGcDl0YkV3ZzFtdFhjUmtONWdhVGx2c19jYVdERU0zYkFqOElQdFdFWlJiVHZCUHMyR25tZUdobUU1SGlwUFZaV1ExVDkzdkh1ZE5fTFJydWY1bnMtZVNORkdBSlpTYjAzdU9QNEdWaDVCMkl3TFdtT0Rma0JMaEZ2NkhLbl9rSHE5S0xjcWFiZThIY0RmUHE4Y01pdUluLWNlT2tYZXAyRW43ZThQdG9jcU5INjJrZjlfU0w4U2NpRkdwbjVzNjZoSWY?oc=5",
+   "source": "Moneycontrol.com",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-04T08:34:47+00:00",
+   "ts": 1796373287.0,
+   "category": "reviews"
+  },
+  {
    "title": "Train Public Review - ட்ரெய்ன் பப்ளிக் விமர்சனம்.. படம் பார்த்தவர்கள் சொல்வது இதுதான்!",
    "url": "https://tamil.filmibeat.com/reviews/train-public-review-vijay-sethupathis-film-gets-positive-response-mysskin-impresses-187911.html",
    "source": "Filmibeat Tamil",
@@ -635,6 +627,16 @@
    "published": "2026-12-04T08:00:01+00:00",
    "ts": 1796371201.0,
    "category": "reviews"
+  },
+  {
+   "title": "Ajith Kumar’s docufilm ‘Gladiators’ to hit screens for Pongal next year",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1huQWNlQ0IzaWtFVXBfNE5fWmlsRnpYbXFQMUxOU3RyYjZIOXl1czQ2OHFfVU9SNlRneGF0Y1VEUm1kRHQ2RGVMQ19BWE1NR1c2M3F4cUd1VGRKLUNkOXJCQ1lpQUJoOUVpYUtIRjF0VmFTcG5GdEVGT0E3U2NmYnRyaVNHeFFycTRLNlc3SWRWWjlhVnBjMlJ4cUg?oc=5",
+   "source": "Telangana Today",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-04T07:40:26+00:00",
+   "ts": 1796370026.0,
+   "category": "buzz"
   },
   {
    "title": "Rajinikanth to play full-fledged villain in Karthik Subbaraj’s Madurai-based film",
@@ -737,6 +739,16 @@
    "category": "buzz"
   },
   {
+   "title": "Cheran, RK Selvamani clash at Tamil Film Directors' Association meeting; story registration row sparks he",
+   "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQSV90dzJEWW92VkROZGRnUi1BUHZZWXFiTkJ3UnVWbUxDbmRUVHFzbWk4cWdORnE4ZXI4NUtQUUMzSEFMdU5wYTAzMDBsZnVENXJhbmllQmhQajNoNkVHSEc5NmtXaHpfZTQ4cV9FNGlkMWprS0dXNmJHU0xvZjhHbXNZV2IxTmM5SjYxbGpRUE1WSWNVc3lLT0hqclIyTDNFN2ZPeFFIRVY3T3Y4MGJfMDVQTi1abkhBdGZCejhxWVFQeGlWeWtJMDRHQkdUbFJNWGdDa3JfN2RFYlFQdzNlcFV2X3pVVVdRQkU4QVB4UjJ6aDZiVDY0Sk1jbmlEZDhYM2t6emIyRnJyVjdLZG5HOU9EMUtER3RXYnBoNFl6WGpTVmE4d09sS291bmJ3Zzhyb2xKTzlTUEFyOERkSlhDU09SX0QxM0pqbHB2di1HMHNmb2hEMHdweGxQSmFwTUnSAd8CQVVfeXFMUElfdHcyRFlvdlZETmRkZ1ItQVB2WVlxYk5Cd1J1Vm1MQ25kVFRxc21pOHFnTkZxOGVyODVLUFFDM0hBTHVOcGEwMzAwbGZ1RDVyYW5pZUJoUGozaDZFR0hHOTZrV2h6X2U0OHFfRTRpZDFqa0tHVzZiR1NMb2Y4R21zWVdiMU5jOUo2MWxqUVBNVkljVXN5S09IanJSMkwzRTdmT3hRSEVWN092ODBiXzA1UE4tWm5IQXRmQno4cVlRUHhpVnlrSTA0R0JHVGxSTVhnQ2tyXzdkRWJRUHczZXBVdl96VVVXUUJFOEFQeFIyemg2YlQ2NEpNY25pRGQ4WDNrenpiMkZyclY3S2RuRzlPRDFLREd0V2JwaDRZelhqU1ZhOHdPbEtvdW5id2c4cm9sSk85U1BBcjhEZEpYQ1NPUl9EMTNKamxwdnYtRzBzZm9oRDB3cHhsUEphcE1J?oc=5",
+   "source": "The Times of India",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-04T04:03:00+00:00",
+   "ts": 1796356980.0,
+   "category": "buzz"
+  },
+  {
    "title": "Train X Review: What Audiences Are Saying About Vijay Sethupathi And Shruti Haasan's Film",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlpCeEpIR2FiTWc2R1ctSC1mcU5JM000Qk4zMHRXYWsxaEI4NXhjZkh3akM2MDIyWnVpa2FReFZxU0g0RjJWTFVyeVFmTktRcDBOZEpyMzNkNVZCR1BOM28wN1hjTGdYdmY2VVpPc3BZS0c0T0lIdDdndzVCNHRhVHFCdkJQN0taSnFBdDFFRDFJb3Fsd09FcVY2YmJiWGpDZFpfWmQ5dU1PVUltWnJQUEc2V1h1Rk1EdDRGYVBGUkNyNUpVUFFyOXNJelJpb0hmanc?oc=5",
    "source": "Filmibeat",
@@ -807,6 +819,16 @@
    "category": "buzz"
   },
   {
+   "title": "Tamil Cinema Box Office Collection 2026 | வசூலை வாரி கொட்டிய டாப் 10 மூவிஸ் | #shorts",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT2JNd01fWG5YQWZkVkJGZWhoaGp6S2lFZkpfSllVZ091dVpQXy1xY3BsX244SUJsaHkxM0J3ZnE4aHluMTUwbkZpMEp4aGpfVGhRNThHbC1HTlo2UmtpM000czgxenNfU2ZpMnktU21PRDI2UF9YZGVSSzlDODdJc0wyNjdTSmlYNVhBUUYxSi1JN1hsR1ViMmszd3RMdDI4ZnlWbkpEcw?oc=5",
+   "source": "Dailyhunt",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-04T02:44:15+00:00",
+   "ts": 1796352255.0,
+   "category": "box-office"
+  },
+  {
    "title": "ஒருவாட்டி முடிவு பண்ணிட்டேனா.. என் பேச்சை நானே கேட்கமாட்டேன்.. சல்மான் கான் சீரியஸ் ஆகிட்டாரு!",
    "url": "https://tamil.filmibeat.com/bollywood/once-i-make-a-commitment-i-won-t-even-listen-to-myself-salman-khan-over-maatrubhumi-release-187895.html",
    "source": "Filmibeat Tamil",
@@ -825,6 +847,16 @@
    "published": "2026-12-04T02:33:00+00:00",
    "ts": 1796351580.0,
    "category": "box-office"
+  },
+  {
+   "title": "Rajan Vagaiyaraa Story | Rajan Vagaiyaraa Tamil Movie Story, Synopsis",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdGRxNWZ5WTFnLUhpMkN5SV9HUU5laDAtc1l3SnBTSGY2ODhjNENRazVMRnRCWWU3dFlUa2NFSHZOM3VPVGhuTkcwbkpGUHZQUWZVVGNPbFVDOXh3a1M1LVFaaTVHRlhmQ3FyV2FNSm5zS183?oc=5",
+   "source": "Filmibeat",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-03T15:14:32+00:00",
+   "ts": 1796310872.0,
+   "category": "buzz"
   },
   {
    "title": "Rajan Vagaiyaraa Trailer | Rajan Vagaiyaraa (2027) Tamil Movie Official HD Trailer, Teaser & Video Songs",
@@ -847,16 +879,6 @@
    "category": "buzz"
   },
   {
-   "title": "Mookuthi Amman 2 OTT Release: Nayanthara’s Sequel Streams on JioHotstar in 5 Languages, Including Hindi",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QeG1uVWkxcHljMEYwZU8xNzQwYjVQb1RQd2p2aExYd3NmLUdRX2NGUlhFSjZVdXVETWpLR1p2S05PVlBTUnVyUTlhQ2R4SUlWdzFSM1lISHppZS1jYTFJTTY5S1FFbGtKT3p5eUdB?oc=5",
-   "source": "EkSukoon",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-03T12:00:00+00:00",
-   "ts": 1796299200.0,
-   "category": "ott"
-  },
-  {
    "title": "Kamal Haasan says Tamils make 6% population but contribute to 9% of India's GDP as he defends delimitation bill",
    "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/kamal-haasan-says-tamils-make-6-population-but-contribute-to-9-of-indias-gdp-as-he-defends-delimitation-bill-101796288471502.html",
    "source": "Hindustan Times",
@@ -865,16 +887,6 @@
    "published": "2026-12-03T10:51:15+00:00",
    "ts": 1796295075.0,
    "category": "buzz"
-  },
-  {
-   "title": "Scene OTT Release Time: When To Watch Suriya, Naslen And Nazriya Nazim's Film On Netflix",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV0szSVVLTTVaeDByaG1yUDR1dDR5UERhV0w2SHo5bFpmcTRKY1cwY0s1a284VW0zUV8tazRQXzVRWXBpWFNQVWJSX1ZIVXUtdENzTWE1YV9YWG5YTVBucWNTdkgxSW54clJpaTNDV3kzdE0xa1JORE1rOUtfQ3A2bldmOFNYMDRKOUp1RzdnQU05MVU3VXl5OWh0OGNfaS1td05jYTVHZ0p0R1cxRmpKRndXY0NtRmdVZEJKR3FRdWZCVHRQaEVyaUZCNVB5MU0?oc=5",
-   "source": "Filmibeat",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-03T10:39:31+00:00",
-   "ts": 1796294371.0,
-   "category": "ott"
   },
   {
    "title": "CE Year in Review 2026: From Jailer 2 distribution, 1000-crore fixation, and more: Biggest takeaways for Tamil cinema",
@@ -907,6 +919,16 @@
    "category": "buzz"
   },
   {
+   "title": "Hanuman Ansh OTT: Tamil Critics Intentionally Hating It?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLUZ0TUpfeTRnWUk0aWxkRnRSZkg2UUF3Y0NBZVdCeWJ4LTJBRklPVVFVaUw5N3dXem4xbFNwLWtUelNzUHFwaTZRWXo0VFE0VURmdGJmaFE0eXBZRGtQa3RwZ2FBVWNVQmYtN0l6QVlzN0lsa083S3EtMFRvQ0J2N2N0S0p1X2UwcTRFR1hRUEFuUEZfNnJ30gGcAUFVX3lxTE5vMEltMXE1Wms0ejNMSzRhM3NWMzYtM1VtemxDTHRCR25sR09kVmo1eWtQcEdLRTFaWkpFN211bkNNMWd0RXVsWmoxVUdSYUpWUTR1OVZhYjRCMzF3NkNSdlpmSUxNVGw1Nmc0Z3FHdVhJazBqa0YxcEVpZGk0SW9xMmxFRm9VeTBaVzhzOGV2R0EtN0NWWnBmalowTw?oc=5",
+   "source": "M9.news",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-03T02:40:40+00:00",
+   "ts": 1796265640.0,
+   "category": "reviews"
+  },
+  {
    "title": "(Review) The Failed Romances explores love, identity, Tamil cinema",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWk5UdkhURmppNXZOUjNPbVZQcUJYcm9BTU9pUVdoUi1BS0lGcjhkMXFkeHRVcFVnUlpKMXNsT3JyY2JRVWVoZ2NsZFJSVXlXM1VFWlNleTI0T1VhVVBQTFBqVlZtSE5oVlpKOTZFV295X0Z6TVhsZE5HNGd1MV95NklpTHczTW1jRC1UOFBNTGxDdmFVYlRHRzg3eFdBR0dXNEtibFh3?oc=5",
    "source": "Newswav",
@@ -925,16 +947,6 @@
    "published": "2026-12-03T01:15:00+00:00",
    "ts": 1796260500.0,
    "category": "box-office"
-  },
-  {
-   "title": "Khushbu Sundar says the opposition is dusted with the passing of delimitation bill, notes 33% reservation for women will bring new era of leadership",
-   "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/khushbu-sundar-says-the-opposition-is-dusted-with-the-passing-of-delimitation-bill-notes-33-reservation-for-women-will-bring-new-era-of-leadership-101796228616168.html",
-   "source": "Hindustan Times",
-   "summary": "The package operationalises 33% reservation for women across the expanded Lok Sabha and State Assemblies ahead of the 2029 general elections.",
-   "image": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/Khushbu_Sundar_1796228854402_VNCh_1796228854579_YCug_fc489346-d6b9-4b36-920d-b6c6d23fc690_ACNW.jpg",
-   "published": "2026-12-02T16:36:22+00:00",
-   "ts": 1796229382.0,
-   "category": "buzz"
   },
   {
    "title": "Kamal Haasan shows support for delimitation bill, says history will remember MK Stalin's foresight as one of the wisest political decisions | Hindustan Times",
@@ -957,6 +969,16 @@
    "category": "reviews"
   },
   {
+   "title": "Hrithik Roshan On Reuniting With 'Rajinikanth Uncle' After 40 Years In Jailer 2: 'Stays In Your Bones'",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSUFiVTIyODZjWS1wUnB5QlotSmExX2RpUmtTbnpXOUVVd0dmUEd4Z3ZqcGR1azZySTZibVNJNE1mOWxPOUxEeDdpN2h1SkJsMVZWU3FIcHFRYlRlZk8zcFgyb05HYUZOajQwR2huV2hWU0Q3N080aTRkQVktVUlpNE12clZqRmpuSzBmY3lZbHpyY2RlMHljTF83Rl96NFZWcDhFRExWRnJxa0RSckk1NjZ2MF9QdUVzSFZlRkxfWXZxTC1IaFdkQVU4NnJiQlVKV2VHRVF1eWo3Rms4WTdSZVFsQ2dxd0J6R2JVbXZxdUVFTGJQcHfSAfYBQVVfeXFMTUlBYlUyMjg2Y1ktcFJweUJaLUphMV9kaVJrU256VzlFVXdHZlBHeGd2anBkdWs2ckk2Ym1TSTRNZjlsTzlMRHg3aTdodUpCbDFWVlNxSHBxUWJUZWZPM3BYMm9OR2FGTmo0MEdobldoVlNENzdPNGk0ZEFZLVVJaTRNdnJWakZqbkswZmN5WWx6cmNkZTB5Y0xfN0ZfejRWVnA4RURMVkZycWtEUnJJNTY2djBfUHVFc0hWZUZMX1l2cUwtSGhXZEFVODZyYkJVSldlR0VRdXlqN0ZrOFk3UmVRbENncXdCekdiVW12cXVFRUxiUHB3?oc=5",
+   "source": "News18",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-02T07:36:07+00:00",
+   "ts": 1796196967.0,
+   "category": "buzz"
+  },
+  {
    "title": "Pradeep Ranganathan’s New Look Viral: Following Dhanush?",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT0g5MWRWZHNDWUV0Sy0yaFhzTEVTTGlDVTZLUjg0X1FMZ2l4X2xXY0dFRWJDR3AyOEJEbzBXYjZDT1RuTXZYbnFja2pKenRVczVKWFJZbkYxRTl6bUV0bmNCYnJUX3VtalBQVGd6WF9zT21ZMkp2WWhZT2xrbVVDQVhZbjJIVFBzOXfSAY8BQVVfeXFMTi0yWW9ZcHZWUVNMZE1OamdtWE9oMFBzWWtzZHcwUjAwbVlQRi10UDJVY3VKLWdTNUZ3UW96U2c2Qlo5VVE4NnNNa0lVak5mZ2xxVE9hTlkzS2ViTWRsV2pIR3BUQ1ZTZ2h5RzhoQVdBczJrUTNadEJJWU1lc1ZuWEVBRDhzMkRDMGxMSEJVOUU?oc=5",
    "source": "M9.news",
@@ -964,26 +986,6 @@
    "image": "",
    "published": "2026-12-02T05:45:36+00:00",
    "ts": 1796190336.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Hrithik Roshan Drops BTS Pics From Jailer 2 Set, Calls Reuniting With Rajinikanth After 40 Years An 'Honour",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVUV1VzdaYVk2RGF5SUtZNDkzZ1p0N1JxeS1WMS04Rm00NFRVaVJCTUJSVmo1cGNzMWEzYzdoZXpLOWhrSC1Obk5vdk9IeDJobXhTdURUM08xVnNxSEl2QTJUeWw2RmlnV0pZNndHczRDVUZEcWQ1QVVoTFBFbDd5Y1kwbGMwVHhldkNtRW5FbkFmN0ZJbUVkcnI3RFlaZXgwbFR1UXRSX1pmN0hZNnJpNi11ei1Jd2owMkF6SXVPWjA5ZG4waDFWSlVjTUotNlRBakhiNmdqQ09PaDNDRlpnYS1Fa182cUoxMW5mYUhISXJnYXlY0gH6AUFVX3lxTE9mNXBNbzI1UWJzT25wc1htQ05waDd2Q1l0TDFiUXpiMnVaOXUwZVkyWXpCcGVDZ2d3dmxud1dtaFlmbEtLWk1tangwZlkyVEk4bnNBMzdtcmRNRWVqaGVwQXZvbW1QalpuakVzQmFiRmlzRFRaZFFXdE9reHBoSVRwZVVmSmlURVRuZFBjU0w3S3UyUHNBQTJ0djNvRWxWQl9CU2loZG45TVIwVXV6YjhaTGxTYlhIeWRzSWNBbjN6Qk05OHF0S3JqXzVqNVlWOXlXUDdjZTE0TGdlSXlyNEVkZFdOUldxOUVsWEZNN2JlckwydkRLaHpKX3c?oc=5",
-   "source": "News18",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-02T05:04:40+00:00",
-   "ts": 1796187880.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Nayanthara Brutally Trolled: Is This the First Time?",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT1BZZTVfRUotUURqaDhKMG1uempaZ0dxS3NNd3gtdmQxWTF6X2hZcTYtOGF5NDZWX1FlYXFlczk5NnBBRzZ0azJUTmRqWV9PSHJVSmRRTTRqT1BPMldCTTNia1RmWGhMS0JmWnh6TzBsc1YybDR5eXVvaWtCQWhRNHZxM1gxZ9IBiwFBVV95cUxPTVZEZ1c2TUM2LWJUWlYwSzN0bHBxS0dNUjFOTWRDa3ZiRG9SMFlFMDRtbXladzhZOFZiemFPNDEyVzdRRUtIaFEtaGtJdGZUU3BuUVhmUEZ4MXB4bWZhV2tta1EyRGZ4TDZYb3djWkY4S1RrcHZiVDFzRWlTUVhBRUVrbmowREhYUTA4?oc=5",
-   "source": "M9.news",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-02T03:14:06+00:00",
-   "ts": 1796181246.0,
    "category": "buzz"
   },
   {
@@ -1037,6 +1039,16 @@
    "category": "buzz"
   },
   {
+   "title": "Hero Gets BMW, Heroine Only Silver Coin: Kollywood Hypocrisy?",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDI0bklHajFHTkpWQ2hCektUaVI0REVhSGd1WkNTS0dBVVZabjhIX3FvbzI0ekRCcmpjcFUwT0NkTy1KNGEtcFktXy03Snk3MFU0bUVCUE15NHBRZEZ1N05UekxnWngzOEFVMUhTRTM4SVU2WmlCOHlDdGJLcXBaMjVVUi1FSENGbGtzMFRB0gGOAUFVX3lxTE4wMjRuSUdqMUdOSlZDaEJ6S1RpUjRERWFIZ3VaQ1NLR0FVVlpuOEhfcW9vMjR6REJyamNwVTBPQ2RPLUo0YS1wWS1fLTdKeTcwVTRtRUJQTXk0cFFkRnU3TlR6TGdaeDM4QVUxSFNFMzhJVTZaaUI4eUN0YktxcFoyNVVSLUVIQ0Zsa3MwVEE?oc=5",
+   "source": "M9.news",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-01T16:50:17+00:00",
+   "ts": 1796143817.0,
+   "category": "buzz"
+  },
+  {
    "title": "Box Office: Suriya Has A Gala 2026, But Rajinikanth Is Set To Remain Kollywood’s Highest-Grossing Male Star Of The Year!",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QQWoyOEtCYU5Cb1lXOUZkS3dsR1QxcmpNRTBhcmJOSEkwZDRFLWRuUFYtTXdFTU53LUowaGpCb3NmSVFlMEtDZTE3eWphQ2p0T2E3Unh2dklQbnhSWTk2d0EyWEx6enM?oc=5",
    "source": "IMDb",
@@ -1057,24 +1069,14 @@
    "category": "music"
   },
   {
-   "title": "Scene Box Office: Suriya scores his second 300 crore grosser",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNalJranBmVnA0SDVoVkR2R1Nwa1pYSG1FLTJ3cjdiSVRwMTBibmRJUnJocnVnaTJEcGlZSWpMNzNwd0tMc2dQaDdoTV96MUUxb1d3aVJjUVZnY2swS3BoOHM2QmhQaHcwMDZaZ2Y1ZlNBQlRrS1hLZW5qWGhma0RhMW1yUk5lUzZzVFFRaE0zaUpXS0Ex0gGaAUFVX3lxTE4zS01mWjNfbmFkWlNPenl3eUZjSE9ILWw3bkVHc0xsS0NvcEZIekhUYUNrd1FxNHU3SjhPc2FTU0RmUkEwcEFUVlk1clplZ2F2dW9CZzNSMnpQMHZ1UzhhRmp2eXVObE1BM0pOYzhnVWdmZWJYZFphT1ZvVVJ5ZHR5a0RKN1pzem02TXgwcXlBV21FTXNyZ2hwRHc?oc=5",
-   "source": "Only Kollywood",
+   "title": "Vrushakarma: Tamil Release Confirmed, But What About Other Languages?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOTNzZ3ZjdEpoaTZkVFY1NE9UeDJpVFlQYnBhSldwQmVWUFUxZlpvWldiUE1QeWdFVE5td2haR3VhSTB0aVQ2VThGb2JTcmFhMWNiQngxMGVuQS01dElfQmFuM3pVWkRPX2thSGdWTFRValVFR1Z2bjhMakhRdTRKbl9ON0Vib2sydFN2c0FRamM3MzF5RW5F?oc=5",
+   "source": "Telugu Bullet",
    "summary": "",
    "image": "",
-   "published": "2026-12-01T10:31:55+00:00",
-   "ts": 1796121115.0,
-   "category": "box-office"
-  },
-  {
-   "title": "Scene OTT release date and platform announced: When and where to watch Suriya, Nazriya Nazim's Tamil hit a",
-   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNUU1ocDMtWVRUUHZsdmlnQ2R5d2ZLNzJYcWxXMk5jeHpSSkp5Z3hCNG9tUzZRb2N1dXVNMm5xUFBtU1hIV0FEckxFNjJJNTd3eWFWR2pjNU1JeG1MTWFLRllNUnNjVzNxSzFkdTMyQW9KRzQzeENidHBWT2piZERjcGdDSzl0NUs4eFhzQ21fcDFsV01jTnlNb285VFJObkVJNHRWb3ZtV0s1MWQ0ckVwZ1VBTHR4NTZxWjJIb1dzcUgtTXdtOGgyUkJLOHJoc0VQeVRVUFRyUXdNVFBFV1Z0NU1xYnprRUxhQ19nWkEyRkZOQUNVaEI5azl2QVRUZTh2WnZqNDhrSS1VcldWQ25laHNDd0N2aWtGeks3cTlTMXluZXBwdlFrWk1xV1NEZFktWHBmVzNQSnJvbTh6aXfSAcMCQVVfeXFMT2d0OEFaVWhaQUl6Vmt1X2FpR2paRjdyc0JYSDk2eW5xTUdTZ2RzNmNmZTM0Ry1oUzM5MlZUZG5Yd003Z2JSV2NVM2lNelFDYkc3TXRwbzlVbU51czl2c3J3Q1duNDE1QkNXaEpEaEFJbkRHa0VCeHR1RVNoeHZ4LUtxOFY2cXhZeWhGSHcwVFNpQTZiQ0xySG83UTROMDlvS1BNQ0tlamNuMmppY2IyQVNTanFqb3BNbFpwNm9IdlFPZm1aVUl6UVkxQ1BRVTJybkN2YUplRDlyUi1wVXdoVUZka1A3a0dqd0FlaTU0MXEzWUhjb1NNX0ctcThYa3VONmh2ZWJ1M0lkZ2xnaEQwXzUweEt2WVZuYlBhRFVwUmVJNklPZW9EOGFVVEUtS3ZsQTFBSzl1eGRYNmZTZ29BUTBZWUk?oc=5",
-   "source": "The Economic Times",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-01T05:49:11+00:00",
-   "ts": 1796104151.0,
-   "category": "ott"
+   "published": "2026-12-01T08:38:39+00:00",
+   "ts": 1796114319.0,
+   "category": "buzz"
   },
   {
    "title": "'Scene' box office collection day 25 vs 'Mookuthi Amman 2': Suriya's film reaches Rs 269.20 cr worldwide;",
@@ -1097,16 +1099,6 @@
    "category": "box-office"
   },
   {
-   "title": "Radikaa Sarathkumar joins Ajith Kumar's Dare Devil",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT2VwNjczRDl5ekFtX1REeUJjQy00U1hOX0NHMGtpNHBIdm9GSGhWb3J1QjFsUFFfRXpUU3liYlA4Z3ZDaFJiU0VBVHZocGpXSjczT0stVk9FaW5XYklhLWxYSmtSV1lYMzNsM29fdDFhdE5EWUJkWjdVZjB6NHJoTlNBZ3dXUFhvRkFIV1BGZw?oc=5",
-   "source": "Movie Crow",
-   "summary": "",
-   "image": "",
-   "published": "2026-11-30T12:37:42+00:00",
-   "ts": 1796042262.0,
-   "category": "casting"
-  },
-  {
    "title": "'Scene' box office collection day 23 vs 'Mookuthi Amman 2': Suriya's film records 86.8% Saturday jump; wo",
    "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNRTU4ZGlXcVpjendYZlEwNDdRR0xjeWU4X210ZUcwdUZEMzVXYmpudWVZMFRCX1F6SUFrNkxINzU4Q3IyQm5IR2pSelZNYlQ5bWdsbEs3MmUyZUNtd0hWN0MzejRpT1IzN2NkektQWVg0QU5TXy1vMWUwaDQzYjZYR2lVRUoxbkQ2TlY1VmI3YWdBUWVWczVIOWlsb0Rac2dhNVlyMUJFNWlPMTNIX2hoSmQtU1dlcGxpcTczYWVzeUJkUW56dFd1a3NrclF5Wlk4eG1YQ2EtX1dmT0ctV01KM3FDcEJJeld6NExGUDVLa1lyX3VHdGlOaE5CbkVNX3NWYkJoOWdBbFJ5anJFdlRrTVVFbTVOa0NsUHBfMXMxVG85djVQR2hnZVQ3ZGdiNm5POUY3WTRUM0FodFFNbTRGZnFyNUxZanA1MzRyTG9wMGhvdUtUX1AzVzlybUM1LWJRaFdRY3llb2pESFdkM2R6SGY5RDHSAfoCQVVfeXFMTzdORTJlc2V6NDJRb0lmZXlaX2h6QjNFdXdZa2o1ODhNSVlPYnhNOGVCaUxWYTVyZnA1ZkdoVjlpbTRrZHZCWHhjV0ptUVpORW9tYnJsUmVMZ3lBWTFRMkhKNFNJRXlOcVRnc21vSEZaVXZMNTZhcUxfRkgxNHQxNmkwTW1SakM1cFFFdGxGSWRqZmxXUGtHMjI3VGJ2S0RiNWhKbmt5cmZHSE5rcUNYVHhjWlR4NkxWa21jbktVbWNNVk53d2ZPOVpwSjZRZ3djUTJqcVNxdjhWX0hVSlhpVWpzSU04b3V0dVV0NDZUbW4tX2JRMDVNUmxzSlo4emNuNGFTbHUzc1dxeGM0X0FlNTVLejBjdlkwRVBodmhERU5maFZWR3lWVzFDWm5uYmRLeUpTTjZnRktid3lhLUJ5S21tNkJSdWFoM3R3M2JabzJfLWFYRTBvU0gtUko1X1g3UzBRMDdUUEFtV29qdTdjdVVESFg2SnFjbmZB?oc=5",
    "source": "The Times of India",
@@ -1115,6 +1107,16 @@
    "published": "2026-11-30T07:10:00+00:00",
    "ts": 1796022600.0,
    "category": "box-office"
+  },
+  {
+   "title": "Vijay Sethupathi’s Train: Release Date, Cast, Story",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83WHZfT0JLLTlmNEotRDlzM3Y2WEN1NjZfWmo0TldrbjBaTXlYdGRGY1NTS2phRnlmNm9va3VXUldtTG5FUXJNLTF0NjBGQ1B3SUVxLUloS21KM1ZsVlp2Rm43QjQ5dGxTWVBYaXhpd2RHMDREVHBDMmQzV3J6Y1U?oc=5",
+   "source": "EkSukoon",
+   "summary": "",
+   "image": "",
+   "published": "2026-11-30T03:52:59+00:00",
+   "ts": 1796010779.0,
+   "category": "casting"
   },
   {
    "title": "'Scene' box office collection day 24 vs 'Mookuthi Amman 2': Suriya's film stays ahead of Nayanthara starr",
@@ -1127,6 +1129,16 @@
    "category": "box-office"
   },
   {
+   "title": "Vijay Sethupathi's Train Trailer Out, Film Releases 4 December",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRVdWTk9kZlV5cGNER3NLTGlUR2pkMkQ3M2QtNl9Lc3FYWUZfYXlTN1JqTTZDWmFVWG0wVl9fOFhlRWE5QnlSZzNacXRaa3lIYTk5TnNNZHQtRlNRSmdDZDVCRHg3NGdTUUZaamVUMFduRHVEMkgxaTk1VzhhZ1NFNmxGbkd3aGdBR0J0YkppYWczeHk1Tm14RHc5Nm5CU0ZlVG1FMjF3cXpHYUJxMV8tbU1oZVNKa1ZqRmlFSHpmSzJYVHl0UmVoNjJ3?oc=5",
+   "source": "UrduPoint",
+   "summary": "",
+   "image": "",
+   "published": "2026-11-29T12:48:12+00:00",
+   "ts": 1795956492.0,
+   "category": "trailers"
+  },
+  {
    "title": "Suriya's Scene heads to OTT release: 5 major box office records broken by Tamil thriller",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbmpGMEJjUVIxWVFFWXZubHJYMEx2aTZpeHJ0dmY4SHhPRDFIeXNYckY1N2FNUTNNRWtMR0VkUHZEQVIyN1g0N2VTQkg3WTFpRjNaQmZ1Ti1GN3BYZ2RIVDRhTFFfSXBHSDhHTFdNUldtaVZoT0tXM3JrcmVXTW5yNmVRclJPTzFkZ1o2eGVIdVJ4R3Jtd2xpWTBiSHhRVFN5bmZxRUo1SkJSLVM3UFlXZ0JWYm5FR0p6dHE3ZlktS1pCUDI0TjNRR3REY2NWeU1CM3N1cG8ySlpvUnN1dzZRczU5djLSAeoBQVVfeXFMTzMtWjJjMEJ3NE0xQjdpblJ1S21kekVUXzN2V3ZNaGw3VGYwR1RaVk9ldXlqdHBCWm9mbXZiNVh6X1pKUlRLUGZ2QjZHYWd3cUJIRVdmUXEtLUN2UmFoaEhVNG1kNVc2YW90VmhldDZmUE95Y05TN3hYZmpKZmtOS0psbUN0dFVxbGRrWVpCUDRTZ19aWkltYV9RSjlfa05kWTRoOFlkQ2hOczh0emdyOUVhMDMwLUZoR1dqQUdrdUhERk5hSklQOWJWU3U1aXZfa0JpMnJkZV91SHhrZHM0WU1KUHVOUGR2dnpR?oc=5",
    "source": "The Economic Times",
@@ -1135,16 +1147,6 @@
    "published": "2026-11-29T08:00:00+00:00",
    "ts": 1795939200.0,
    "category": "box-office"
-  },
-  {
-   "title": "Scene OTT release date confirmed: When and where to watch Suriya, Nazriya Nazim's Tamil hit action-comedy",
-   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNOF8teFNtQlJZZWVUMTNZR0lwZG1TUURYc3ppOUNzZG14RE9yN01FYlViMHluSF82RUl2bjA1bkZpOEREdDFZVjBJRE84ZjFmMFBlM1BUR1J6dGt4LVRBeXV4Vmt6NEdrbE82U1NrdG9sYk1JOHhUUEdaNE0xb050bE9UNVdUSkJrYWdRVndad2pqUWlBVl9SQ2tXLVhaTTJwcWNweEZiMTRaMTlLR1BLS2otWG5KZGtsV2N6bnE4Ukd2Sl9PNFVnUEQ1dlNfaWZBTFZ1WVZNNzdSV2NwZ2VETGxIRmk0dmxtMG56MFFkRlE1a0xWMWE3MDJZZWs5cFdFUVk0OFRGaURFdlR5cWJCUmVVcGoxLVVXa1hiTHlpYU4xaGJhVEd4di1PbDMtOHNMM09wOTln0gG7AkFVX3lxTFA5RmVnaHg4bU1sMk1pWnExdlhIQ1ZVYW5RRHZ6Z3RsaFg4OElDLUpzOWR2ckVDYVlQT3F6TUlOMU9lN1F5RFNSSWNleWxRd05JeGRpc1pxRHBTWVMxblJ0djl0a1BZLW5HNURyeDJPMS12YzB2TjFGdkdzel9WTTFydGd0SndTNnRybklZN2htenhuVVdoWHIzdFNBbkdCeWFiY09lOTRGd21vWjZoZWNXOUNabEJzUnAxckd0LVM4aUlNbTYySzdFOFNvckZaNWRmVFZwMl8teUNLdDNXZTduUVN1U1lyOFY3RE5NZi1LWXk5LXQ4NWZLU1YzOUFzVmJOc1Z5czVzNlpMSEhCVjlvbEJmR2p5cXF5c051VGRiNEZtRGREb3NvZ1E0cVpJcEJNTjhqVktmSU9YMA?oc=5",
-   "source": "The Economic Times",
-   "summary": "",
-   "image": "",
-   "published": "2026-11-29T02:27:18+00:00",
-   "ts": 1795919238.0,
-   "category": "ott"
   },
   {
    "title": "Suriya's 'Scene' collects over ₹267 crore worldwide as OTT release nears",
@@ -1157,34 +1159,34 @@
    "category": "box-office"
   },
   {
-   "title": "Navoria - Official Tamil Teaser",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1dNRUQwTmlTV0RSZmVON1h2RGZGWFFSb0p6R1hBRmJIX1ViQTRmTWpqRldTcktaQ0FJdXVIc2w1SUE2YzAtMFNiTzZtQlN4UEl4R0pCZUFzT2FZS2lFWUdzNzR3elljaHpKb0ZQYzc2c1R2eDh3ekg1N3lGWFREbS1iNkxlRzJaZ1lJLTV0ZEx4RVNGUW56SV9LYVcyRjNSSFVyeVJEbV9TaEJPYlNaYmh0ZjlnWVRqdkJrNW9wTWNKWHfSAcgBQVVfeXFMUHN6R2ZHV2MzT19TLUpBV1daNUlGU3dLSk9UM215MkMtakhlTDUybnhmVVZjQkpWb2t6MmkzX2dBNkFJQlQzYWlJSUR3VnpvbW5zQW5YQjlXOWhyMnlCZ0s3aXJCd29OTnAyZEpTSHNoZm56MTdUMzJxNkNyTEp0SC00bVNEUWh2czZqZ0hFenF0T0dpLXRKUnVtUndKZzN0Y1RHdTd3REppc0NOMUxhLXhONEFIa2dLNkhhYWxkUmFPaENWOW5haks?oc=5",
+   "title": "'Moonwalk' trailer: Prabhudeva's Babootty finds himself in a comic mess; AR Rahman's acting debut as an a",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPUkhJU2JFMUJKb2RYeTFBcVJveEw2Y1VNVVBuUHdoTHZTQUJXUmR3dUVYR1puUXh6bHJBZVRGTnVSN2NQbHR5WkpKVGc3Q3JQaTZSdE5IYWM4dWstMV81Y1YwbFNmUzlpbTJGYWluZWhfS2VGN2xCUnRaVEhEZVRCbVEzYUVSY0Y2eW1RQlIxZGwydldDR1RrQkp3Y2V5cGtTSERzRGMtbHNZMkVQREYwUC04Sjdrc1NTRW9Ga19wdEVBRUlyNHh2V2xFdFZrU29faGlMTWNFNzhMYTl1b0I3dzhka2FZRmpqZ213UC1kWEJBSXJ4cmMtRVR3TTF4R2gtSm55dEJsLVM4YmpPUVhoRFlZbEJhNWxFWnpnVFFFX2tUbVNaN25nUVl0UmI5bzdkX0duaHI3OE9WMldYbEpFS9IBxgJBVV95cUxOeFJRSXpKbFI4dlRseEM2N0ZJcS1KNk1qaEhsandicXl6WHpud1JqRDh3S1VOTzQ5RmdONVNGYmQ2Y0lLeXZXQml0N3AyZnNRbnlseVMzb3lmRTBQY3JYN1lLREJVSjRRZUUtVU0za29KR3d0Zm9NdG81NkRqV0RrSDI1MzlSMl9NQmtOa3BmNDA2SXJwek1GcUQzMEFwRnZfbWU1azkxZk9jWHNYcEJnbTRPaTNXN0VRZGJBTENtdHBGb1d4ZzJFRTM0c3oxYXhaZUxKT2ZMSHVWenE4UnpyR2JjTjdFOUg4REJXOENlWEhhWUsxcndIX3c4alFQUHgxM1E5N3QtRnBXbm55WTVKM2xqRHloY2hGY2s5eHBZdFlBNV9CcWc4X0RUeXZBd2MtMndESWRaRkZvZzN6N0Y4SUVBQ1ZZUQ?oc=5",
    "source": "The Times of India",
    "summary": "",
    "image": "",
-   "published": "2026-11-26T08:20:52+00:00",
-   "ts": 1795681252.0,
-   "category": "trailers"
+   "published": "2026-11-28T05:25:00+00:00",
+   "ts": 1795843500.0,
+   "category": "ott"
   },
   {
-   "title": "Avengers: Doomsday - Official Tamil Trailer",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdm5iTTh1NG5yQmgzN0dRNS00eE1CYU9hYVF3bFN1YXlqRmd2S3N5Z1ZuUWYybTFaclBkYktSNzZGQ2tiRmdiZUh2dlZmblNFYkUxOG9IZF9VcjZOTUh5eXBybUExbzhkZVJtWF8xR1ZkbGthelhfVEFHSW9fckVEU0F0THdhZ040ek16SWdxQ192ZXc5WXAxLVo1UGhTT1dhNG4tQUV0NmRXbGdZTnlab055VGhPVVBMU014QUNQTkdJSFBMVXhralRpV1Y5ZWg1OGfSAdcBQVVfeXFMUG1FWTQ4UEtWOGlFQ1lLZmo0d3NER182RTJaR0dMRjhVSWZXSnhZU19jNldabmh4N1dmSlNTZEl3LU9jbnlBZmRDcmFOTC14N3U3RjBBdXZfN3g0emNlREtndTEtM2g5cmpFUFZ5VHNoNjNkVW5sXzlRTjdrSUVkajJBbU5WbURRSXdKR0FpenQyZXNjcTRNOUoyQlFCQ2NaNGF2Mmw3SGJDRFdPVzdmV0hVa2VSaEItRE5sY0tCNFp0Smdld3hOR1BtSFZ3XzdyQWNuV2IycDA?oc=5",
+   "title": "'Scene' box office collection day 22 vs 'Mookuthi Amman 2': Suriya film stays ahead of Nayanthara starrer",
+   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPSEpHa2VWV1U1YVFmcmxjUWVrZFZsaFp2M0F5ZFV4Rno0WnJEUUgzMTFIT3lWQWxNNzhQVjFIdzlaeDlaZkFNLW4wZkRMM25HUVRtYzJOclRmWURKZk5GazVlV1RxSkZwejF1V3NySVNJTnRoS2lkbndjWm9GWWZmMWJUUF82a3BiZExfOFpVT1M5aThJdlZhM1dkakFNeEZxTXNtbnVkQ1dKeVFHR3BlT3FtenlkRkplRDBDWnpXY1V6MkMxb0lSYUtsd09wUERKSk11VV9qNENYOGRxVEo2X1FZYmdKZG5lZkVfWm8xdER4X2tqX2hoYTMwcG1hMVFZdlpWM0Y4U3hERXoyS3RfMGtfbzRyM1o4SkpwTUVsdTUzMkI5WTRLQXhKRWlzclV4RnZIWG80a2lOc2tkX3RNTm50YnZJTWpYUGZmMFNRTF9SbWJaTWFLV2RYZ3ZGT2k4SnZycHNSSFBlbHZ2TlFB0gH0AkFVX3lxTE5PemlPeE9JRHU4RzJwcWtZZk16WDQzQ0xkWDl5LVBzREF0QmV5YmVMRTZxSk9nWGZCWU5zdnljVGZ3Q1pzc0dkM2xYMVVlUXNtcEJfTWRQOHF1Z2h0X19zTFd3WHNFd3dPdUZuWDFEMTA1RUx1NF82a0JjWC1wU2tfMkJEWVlKc3JhUFhSemYyazl1VXVueTd1cTVGbHZOVm5lOTdQMUhfdUxvZVdxYWVhUHI1bjNjQnVGOUVqQ0tST25kaU9tSUxmczJjMEptTUg0R214VTJOT041NktoR2JMRTRuWk15WVN0Z09zZUozQkFKRVZDTmZrcjBvNExZUEEzZ3Q2OERVcjNldzlsN3A5azJnV09McVNOaVAzakNMeVU4eGtuckY0WExidTJTNThOMG5XaFZfSmFOS3l6T3docUV6X2RzdHRvNFlDLWJqQmZGUWN5dXByd2RkemJpWEkzTmtnNi1SOHE3ZzN4NkZBV21STA?oc=5",
    "source": "The Times of India",
    "summary": "",
    "image": "",
-   "published": "2026-11-25T10:17:03+00:00",
-   "ts": 1795601823.0,
-   "category": "trailers"
+   "published": "2026-11-28T00:57:00+00:00",
+   "ts": 1795827420.0,
+   "category": "box-office"
   },
   {
-   "title": "Vijay Sethupathi presents at International Emmy Awards",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUkFPdm1pZWxxZWlTdndXcEhLSjd5TERwakZwQ25DX1VCOS13WEg5RzU3SGFLeTFuZmlMYUx1SWNyeXUzeWJfVmV3MGZMSDFqSlkwVEJST04yR2tFeG9qZFIybkFEWGJUQXFuTVlxOWdBQU1CLTBsUGFWdXZ1ZER0U2swQ19UbHN5MjFSZ0FBVnA2X0xvbUE?oc=5",
-   "source": "Movie Crow",
+   "title": "'Scene' box office collection day 21 vs 'Mookuthi Amman 2': Suriya's film crosses Rs 266 cr worldwide; ea",
+   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOWGE0WFpxZlFGMnhYWTNjTTFJZFVUQjhETi1WRVJVS3NvX1hVZlNna2pOZ293aDVhSXRxOUhyWHM0ZU84UHY2ZUI1cUhtQVJ1OU9aMG56dGtLYnktY0o1eWVhaVlCVFY0azUybnNFWng3YTYzSWVHSDFQcnJ3dERSZUNQcWwyS280RHFzOTh5X0w4c2cyMjRPYk5yUVFzOGRkcUl0dXFxblZEUTRGYWc5SVBjS2hMOGlkMWUzVWJvcE9RdkVqaTdnTjlZZVR5N0hqdUFvaWZBaUUwTmtsSHRWc3dhcWFrbTEtVWc1Ni1RMmVfYkxncGdkV1E0bTY3WW9EWHBsMzE4TjllZE9QZVcxV1l2RF90WDBiQlM3a3FpU291LUpqeEdaak9wcUFuMWN2OUdJSnVjSzJRUjdMYnlJU21MdEYwYmdjczBJUjdfb3hRMDF5NUpXNXRRSVVvdHc1M0NxMklCNW02dzA0WFkydENIR2pKZjBrN2fSAf8CQVVfeXFMT3pWeXZyeFVfVDZfQngzY1l4alFhaGJxcUdMdVNEb3cxd0Zrd1NVcldnN01EOVZfdDlGZlhseWViQ0szblN1MVZLMGw3VmJDUEtIWFhtc2V4MmxDTVQzXzhXU1RGWWlLYndqSEtkel9wNmR3dEs1ZF9jUS10a1Vsak1SQUVKZmVIU1B6R21VSUVQSk5ZdTlYdW1HaWdObHZGNHZGelFUV2JIV2VwdkV0dVNTNjlGOGp1aVlsZFRUWHI0bUVFalNnTWRtblFBeGJvVHB5RFFDX1ptaUlibHFlNUpjbjJpbWIzRlNqcThNRklpS2s1clg2Tm5aWGZhM01yUGkyM3M5c2YzNGFLNUtuMllYT3VHNVBZelF3UktxN3hRbVRMR0QtM19Fa1htM1R5bmN4T25aQkZMV0RNN09OWUgtaXI1TFNmVXRNUzRoRVJQVUFueXNESHBsUHRmMmw5VXBRNkctNzZxb091MnJiTE1ZbHVfRFd1clE5RUR3YlU?oc=5",
+   "source": "The Times of India",
    "summary": "",
    "image": "",
-   "published": "2026-11-24T08:51:55+00:00",
-   "ts": 1795510315.0,
-   "category": "buzz"
+   "published": "2026-11-27T01:38:00+00:00",
+   "ts": 1795743480.0,
+   "category": "box-office"
   }
  ]
 }
