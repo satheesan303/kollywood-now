@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T11:17:22.865828+00:00",
- "count": 95,
+ "generated": "2026-12-06T19:26:50.068395+00:00",
+ "count": 115,
  "sources": [
   "123telugu.com",
   "Bollywood Hungama",
@@ -9,8 +9,6 @@
   "DT Next",
   "Deccan Chronicle",
   "Deccan Herald",
-  "Digg",
-  "EkSukoon",
   "Filmibeat",
   "Filmibeat Tamil",
   "Gadgets 360",
@@ -21,18 +19,17 @@
   "IMDb",
   "India TV News",
   "Indian Broadcasting World",
+  "Indian Express",
   "Indian Television Dot Com",
   "Kerala TV",
   "Koimoi",
   "M9.news",
+  "Mathrubhumi English",
   "MensXP",
   "Moneycontrol.com",
   "NDTV Profit",
   "News9live",
-  "Oneindia",
-  "Onmanorama",
   "TechnoSports Media Group",
-  "Telugu Bullet",
   "Telugu360",
   "The Economic Times",
   "The Hindu",
@@ -45,10 +42,11 @@
   "TrackTollywood",
   "Tupaki English",
   "https://www.cinemaspeak.in/",
-  "iDiva"
+  "iDiva",
+  "شبكة تواصل الإخبارية"
  ],
  "images": {
-  "total": 31,
+  "total": 53,
   "scraped": 22
  },
  "feeds": [
@@ -58,7 +56,7 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.1
+   "seconds": 0.14
   },
   {
    "name": "News18",
@@ -66,31 +64,31 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.12
+   "seconds": 0.16
   },
   {
    "name": "Cinema Express",
    "url": "https://www.cinemaexpress.com/feed",
-   "items": 2,
+   "items": 0,
    "ok": true,
    "error": null,
-   "seconds": 0.34
+   "seconds": 0.17
   },
   {
    "name": "Hindustan Times",
    "url": "https://www.hindustantimes.com/feeds/rss/entertainment/tamil-cinema/rssfeed.xml",
-   "items": 1,
+   "items": 2,
    "ok": true,
    "error": null,
-   "seconds": 0.11
+   "seconds": 0.97
   },
   {
    "name": "Indian Express",
    "url": "https://indianexpress.com/section/entertainment/tamil/feed/",
-   "items": 0,
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.11
+   "items": 34,
+   "ok": true,
+   "error": null,
+   "seconds": 0.39
   },
   {
    "name": "The Hindu",
@@ -98,7 +96,7 @@
    "items": 2,
    "ok": true,
    "error": null,
-   "seconds": 0.36
+   "seconds": 0.13
   },
   {
    "name": "Filmibeat Tamil",
@@ -106,15 +104,15 @@
    "items": 24,
    "ok": true,
    "error": null,
-   "seconds": 0.15
+   "seconds": 0.16
   },
   {
    "name": "DT Next",
    "url": "https://www.dtnext.in/feed",
-   "items": 3,
+   "items": 2,
    "ok": true,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.32
   },
   {
    "name": "Times of India",
@@ -122,7 +120,7 @@
    "items": 1,
    "ok": true,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.19
   },
   {
    "name": "Google News",
@@ -130,7 +128,7 @@
    "items": 12,
    "ok": true,
    "error": null,
-   "seconds": 0.35
+   "seconds": 0.44
   },
   {
    "name": "Google News",
@@ -138,7 +136,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.32
+   "seconds": 0.36
   },
   {
    "name": "Google News",
@@ -146,7 +144,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.54
+   "seconds": 0.5
   },
   {
    "name": "Google News",
@@ -154,7 +152,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.46
   },
   {
    "name": "Google News",
@@ -162,7 +160,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.46
+   "seconds": 0.5
   },
   {
    "name": "Google News",
@@ -170,7 +168,7 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.39
+   "seconds": 0.38
   },
   {
    "name": "Google News",
@@ -178,24 +176,24 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.42
+   "seconds": 0.51
   }
  ],
  "trending": [
+  {
+   "term": "Vijay Sethupathi",
+   "count": 12
+  },
   {
    "term": "Scene",
    "count": 12
   },
   {
-   "term": "Suriya",
-   "count": 8
-  },
-  {
-   "term": "Vijay Sethupathi",
+   "term": "Mookuthi Amman",
    "count": 7
   },
   {
-   "term": "Mookuthi Amman",
+   "term": "Suriya",
    "count": 7
   },
   {
@@ -211,15 +209,23 @@
    "count": 5
   },
   {
+   "term": "Rajinikanth",
+   "count": 5
+  },
+  {
    "term": "Suriya's",
    "count": 5
   },
   {
-   "term": "Karthi",
+   "term": "Mysskin",
+   "count": 5
+  },
+  {
+   "term": "Kamal Haasan",
    "count": 4
   },
   {
-   "term": "Review",
+   "term": "Karthi",
    "count": 4
   },
   {
@@ -227,27 +233,129 @@
    "count": 3
   },
   {
-   "term": "Rajinikanth",
-   "count": 3
-  },
-  {
    "term": "Nayanthara",
-   "count": 3
-  },
-  {
-   "term": "Ramayana",
    "count": 3
   }
  ],
  "articles": [
   {
-   "title": "TN Minister Rajmohan condemns CBFC for muting Ambedkar’s name in ‘Makkal Kavalan’",
-   "url": "https://www.dtnext.in/news/tamilnadu/tn-minister-rajmohan-condemns-cbfc-for-muting-ambedkars-name-in-makkal-kavalan",
+   "title": "விவாகரத்து வரை பரவிய வதந்தி.. கணவருடன் திருப்பதியில் ஐஸ்வர்யா.. ஒரே வீடியோவில் அடங்கிய சர்ச்சை!",
+   "url": "https://tamil.filmibeat.com/news/actor-arjun-visits-tirupati-temple-with-his-family-188041.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: நடிகர் அர்ஜுனின் மூத்த மகள் ஐஸ்வர்யாவும், நடிகர் தம்பி ராமையாவின் மகனுமான உமாபதியும் பிரிந்து வாழ்ந்து வருவதாக கடந்த சில நாட்களாக இணையத்தில் செய்திகள் பரவி வந்தன. இருவருக்கும் பிரிந்து வாழ்ந்து வருவதாகவும், விரைவில் விவாகரத்து பெற இருப்பதாக கூறப்பட்டு நிலையில், தற்போது…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/1-96521796580531.jpg",
+   "published": "2026-12-06T18:09:18+00:00",
+   "ts": 1796580558.0,
+   "category": "buzz"
+  },
+  {
+   "title": "ஜூலிக்கு தடபுடலாக நடந்த வளைகாப்பு.. வளையல் அணிவித்து வாழ்த்திய பிரபலங்கள்!",
+   "url": "https://tamil.filmibeat.com/television/grand-baby-shower-celebration-for-bigg-boss-julie-188033.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: பிக் பாஸ் நிகழ்ச்சியின் மூலம் பிரபலமான நடிகை ஜூலிக்கு தற்போது தடபுடலாக வளைகாப்பு நடைபெற்றுள்ளது. இதில், திரையுலகை சேர்ந்த பிரபலங்கள் பலரும் கலந்துகொண்டு அவருக்கு வாழ்த்துகளை தெரிவித்துள்ளனர். ஜல்லிக்கட்டு போராட்டத்தின் மூலம் மக்கள் மத்தியில் கவனம் பெற்ற ஜூலி, அதன்பிறகு…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/13-40431796562964.jpg",
+   "published": "2026-12-06T16:25:10+00:00",
+   "ts": 1796574310.0,
+   "category": "buzz"
+  },
+  {
+   "title": "கவர்ச்சி போட்டோக்கு இவ்வளவு மவுசா? இன்ஸ்டா சப்ஸ்கிரிப்ஷனில் லட்சங்களை அள்ளும் நடிகைகள்!",
+   "url": "https://tamil.filmibeat.com/heroines/actresses-who-earn-the-most-through-instagram-subscriptions-188039.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: சினிமாவில் நடித்து சம்பாதிப்பதை தாண்டி, தற்போது சமூக வலைதளங்கள் மூலமாகவும் நடிகைகள் லட்சக்கணக்கில் வருமானம் ஈட்டி வருவது ஆச்சரியத்தை ஏற்படுத்தி வருகிறது. அதிலும் குறிப்பாக, இன்ஸ்டாகிராம் அறிமுகப்படுத்தியுள்ள சப்ஸ்கிரிப்ஷன் வசதி தற்போது சமூக வலைதளங்களில் மிகப்பெரிய…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/jani1-47801796571177.jpg",
+   "published": "2026-12-06T15:33:29+00:00",
+   "ts": 1796571209.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Radhikaa Sarathkumar, Ilaiyaraaja team up for school-based drama",
+   "url": "https://www.dtnext.in/entertainment/cinema/radhikaa-sarathkumar-ilaiyaraaja-team-up-for-school-based-drama",
    "source": "DT Next",
-   "summary": "CHENNAI: Condemning the Central Board of Film Certification (CBFC) for reportedly directing the removal of references to BR Ambedkar in the Tamil film Makkal Kavalan , School Education, Tamil Development, Information and Publicity Minister Rajmohan on Sunday said the TVK-led…",
-   "image": "https://media.assettype.com/dt-next/2026-12-06/xirk5knv/Rajmohan.jpg",
-   "published": "2026-12-06T10:59:27+00:00",
-   "ts": 1796554767.0,
+   "summary": "CHENNAI: Actor Radhikaa Sarathkumar will headline a yet-to-be-titled Tamil film featuring music by maestro Ilaiyaraaja. The project marks the production debut of Udhayakumar Subramaniam, who is backing the film under his banner, Dazzliing Films Pvt Ltd. Lawrence Joseph will…",
+   "image": "https://media.assettype.com/dt-next/2026-09-03/nwz75xek/202609033928289.png",
+   "published": "2026-12-06T15:12:26+00:00",
+   "ts": 1796569946.0,
+   "category": "buzz"
+  },
+  {
+   "title": "‘Makers Agreed’: Censor Board Defends Muting ‘Ambedkar’ Name In Tamil Film",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNeUtES3ZWbXk4YnZsNGgtUVBJQzdGblBhVkpQMC1FYnI0cXlLUmVTU1ZoOVRXaGlSQzJZXzQ2SGNiTlNjcUVQSE9wX05kYmRNRDVJ?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-06T15:09:04+00:00",
+   "ts": 1796569744.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Kamal Haasan’s Sandiyar: Plot Too Similar to Drishyam?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0VoeDhTNDdRNVlxM0taMExpbkpuejRBRGh4OC1TaXY2LVFMSEtrMkpYQ0JQeHByTzdfSWhIXzJmYVNSaHgzNzlzVmQ3UkpRWE5QNkxDWDdvWS03WmRkckRVYWxYQTY1QkxBTWwxZVFpaEowajBEWjJGY2ZkRDRuRWQ1clVvckZnVW5qRNIBkgFBVV95cUxQSHZ6UURqV1ZIT01MTmdrcnBTSXAzRjNVUjB4Q3RSdU9ZMjdtbXFsV2RXQ3R5ZDQxVC1XaVFJemdVRE5LdDktQjAyUkhIcS14YUNTS2xrVjdEWks2a2dLdGZocnlKaXRrTFVUdDdaa09tdGg1b044NVlseXdWeTJuWks3cHpPNDRZZFNycGVXajFHdw?oc=5",
+   "source": "M9.news",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-06T14:48:46+00:00",
+   "ts": 1796568526.0,
+   "category": "buzz"
+  },
+  {
+   "title": "ரஜினி குடியரசுத் தலைவராகிறாரா? பாஜகவின் அரசியல் வியூகம்.. பிஸ்மி சொன்ன 2 காரணங்கள்!",
+   "url": "https://tamil.filmibeat.com/interview/superstar-rajinikanth-to-become-indias-president-valai-pechu-bismi-explains-in-detail-188037.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: நடிகர் ரஜினிகாந்த் அரசியலுக்கு வரபோவதில்லை என்று திட்டவட்டமாக அறிவித்துவிட்ட போதிலும், அவரை சுற்றிய அரசியல் விவாதங்கள் தொடர்ந்து கொண்டே இருக்கின்றன. குறிப்பாக விஜய் தமிழக முதலமைச்சரான பிறகு, ரஜினிகாந்தை இந்தியாவின் அடுத்த குடியரசு தலைவராக நியமிக்க பாஜக…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/rajini16-14641796568278.jpg",
+   "published": "2026-12-06T14:45:26+00:00",
+   "ts": 1796568326.0,
+   "category": "buzz"
+  },
+  {
+   "title": "முட்டை வீசி என்னை தடுக்க முடியாது.. பிரியாணி செய்து சாப்பிடுகிறேன்.. பாஜகவினரை கலாய்த்த பிரகாஷ் ராஜ்",
+   "url": "https://tamil.filmibeat.com/news/prakash-raj-mocks-bjp-workers-who-threw-a-sack-at-him-in-telangana-188035.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: தன் கருத்துகளை தொடர்ந்து வெளிப்படையாக பேசி வருபவர் நடிகர் பிரகாஷ் ராஜ். குறிப்பாக பாஜக மற்றும் மத்திய அரசின் செயல்பாடுகள் குறித்து தனது விமர்சனங்களை முன்வைத்து வருகிறார். இந்நிலையில், தெலங்கானா மாநிலம் பத்ராத்ரி கொத்தகூடம் பகுதியில் நடைபெற்ற அகில இந்திய வழக்கறிஞர்கள்…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/bigg111-65211796565964.jpg",
+   "published": "2026-12-06T14:06:48+00:00",
+   "ts": 1796566008.0,
+   "category": "buzz"
+  },
+  {
+   "title": "RV Promo: Vetrimaaran Losing His Touch Due to Dhanush?",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQlJPb1VuQkRyY0pZOXAtN2ZNZnp5M0xiRzlLbmV6WDhHVXlDQ2ZQNnhZWGI2Wk5yMU1pZkdETnhGWkl5YUVtQ1JVVWZuaTFFLUNxVWpsTFJEMnlURXQ4OWVMSVl3b041a0FiY0J6UVVWUDlCV3JkMzI1VGtnTDF1TWZNNVJybXYy0gGOAUFVX3lxTE5DSmE3MUo4bUlTZHhGeFRHRGpSYW9aWHVUUTQ2cU03WnRTcEJRYjUteW0yYl9GeHhINW1pdXlNbzg4cHhDd3oySDdYa2s2eGxEZDczaHNlMjVZajdwbHdCREZEZzlueVE2M3lkNDJFS056eU5vY05nMFRidlFhV1VTU0czdEsycWp6eW1pakE?oc=5",
+   "source": "M9.news",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-06T13:08:20+00:00",
+   "ts": 1796562500.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Real-life tiger escape echoes the premise of Prabhu Solomon’s Mambo",
+   "url": "https://www.dtnext.in/entertainment/cinema/vandalur-tiger-escape-draws-attention-to-prabhu-solomons-mambo",
+   "source": "DT Next",
+   "summary": "CHENNAI: The recent tiger escape incident at Vandalur has drawn attention to director Prabhu Solomon’s upcoming Tamil film Mambo, with the makers highlighting an unexpected similarity between the real-life incident and the film’s storyline. A 12-year-old male tiger, which was…",
+   "image": "https://media.assettype.com/dt-next/2026-12-06/qfcp1g8h/5c04d403-734d-47ff-91e3-c602b9dae4da.JPG",
+   "published": "2026-12-06T12:23:36+00:00",
+   "ts": 1796559816.0,
+   "category": "casting"
+  },
+  {
+   "title": "Kamal Haasan’s ‘Uttama Villain’ issue resurfaces after 10 years",
+   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/kamal-haasans-uttama-villain-issue-resurfaces-after-10-years-lingusamy-reportedly-files-complaint-against-sandiyar-actor/articleshow/136499826.cms",
+   "source": "Times of India",
+   "summary": "Kamal Haasan’s movie ‘Uttama Villain’ resulted in substantial financial setbacks for producer Lingusamy nearly a decade ago. He has since lodged a complaint with the Tamil film industry association, highlighting unresolved monetary disputes. Lingusamy estimates his losses at…",
+   "image": "https://static.toiimg.com/photo/msid-136499830,imgsize-156485.cms",
+   "published": "2026-12-06T12:20:10+00:00",
+   "ts": 1796559610.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Makkal Kaavalan star Manikandan reacts to CBFC decision over removal of the name Ambedkar in the film, says makers tried their best before release",
+   "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/makkal-kaavalan-star-manikandan-reacts-to-cbfc-decision-over-removal-of-the-name-ambedkar-in-the-film-says-makers-tried-their-best-before-release-101796556716773.html",
+   "source": "Hindustan Times",
+   "summary": "The Central Board of Film Certification (CBFC) muted and blurred references to the character's name, Ambedkar, in the Tamil film Makkal Kaavalan.",
+   "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/manikandan_1796557738649_aEuL_1796557738829_9aws_e4d52d89-b5c2-406e-b945-5d5d1be38363_nB9n.png",
+   "published": "2026-12-06T12:10:47+00:00",
+   "ts": 1796559047.0,
    "category": "buzz"
   },
   {
@@ -301,24 +409,14 @@
    "category": "buzz"
   },
   {
-   "title": "When Anirudh Ravichander’s father revealed how the 'Jailer 2' composer trained himself to become a popula",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQNGtiZDFvTzAxMDVnMk5BcnY1NFU4UXNqVUttazNQb3RSb0V3QlJHZVNIQlVJVHcybUtlV0RUWGFfUVl1V1ZrenpoR0xIQ2lRSDVYUkVhU2g3bFBiM3loMlh0Q0x2c2cwUzFtdElzTTlud215eFZHRGgxMGFjQ1dzQWU1VzZpam93YWZwSVE0bjhJVTY1UFJRY2l6SmpaWmZJQmZ4eURSQWVfZV9VcnlaOUFBTXhoamdHXzZLMWFpd2U4dmlSVXVDT1VqTEFzaGV3ZnptbmRna1Z4dEJkUm1wZmFBalo2MWFqeTg0aGROZ2VOaW56RGllY244YWdHUzBLc0lEcGF6aUNPRkxOY2w4QmlIN1pXaXFtOU1pRzNROERqeWhRSmxmd0d2NnHSAbICQVVfeXFMTTZleHFlNDJxekpZcW1jcG52YlRnNmdrY1FacXZDWnJWUjBXN1pBUzdyRTFqQ0FxRW9TaHRvUGxVQ2E0QWxHNXBGNmkzUWFvZlVDMTBDUXJpUDVYbVNBdzdiXzZ5YjU2UTJrWGw2UElVV2R6YVVTN2JqbTZFTjFhemozZmNfZmY0XzlDTGd1UEtSVGw5S3Q4cjJKdG1UeU9pYzBSUGY1SUdEOEZoTzBIOXIxaGpEREpCSE05OU9rYVhMWFB1RUFXdDRtZkYtUU55T1JjeVQ4OWxKVEs5NnNQZktneFNlMi1MeWRnOVVmQ3doRXNuTDV1M2d3Wl9QNnVnTFJhaVVTX0lSdk5LMjRPNnFsYzZwMmJ6Y1J4OVZMeDJyaG9qSFBWcFNyeDlWSXBBeFNR?oc=5",
+   "title": "When Anirudh Ravichander’s father revealed how the 'Jailer 2' composer trained himself to become a popular singer",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQNGtiZDFvTzAxMDVnMk5BcnY1NFU4UXNqVUttazNQb3RSb0V3QlJHZVNIQlVJVHcybUtlV0RUWGFfUVl1V1ZrenpoR0xIQ2lRSDVYUkVhU2g3bFBiM3loMlh0Q0x2c2cwUzFtdElzTTlud215eFZHRGgxMGFjQ1dzQWU1VzZpam93YWZwSVE0bjhJVTY1UFJRY2l6SmpaWmZJQmZ4eURSQWVfZV9VcnlaOUFBTXhoamdHXzZLMWFpd2U4dmlSVXVDT1VqTEFzaGV3ZnptbmRna1Z4dEJkUm1wZmFBalo2MWFqeTg0aGROZ2VOaW56RGllY244YWdHUzBLc0lEcGF6aUNPRkxOY2w4QmlIN1pXaXFtOU1pRzNROERqeWhRSmxmd0d2NnE?oc=5",
    "source": "The Times of India",
    "summary": "",
    "image": "",
    "published": "2026-12-06T09:53:00+00:00",
    "ts": 1796550780.0,
    "category": "music"
-  },
-  {
-   "title": "Ancy Sojan shares her admiration for Thalapathy Vijay's films",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX052MFRtNEprZFNJdjIyamZ6TVNwSGd1cnh1eFBaN0E1enlleHlZTmI1UllYNkE2bVpJM1ZhZG1URkNBSXVCUl9GNTZGY25KRWJiY3R2dGZpc0JOa3FXdm45QmRwQlJnTzkySGNoeXkwSEFMbTRuaGJNcVZKaTdaWGtjbUNxRDB6Mk4zNXpLU0xjSFQ5bWJWRjE3ak1ITEVTNkJsLWRWbkNWeWt2czZVcjI1b3R3N1hYYW41YmhSNHdfNVpkMVE?oc=5",
-   "source": "Onmanorama",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-06T09:37:38+00:00",
-   "ts": 1796549858.0,
-   "category": "buzz"
   },
   {
    "title": "Anirudh Ravichander and Kavya Maran's varmala moment steals the show in unseen Greece wedding...",
@@ -329,16 +427,6 @@
    "published": "2026-12-06T09:35:12+00:00",
    "ts": 1796549712.0,
    "category": "music"
-  },
-  {
-   "title": "Trailer for Vijay Kumar-Anandhi's Arivu out",
-   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/06/trailer-for-vijay-kumar-anandhis-arivu-out",
-   "source": "Cinema Express",
-   "summary": "On Saturday, the makers of Arivu unveiled the official trailer for the upcoming film. Kazhugu -fame Sathyasiva has directed the upcoming film, which opens on December 11. The trailer opens in a scenic village on the mountains, where a teacher, played by Arivu sets out to recruit…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-06/8d5w3cpl/Arivu.png",
-   "published": "2026-12-06T09:12:17+00:00",
-   "ts": 1796548337.0,
-   "category": "trailers"
   },
   {
    "title": "Dhanush's 'D56' gets cinematographer change; Om Prakash replaces 'Lubber Pandhu' fame Dinesh Purushothama",
@@ -371,16 +459,6 @@
    "category": "buzz"
   },
   {
-   "title": "இரா.சரவணன் இயக்கத்தில் நந்தன் 2.. வெளியானது ஃபர்ஸ்ட் லுக் போஸ்டர்.. எகிறும் எதிர்பார்ப்பு!",
-   "url": "https://tamil.filmibeat.com/news/nandhan-2-first-look-poster-yogi-babu-and-aditya-madhavan-star-in-ra-saravanans-next-188021.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: கத்துக்குட்டி படத்தை இயக்கி இயக்குநராக அறிமுகமானவர் பத்திரிகையாளர் இரா.சரவணன். அடுத்ததாக உடன்பிறப்பே, நந்தன் உள்ளிட்ட படங்களை இயக்கினார். அவற்றில் நந்தன் படம் மெகா ஹிட்டாகி பலரது வரவேற்பை பெற்றது. அந்தப் படத்தின் இரண்டாவது பாகத்தை உருவாக்கும் பணிகளில் இறங்கினார் அவர்.…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/sarav-23891796542396.jpg",
-   "published": "2026-12-06T07:34:05+00:00",
-   "ts": 1796542445.0,
-   "category": "trailers"
-  },
-  {
    "title": "Asareeri first look poster: When to watch Fahadh Faasil's Tamil thriller in theatres",
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcktvNl9ZeWJSMXB1dlk5Vnh0VXI4NXNiZk1mb29lQldJX1JuVlU0MEV5RTFSaEhvR3pmWFlvT2xfTkxxcGw4Tk9LTzZlR2FzTmZ0ZmxiTjJka3lHckp3Nnd3REI4Z0lWQUdKNHhHMUc5SGVzNXIxUkFfcEtLdFd3cWhoMUNsRUREeTVGSDVOeW9DVkdhT0gzdDI1bEU3cWxRSUE3TTZ3SnA3UEhFREdiazBNdFR5eGFjSnVtcDlHSFZ5Ukt6SHdybW9tSFczWUZxMWpoSDFqbTZpUVZETXFoZWZTTTluVFVGeGN5RDhXcXdRVkVVdmJlYVV4alQ?oc=5",
    "source": "The Economic Times",
@@ -391,16 +469,6 @@
    "category": "trailers"
   },
   {
-   "title": "AR Rahman faces copyright complaint over 'Jai Jai Ram' from 'Ramayana'",
-   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/ar-rahman-faces-copyright-complaint-over-jai-jai-ram-from-ranbir-kapoor-sai-pallavi-yashs-ramayana-rise-of-a-legend/articleshow/136495075.cms",
-   "source": "Times of India",
-   "summary": "AR Rahman is involved in a copyright dispute over the song 'Jai Jai Ram' from 'Ramayana: Rise of a Legend'. Saregama has filed a complaint, alleging that the song uses music from an earlier Tamil song without permission. The Delhi High Court issued notices to Rahman and others…",
-   "image": "https://static.toiimg.com/photo/msid-136495079,imgsize-104984.cms",
-   "published": "2026-12-06T07:26:09+00:00",
-   "ts": 1796541969.0,
-   "category": "music"
-  },
-  {
    "title": "இப்போதான் எனக்கு நடிப்பது மாதிரியே இருக்கு.. முன்பெல்லாம் கிளாமர்தான்.. ரம்யா கிருஷ்ணன் ஓபன்",
    "url": "https://tamil.filmibeat.com/heroines/ramya-krishnan-says-she-is-finally-acting-now-i-did-more-glamour-roles-as-a-heroine-188019.html",
    "source": "Filmibeat Tamil",
@@ -409,16 +477,6 @@
    "published": "2026-12-06T07:19:47+00:00",
    "ts": 1796541587.0,
    "category": "buzz"
-  },
-  {
-   "title": "Fahadh Faasil-starrer Asareeri's first look out",
-   "url": "https://www.dtnext.in/entertainment/cinema/fahadh-faasil-starrer-asareeris-first-look-out",
-   "source": "DT Next",
-   "summary": "CHENNAI : The makers of director Premkumar's eagerly awaited upcoming Tamil thriller, 'Asareeri', featuring Malayalam star Fahadh Faasil in the lead, on Saturday released the first look of the film, much to the delight of fans and film buffs. Taking to its social media timelines…",
-   "image": "https://media.assettype.com/dt-next/2026-12-06/5f77zz8g/1-14.jpg",
-   "published": "2026-12-06T07:15:01+00:00",
-   "ts": 1796541301.0,
-   "category": "trailers"
   },
   {
    "title": "ஒரே நாளில் இத்தனை படங்களா? டிசம்பர் 11-ல் பட மழை... களைகட்டும் தியேட்டர்கள்!",
@@ -439,16 +497,6 @@
    "published": "2026-12-06T06:20:00+00:00",
    "ts": 1796538000.0,
    "category": "buzz"
-  },
-  {
-   "title": "Train box office day 2: Mysskin's action thriller doubles its collections",
-   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/06/train-box-office-day-2-mysskins-action-thriller-doubles-its-collections",
-   "source": "Cinema Express",
-   "summary": "Train box office day 2: Mysskin's latest outing as a director, Train , has doubled its collections on the film's second day in theatres. Vijay Sethupathi leads the cast of Train , which is Mysskin's return to direction after six years. According to box office tracker Sacnilk ,…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-07-12/kjhm3cyf/Train-2.jpg",
-   "published": "2026-12-06T06:04:33+00:00",
-   "ts": 1796537073.0,
-   "category": "box-office"
   },
   {
    "title": "Atlee Bringing Suriya and Karthi?",
@@ -498,6 +546,16 @@
    "image": "https://images.filmibeat.com/ta/img/2026/12/avm-21951796533584.jpg",
    "published": "2026-12-06T05:07:20+00:00",
    "ts": 1796533640.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Rajinikanth's 'Sivaji: The Boss' to re-release on December 11 ahead of Superstar's birthday",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeS00TkthbTRrdmtOVEhBd25qcFRuekM4TndfNHhOQ3FORjNzd0xPU0Y4NE5hRmV3ZVh4ZmpEanF5TkdxZVBLeUExWUF6SHp5M1o2S0pWTmRHVUtDWmpidk9ZTFp1Z2NIbHFHanRQcWQ3MUxWRUtSR0JjWVJWWDRhcVh3VXdJbnRoTXRka3k1NTBORV9CZFpXejdlTTdaa1Y5TVJmZ1VDYnRyMjM0OXg1dGY4NjRfeERObTh1bnhxN3VuYVFLc2RVYVQyWDFhbmhSSUdSbU5EeWt6a0lMQ1HSAeMBQVVfeXFMTWZId19XSno0b1h1SGFUNjZ4T05iUmVlcWllSTUxbEZlNGY4YllfVExfOG1CbWVYQWhBeG4ydTZpOU5QQ2Fqa215b2NXV3FZdVNaSEY4WjFwczk3cHJYUm5pTGthTXBJNGZmeHo4eXk4b2lKVjlRam1QcGJvNnBBU3lLNjVWTTZSa18tTERtOWNxbnBhcXVyZEluS015czZ3MmRiRV80amZ5NXFLUGFKXzJCTVd0NXVrclJwWmhJalNYVF9lM3BkYWM1bm5EWFhHQzFtTHBqWE81Q3pWdmc0Vzc3QTg?oc=5",
+   "source": "Mathrubhumi English",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-06T04:54:50+00:00",
+   "ts": 1796532890.0,
    "category": "buzz"
   },
   {
@@ -561,16 +619,6 @@
    "category": "box-office"
   },
   {
-   "title": "Ramayana and Dhanush’s OM get box-office forecasts, not victory laps",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xTnBaY1NsLWFlRmt1OVN6VGdVTVl5NWNfelp3b0l5b0FRU2FyTkZzYWFCVUxkQ1ZwcVBfQkdjVjV6eDRSQ0s1Q25MUEREeklB?oc=5",
-   "source": "Digg",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-05T18:20:14+00:00",
-   "ts": 1796494814.0,
-   "category": "casting"
-  },
-  {
    "title": "Atlee Plans Dual-Hero Comeback with Suriya & Karthi?",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeHpiaDlQa2xWc3h2QXZXSERJVDFwTnZhVzR4QV9RbG5pZkYtYmo0YmNSTkNyVllzZkQ3UFlxamh5MHdHdXlsZE1zT0s3M2VwSmQzZHpCQVdUeHpyeHV0NThwa24yNl9qVVkyal84TkVadFlUc2RMbjVOQVJ0eVZob9IBhgFBVV95cUxQZ3B6X19HM25WZ1FjNHlnWmo5U0FlZHFWZnp0Wm9QUlVReUtZeFBzSk5rYWJkbllyQURfazhjTUpkWk13a1dnLUhHOWRVMVFUTDVZbjZIQmx6Mk1MZWJXckpGemx3OWhDSGphMFlLR0F5Mmo4YmgyVWdCbm8zMko3QURZYmlIQQ?oc=5",
    "source": "M9.news",
@@ -578,16 +626,6 @@
    "image": "",
    "published": "2026-12-05T17:41:30+00:00",
    "ts": 1796492490.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Don’t think of a blue elephant: Censor Board faces backlash for 'erasing Ambedkar' in Makkal Kavalan",
-   "url": "https://www.dtnext.in/news/tamilnadu/dont-think-of-a-blue-elephant-censor-board-faces-backlash-for-erasing-ambedkar-in-makkal-kavalan",
-   "source": "DT Next",
-   "summary": "CHENNAI: The dreaded scissors of the Central Board of Film Certification – Censor Board in popular parlance – which stood by and watched while clearing a string of testosterone-y mass-market films recently, has found a problematic element in the latest Tamil film, ‘Makkal…",
-   "image": "https://media.assettype.com/dt-next/2026-12-06/fb8m5un3/1-6.jpg",
-   "published": "2026-12-05T16:48:16+00:00",
-   "ts": 1796489296.0,
    "category": "buzz"
   },
   {
@@ -681,16 +719,6 @@
    "category": "buzz"
   },
   {
-   "title": "சப்ஸ்கிரிப்ஷன் பஞ்சாயத்து.. கூலா சப்ஸ்கிரிப்ஷனை தொடங்கிய நடிகை.. மாத சந்தா எவ்வளவு தெரியுமா?",
-   "url": "https://tamil.filmibeat.com/television/archana-mariappan-launches-instagram-subscription-187993.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: சோஷியல் மீடியாவில் தற்போது இன்ஸ்டாகிராம் சப்ஸ்கிரிப்ஷன் குறித்த விவாதங்கள் பெரும் பரபரப்பை ஏற்படுத்தி வரும் நிலையில், நடிகை ஒருவர் தற்போது சப்ஸ்கிரிப்ஷனை தொடங்கி அதற்கான கட்டணத்தையும் அறிவித்திருக்கிறார். சீரியல்களில் குடும்ப பாங்கான ரோலில் நடித்து வரும் இவரா இப்படி என…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/1-30131796471540.jpg",
-   "published": "2026-12-05T11:53:35+00:00",
-   "ts": 1796471615.0,
-   "category": "buzz"
-  },
-  {
    "title": "'Sandiyar' title row revives 'Thevar Magan' controversy as Kamal Haasan's old interview goes viral",
    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQM09FVlU5cHFvdzRNbHlJNDJiZHlNTVNPRmJvM2dBUDM1eUdxY2trSnpoVlpSemthZ2JpRjEtc2VHVHhKbnJYa0VxWmtYRkt3ZXRMT0lNNXk3VmVKWUd5MktrOUVGQzBVODBvdkdXcF9oMDFaY2JkOG1UVktzTVYxWmV0NUVBcnpBQzZrYktvdlFNbDZrTEREMGlzSlpjWTZxbnk4QjJfanRRM1JMQTNkdDVGa2xLR2hXOXhQeEhGSF9NSWFRMWJ3Y21PTzg2M3g1WHFIOGNZc3g5Z2JrRmZsVWxnVGVsV1JPaENLbHl4R3gtU1dBbzB5azllYW54SGduRGxmclpSZFJZOGcyQk1LTUpxYUFMZ9IBmwJBVV95cUxOYUd0QmU1T1o1Y3JQRlNob21mb2NNZU5laDJuM1JBRlpiQlZjTmZ5aWQ5RHdEakZ3LVNxd1Bja19uc3kta1V1TFRlWTlGTHZHVmdvR0NlUjBQaXFSQURuS3d0anNHTkRoNXN3YVRMblM5bTBjODN6OVNxSnNQN3d4VTFrMW1JVGNSM19xdkxyMlJlcTJPdTllWmJUZEVwMnBOY2o4OTlHVDNfMFZ2aWV1cmxCVlpWMDBfS3pOdlNxQ1RpT29na2FxTVFuekFoNVA5bWN1QUJzTmxPMm44SGtTa3FfZW5LaHYydjNSUnZmYWdBbzZEOVF5NmtqQlhXN2NsOUNQZVc3VG9xVHZMRmVjNzgyQ3NfZG0xSkNR?oc=5",
    "source": "The Times of India",
@@ -698,36 +726,6 @@
    "image": "",
    "published": "2026-12-05T11:47:00+00:00",
    "ts": 1796471220.0,
-   "category": "buzz"
-  },
-  {
-   "title": "இந்த படம் ஓடலைன்னா அப்புறம் நடிக்கவே மாட்டேன்.. டைரக்டரை அதிர வைத்த டாப் நடிகர்.. என்ன ஆச்சு?",
-   "url": "https://tamil.filmibeat.com/gossips/top-actor-warns-director-and-sayss-if-this-movie-wont-run-i-will-quit-cinema-187985.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: ஏற்கனவே டாப் நடிகருக்கு சினிமா மீது கடந்த சில ஆண்டுகளாகவே பெரிய நாட்டம் எல்லாம் இல்லை என்பது போலவே நடித்து வருகிறார். நடிப்பைத் தாண்டி தனது விருப்பங்களை ஒவ்வொன்றாக நிறைவேற்றும் முயற்சியிலேயே நடிகர் இருந்து வந்த நிலையில் தான் அவருடைய மார்க்கெட்டும் சரிவை சந்தித்து…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/gossiptalks1200-38761796468589.jpg",
-   "published": "2026-12-05T11:15:03+00:00",
-   "ts": 1796469303.0,
-   "category": "buzz"
-  },
-  {
-   "title": "ஸ்ரீகாந்த் தேவா இசையில் வெளியான ஜெயில் மேட்ஸ் ‘ரா ராட்டம்’ பாடல் எப்படி இருக்கு?",
-   "url": "https://tamil.filmibeat.com/news/srikanth-deva-composing-jail-mates-movie-rarattum-song-out-now-187989.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: இயக்குநரும் நடிகருமான கே. பி. ஜெகன் இயக்கத்தில், அவரே முதன்மை வேடத்தில் நடித்துள்ள 'ஜெயில் மேட்ஸ்' திரைப்படத்தின் இரண்டாவது பாடலான 'ராராட்டும்...' என்ற காதல் பாடலின் காணொளி வெளியாகியுள்ளது. விஜய் வர்மா மற்றும் சனாஷ்கா ஸ்ரீ இடையேயான காதலைத் திரையில் கொண்டாடும் வகையில்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/raarattum-11951796469137.jpg",
-   "published": "2026-12-05T11:12:39+00:00",
-   "ts": 1796469159.0,
-   "category": "music"
-  },
-  {
-   "title": "பிக் பாஸ் வீட்டில் வாசன் – ஜேசன் மோதல்.. யாருக்கு ரெட் கார்டு? ஈவிபி முன் குவிந்த ரசிகர்கள்!",
-   "url": "https://tamil.filmibeat.com/television/vasan-vs-jason-clash-inside-bigg-boss-house-who-will-get-the-red-card-187987.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: சமூக வலைதளங்களில் எந்த பக்கம் சென்றாலும் டிடிஎஃப் வாசன் மற்றும் ஜேசன் இடையேயான சண்டை பற்றி விவாதம்தான் பரபரப்பாக பேசப்பட்டு வருகிறது. இன்று சனிக்கிழமை என்பதால், பிக் பாஸ் நிகழ்ச்சியில் விஜய் சேதுபதி யாருக்கு ரெட் கார்டு கொடுத்து வெளியேற்ற போகிறார் என்ற எதிர்பார்ப்பு…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/vasan11-32791796468723.jpg",
-   "published": "2026-12-05T11:07:12+00:00",
-   "ts": 1796468832.0,
    "category": "buzz"
   },
   {
@@ -881,6 +879,16 @@
    "category": "buzz"
   },
   {
+   "title": "‘Will pay them Rs 1 crore’: Train producer challenges audience to guess plot before interval",
+   "url": "https://indianexpress.com/article/entertainment/tamil/train-producer-challenges-audience-guess-plot-before-interval-rs-1-crore-bet-10992568/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/Train_911569.jpg",
+   "published": "2026-12-05T06:05:46+00:00",
+   "ts": 1796450746.0,
+   "category": "box-office"
+  },
+  {
    "title": "TIPS Films Makes Kollywood Debut: Announces ‘916’ with RJ Balaji & Soubin Shahir",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeENVb3J0akhPTnNYdzJrS05LWXlRTkZ4TldrX0J3elVGOWZSdk4yQjRIMUdMdy1aVU9LalQ5MDJjTF9yZjBIcm5JamRtVThGMnJ6SUJPLTlPaUhObkJyNEY4R0IyM0gtRksxNTc4Wk94UHNHTS11b1JjcHFkSE51S1dabDBlNU05ZU1wSnktUXgzV0txbzhVdDZOeVQtSnJSN1RWTVlKT0FJZ3ZONFJybV9RWFVzN2hVWk1Tcno1aHBWaEp5?oc=5",
    "source": "Deccan Herald",
@@ -941,6 +949,16 @@
    "category": "ott"
   },
   {
+   "title": "Suriya's Scene Now Streaming On OTT: Here's Where You Can Watch It Online",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3E4ci1KUDRyNFpwQV9DTUp5N0IyZGdwVmJhWHhTbGc1bzMwZnRKUE1jSkVXTzMtYlA4bTF2dGNnbnhTWVpMcnZhN0xDUGZzZ2NTVHpPMllZby1uQ2JtM0dJZXpRYVUyVnI4ZnNzem9UZFlTNHo3c3c5LUdqZzMzUXJ3SktpYWxMdDd2azBBS29zaVYwbWtIZ3I3UGJaczRxa093dHEtSUpkZ2xiWUZPVG9kV1gxb3hoZDRBTA?oc=5",
+   "source": "NDTV Profit",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-04T13:53:13+00:00",
+   "ts": 1796392393.0,
+   "category": "ott"
+  },
+  {
    "title": "Tamil, Malayalam, Telugu And Kannada OTT Releases: Scene, Mookuthi Amman 2; Movies, Web Series To Watch This Weekend",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTVpJUElQQ0Y2YzRMdlZLY2NBVzdrc0haZGlwUG5rMUtvN0xFeVJoYjB4dTQ5dDdhWEM0WWRhYkZta1ZmXy1fVnNmaW5CeUI5MTBXekxUbk1Wb2ZwQlprMlBnbGVUQS1EWjdVZGdyeXJQTGIxbElfWDRkc0JjMTFEOEFJWldwUmtCdXhRU2FqOHFuX0Zwelh0RWRQMVlfMUtQZ3FNUnlRVWI4SmpYLXNTV2x0anN0bHFGUG5wbHhlbVlFWVRUR0ZxcVRfbV9McnNXNmlDZHBob1dBVEU4MV80eFZfNTNoMWo1VWUxcmV3UG0tZw?oc=5",
    "source": "NDTV Profit",
@@ -971,14 +989,24 @@
    "category": "ott"
   },
   {
-   "title": "Scene OTT Release: Suriya’s Rs. 302 Crore Grosser Now Streaming on Netflix",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT2YtZndVQS1Cb285b2J4NWtUNHFDVHBMZUdRVmVyLVZYckdRcE1uU09YekNVVkdtcHNYYjBhUExqM05mUVhBMWxObGZzanhBdk5RVGxzYXlYOVpYdEJMa0I5Sl9WXzhBRDAxeVA0enAwTk9OQlpZd3RCV2tnYjhNaGZVVHpiQnNUcGUxTE8yYUVhY0xwSUh0ZU5ucUtGdw?oc=5",
-   "source": "Telugu Bullet",
+   "title": "Scene Tamil Movie: Release Date, Cast, Story, Ott, Trailer, Photos, Reviews - Filmibeat Official",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNS19GRXVDNG9DcFIzb3V5VDB6QW01bmR2Ny1NenIwWTlITkhSRmp2bE81T0VndUJIS25CYlhwTUg2OGdFNEppUTU3NFpGbzdhREJoREo4b3JuZG50NVVWaHo4TmZyaG8?oc=5",
+   "source": "Filmibeat",
    "summary": "",
    "image": "",
-   "published": "2026-12-04T08:42:46+00:00",
-   "ts": 1796373766.0,
-   "category": "box-office"
+   "published": "2026-12-04T08:00:00+00:00",
+   "ts": 1796371200.0,
+   "category": "reviews"
+  },
+  {
+   "title": "Jailer 2 Movie Photos",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43c3R3TE9kMlBrdWcyVUhvMnVGUVBub1pnYmRIM1VRSVJ2b29lTlJKS21jTXU2aWo1SXliUnBhenJTdmUzSThjNndRWVJWNHJ6V3ZUS0h6Y2txZjZ4ZVZnT3hB?oc=5",
+   "source": "Filmibeat",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-04T08:00:00+00:00",
+   "ts": 1796371200.0,
+   "category": "buzz"
   },
   {
    "title": "'Train' Twitter review: Vijay Sethupathi impresses fans as Mysskin delivers an engaging thriller",
@@ -1011,34 +1039,14 @@
    "category": "reviews"
   },
   {
-   "title": "Train Movie Review: What's Good, What's Bad In Vijay Sethupathi's Tamil Film?",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSGhwN21sUlB5cGRDb2w4QUtDdUdmZEJ3LUdpM3B5SWdwR0sybVN3UlhWZ0FnY0U3MWM3dnptRC10Y2llY2pBcnBENXEwLXdXa0dyQ3RqQzdXVzhWeGNvT1cyX2JwczNjbTBIekhmV0ZnY19OS2ExUF9LYXRETHlHQVRyb2xNSHI1WEs5M0pWanFZdG5tLXhzbUdIV3diaUNJaEFxYUNESGVvOWxla0R4WmJPejZGRTJneC1ORVI2dGo?oc=5",
-   "source": "Oneindia",
+   "title": "Mysskin wrote his debut film for Vijay but never told him: ‘Your dad would have changed scenes’",
+   "url": "https://indianexpress.com/article/entertainment/tamil/mysskin-wrote-debut-film-for-vijay-never-told-him-your-dad-would-have-changed-scenes-10989859/",
+   "source": "Indian Express",
    "summary": "",
-   "image": "",
-   "published": "2026-12-04T03:47:06+00:00",
-   "ts": 1796356026.0,
-   "category": "reviews"
-  },
-  {
-   "title": "Rajan Vagaiyaraa Trailer | Rajan Vagaiyaraa (2027) Tamil Movie Official HD Trailer, Teaser & Video Songs",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUZzFRdEhrUlZxOE5FYjN3QWEwNzZILUJUY3IwTlB5cW5IYnVmSVVLaUVpMVRrXzQ5Zk40QWg1Tk5NTmtEbWptSlNKRWZ0YzRSTDR0VHNZeHhNVml4N2pEYm9ING9tY01PcFVjNWp1SE9WV0NManc?oc=5",
-   "source": "Filmibeat",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-03T15:14:31+00:00",
-   "ts": 1796310871.0,
-   "category": "music"
-  },
-  {
-   "title": "CE Year in Review 2026: From Jailer 2 distribution, 1000-crore fixation, and more: Biggest takeaways for Tamil cinema",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY3dDa2xTU2Z0dnBIRG1JeHVSbzVGNTV1ZGZWa1JvT0I3VVpDb2VhYXJBem42NmpCaFU4ZzZKdnpQUzZNVWktTGRxelhfMzRJTXA5VFZpY1BBZmRvWnp0WnhKMGUtUTZuRGNwMUEyNUZrU2hCWXVtSlZCczdWYjROSTQwUG55RGxlUVpqWEVjVGJtd1ktaXpvYUt2MmN1V2s5MVZUaVNyMDJRZ0YyOWl6UGFWQ1VFMHdoUld2b2Exc1RTc01ScG9HTW5PZ0hOUjJ3c2Ywc0ZWajlqNnp4YnFCRzlNMi1aZ9IB8wFBVV95cUxQcE1yY1MxZjJVR3o1WXlYTUhxMUpPRzlkanZVR1FrSjIwRzNtVDMxR0dKOGlVM1JLamZRWUthTkFrVFowQ25WWmVFUlRjS1ZqTUNpLUc2WWhUUTE0ZU1qRG04QTlFZkRWVG5RZG1TMmxLZklmMjN1WVppX09tY29wc1BZaWMyWXJ6dGw0ZEJ3dGZ2akdpS1U4MC1BWUtoOGJGNW5iQU1UTDh3VUF0T1NJTXVlRWdCWEVNaGk0RmVpMkhpejhjMzdlOHoxNnJMNDVLU3ZlVVJIcHlod0kzbmpqZklhY2pGcl9JYjNrSFNRbkNHdzQ?oc=5",
-   "source": "Cinema Express",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-03T10:33:07+00:00",
-   "ts": 1796293987.0,
-   "category": "box-office"
+   "image": "https://images.indianexpress.com/2026/12/Mysskin.jpg",
+   "published": "2026-12-03T11:06:05+00:00",
+   "ts": 1796295965.0,
+   "category": "buzz"
   },
   {
    "title": "OM Tamil Movie (2026): Release Date, Cast, Ott, Review, Trailer, Story, Box Office Collection",
@@ -1051,16 +1059,6 @@
    "category": "box-office"
   },
   {
-   "title": "Hanuman Ansh OTT: Tamil Critics Intentionally Hating It?",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLUZ0TUpfeTRnWUk0aWxkRnRSZkg2UUF3Y0NBZVdCeWJ4LTJBRklPVVFVaUw5N3dXem4xbFNwLWtUelNzUHFwaTZRWXo0VFE0VURmdGJmaFE0eXBZRGtQa3RwZ2FBVWNVQmYtN0l6QVlzN0lsa083S3EtMFRvQ0J2N2N0S0p1X2UwcTRFR1hRUEFuUEZfNnJ30gGcAUFVX3lxTE5vMEltMXE1Wms0ejNMSzRhM3NWMzYtM1VtemxDTHRCR25sR09kVmo1eWtQcEdLRTFaWkpFN211bkNNMWd0RXVsWmoxVUdSYUpWUTR1OVZhYjRCMzF3NkNSdlpmSUxNVGw1Nmc0Z3FHdVhJazBqa0YxcEVpZGk0SW9xMmxFRm9VeTBaVzhzOGV2R0EtN0NWWnBmalowTw?oc=5",
-   "source": "M9.news",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-03T02:40:40+00:00",
-   "ts": 1796265640.0,
-   "category": "reviews"
-  },
-  {
    "title": "'Scene' box office collection day 27: Suriya's film crosses Rs 269 cr worldwide; earns Rs 15 lakh ahead o",
    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNOHRTeWp6cmZlM0xxN083dGhkdlRuaE8tS3BEQTJGcUx4alNWYjZLVS04SWFFQjNYMHY3MDEwam56OTFSRVRkSWdhRmc5ZHFib2tpMllyN2RrZUtlT0ZqRjBLVjR1WHV5NEcyWVJpWGJwZzd6RVVzMnZyaExFV1RrcmJkOE9sVlFLM0Jtc0JHaktLbUJZOU1wWmVGbE9Hc0NNM3Q3NC1IdG9WNXdvcEpGcXFMYVQwZC1PWkNacGtMTWhtN0p1NndXWjdXdzQzb2ZldS1EZmpNcVhXZF9QTUQ4aGZ2alNjaWpVSkFqendERkdmbm01TXNta20xZE84aFFMU0IweEVQWmxLYktaUlZkVkFLcXh3SmVGUDJuSXBiaUd5YXJvcWx6MTlUamgzaHRpVFHSAbcCQVVfeXFMTTVaM3NRSUdBYTFXMF9LQndDeTZBdXRycWxwOElreGxvNHYzeEZSZ3IyZVE3Y2hlSTB0V1Z2LTdVckVlZmgwRU45MGFEOVVLTkZvc1RaaEZvdHlISkU3aUs3S3A2X2N1Q3dQaXJpNVhySWtBWVVjSFBsVEZoLXRJMjh3cC12Skd2ZjVHejdGcThMVnk2ZFZ5NWJMT3Bqa0JvQWhxQWNKTUxfNUVGdmxSS0YtUnBEM2NUaEZoYWtRekpZcFd6RFlFSzVYYlNCSm0zSlFETFR4ZWVpalVtTWhYclFKWTVFVEM0dk1JZ3J2VFZVVGRpR0g1NTl2dDEwWmJMem84RGlEYzN6S3BpemVDSldTbDB6RnE3OUQ0N3dXcVV5ZE1pWEV1VWNDRk5tdmZtQmV0U29GZXM?oc=5",
    "source": "The Times of India",
@@ -1071,13 +1069,23 @@
    "category": "box-office"
   },
   {
-   "title": "Pradeep Ranganathan’s New Look Viral: Following Dhanush?",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT0g5MWRWZHNDWUV0Sy0yaFhzTEVTTGlDVTZLUjg0X1FMZ2l4X2xXY0dFRWJDR3AyOEJEbzBXYjZDT1RuTXZYbnFja2pKenRVczVKWFJZbkYxRTl6bUV0bmNCYnJUX3VtalBQVGd6WF9zT21ZMkp2WWhZT2xrbVVDQVhZbjJIVFBzOXfSAY8BQVVfeXFMTi0yWW9ZcHZWUVNMZE1OamdtWE9oMFBzWWtzZHcwUjAwbVlQRi10UDJVY3VKLWdTNUZ3UW96U2c2Qlo5VVE4NnNNa0lVak5mZ2xxVE9hTlkzS2ViTWRsV2pIR3BUQ1ZTZ2h5RzhoQVdBczJrUTNadEJJWU1lc1ZuWEVBRDhzMkRDMGxMSEJVOUU?oc=5",
-   "source": "M9.news",
+   "title": "‘A villain role’: Rajinikanth tells Karthik Subbaraj he wants to play ‘unredeemed antagonist’",
+   "url": "https://indianexpress.com/article/entertainment/tamil/rajinikanth-tells-karthik-subbaraj-he-wants-to-play-villain-in-his-film-10988225/",
+   "source": "Indian Express",
    "summary": "",
-   "image": "",
-   "published": "2026-12-02T05:45:36+00:00",
-   "ts": 1796190336.0,
+   "image": "https://images.indianexpress.com/2026/12/Karthik-with-Rajinikanth.jpg",
+   "published": "2026-12-02T12:44:15+00:00",
+   "ts": 1796215455.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Vijay Sethupathi lost Rs 17 cr on Kadaisi Vivasayi: ‘But respect I earned was immense’",
+   "url": "https://indianexpress.com/article/entertainment/tamil/vijay-sethupathi-lost-rs-17-cr-on-kadaisi-vivasayi-but-respect-i-earned-was-immense-10988132/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/Vijay-Sethupathi-Pocket-Novel-Look-2.jpg",
+   "published": "2026-12-02T10:05:54+00:00",
+   "ts": 1796205954.0,
    "category": "buzz"
   },
   {
@@ -1109,6 +1117,16 @@
    "published": "2026-12-02T00:30:02+00:00",
    "ts": 1796171402.0,
    "category": "trailers"
+  },
+  {
+   "title": "Trisha Krishnan says ‘no interest, inclination’ to join politics, issues statement",
+   "url": "https://indianexpress.com/article/entertainment/tamil/trisha-krishnan-says-no-interest-in-joining-politics-issues-statement-amid-rumours-10986845/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/08/trisha1.jpg",
+   "published": "2026-12-01T12:16:35+00:00",
+   "ts": 1796127395.0,
+   "category": "buzz"
   },
   {
    "title": "‘Aachi Aachi’: Meet the singers behind Mani Ratnam-AR Rahman’s ‘Inji Vellam’ track",
@@ -1161,16 +1179,6 @@
    "category": "box-office"
   },
   {
-   "title": "Vijay Sethupathi’s Train: Release Date, Cast, Story",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83WHZfT0JLLTlmNEotRDlzM3Y2WEN1NjZfWmo0TldrbjBaTXlYdGRGY1NTS2phRnlmNm9va3VXUldtTG5FUXJNLTF0NjBGQ1B3SUVxLUloS21KM1ZsVlp2Rm43QjQ5dGxTWVBYaXhpd2RHMDREVHBDMmQzV3J6Y1U?oc=5",
-   "source": "EkSukoon",
-   "summary": "",
-   "image": "",
-   "published": "2026-11-30T03:52:59+00:00",
-   "ts": 1796010779.0,
-   "category": "casting"
-  },
-  {
    "title": "'Scene' box office collection day 24 vs 'Mookuthi Amman 2': Suriya's film stays ahead of Nayanthara starr",
    "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNNGxMN1RDRzMwZGkyVG81N0N4cjZrdlZfejhMbEwxSVNDTk5HSXR6SWNMWnF4azNzU1RUQm1fazJpNU4tcHVNS3NzWEROMWtuSVhEQmpydnAyNTB0QTBiV3VPUmZmazdYNmhOdk03cFZMNnNVcV9RdFozb0t2VG5jZTBaRXFlbXhocUgzNXlkdkxkN1dlTS1GOTYyal9YNXdKd3F2NnUtc3lKVWFFRkFENTVrQVh5U3V6RnNqZGo0MS1zTW5nMUljT2VKNU10U01FOUlRcnRuQzBLb2g4SUZFQW1hRk1QU3hsa3I5STF5VTh4RzlBLXNKZlJMd2JVakV2TmFKQzVMa3F0OWdQUjJJNGpIQ3JvVHpPS1hOM2phWHVNRzk1ZEdsVHMxU2wzb2JqSlNuTXJwNGFFdmlrT2UwTWVQbldCN2lNNlJ1NlVR0gHTAkFVX3lxTFBIX19SZWx5c21IbzhFVGdFN2ZqdWFweS1sbXdlcWpjYXFhRnNuaGlqOFZPbUo4d3JQM19JZV8yUUFWV1ZxQk1HbG5LNjQ5alpiVXBNaTY5R1pPLWU5aTBfMXpFczk4YVNraWZ3UldKWkhuWFlTLVYwdFBWN1AtWE9KMlB3LTgzRmk0Q1lxQmJKUVpmOF93U1kzZ0ZjQTJhVXdCTV90UHE5TldydS1qTTUwNUdaT1hJYVhtdFg0ZTVMeTg2ZHNXejFOTC1fUmVIa19mWlN5TWszZ0FPYXR1NkNhLWxmRmFucHpCX0lDLXhsbDRKMVdUV1NGT01acFpsdTIwQmFCdnp3RGhKckw4Z1V6WmtnaTBYZ19JMkZXNC1OX2NnUkZNOGJhT3VwR2ppeHBlcVdTQ0t1b3lJYUl0LXBtNTZ2RWFkejJheEZwaGQtenpMZw?oc=5",
    "source": "The Times of India",
@@ -1181,6 +1189,16 @@
    "category": "box-office"
   },
   {
+   "title": "Soundarya Rajinikanth drops unseen photo from Anirudh Ravichander wedding: ‘My heart is so full’",
+   "url": "https://indianexpress.com/article/entertainment/tamil/soundarya-rajinikanth-drops-unseen-photo-from-anirudh-ravichander-wedding-my-heart-is-so-full-10983371/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/Soundarya-Rajinikanth.jpg",
+   "published": "2026-11-29T09:41:00+00:00",
+   "ts": 1795945260.0,
+   "category": "music"
+  },
+  {
    "title": "Suriya's Scene heads to OTT release: 5 major box office records broken by Tamil thriller",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbmpGMEJjUVIxWVFFWXZubHJYMEx2aTZpeHJ0dmY4SHhPRDFIeXNYckY1N2FNUTNNRWtMR0VkUHZEQVIyN1g0N2VTQkg3WTFpRjNaQmZ1Ti1GN3BYZ2RIVDRhTFFfSXBHSDhHTFdNUldtaVZoT0tXM3JrcmVXTW5yNmVRclJPTzFkZ1o2eGVIdVJ4R3Jtd2xpWTBiSHhRVFN5bmZxRUo1SkJSLVM3UFlXZ0JWYm5FR0p6dHE3ZlktS1pCUDI0TjNRR3REY2NWeU1CM3N1cG8ySlpvUnN1dzZRczU5djLSAeoBQVVfeXFMTzMtWjJjMEJ3NE0xQjdpblJ1S21kekVUXzN2V3ZNaGw3VGYwR1RaVk9ldXlqdHBCWm9mbXZiNVh6X1pKUlRLUGZ2QjZHYWd3cUJIRVdmUXEtLUN2UmFoaEhVNG1kNVc2YW90VmhldDZmUE95Y05TN3hYZmpKZmtOS0psbUN0dFVxbGRrWVpCUDRTZ19aWkltYV9RSjlfa05kWTRoOFlkQ2hOczh0emdyOUVhMDMwLUZoR1dqQUdrdUhERk5hSklQOWJWU3U1aXZfa0JpMnJkZV91SHhrZHM0WU1KUHVOUGR2dnpR?oc=5",
    "source": "The Economic Times",
@@ -1189,6 +1207,186 @@
    "published": "2026-11-29T08:00:00+00:00",
    "ts": 1795939200.0,
    "category": "box-office"
+  },
+  {
+   "title": "Train trailer: Vijay Sethupathi and Mysskin reunite for an action thriller, watch",
+   "url": "https://indianexpress.com/article/entertainment/tamil/train-trailer-vijay-sethupathi-mysskin-action-thriller-watch-10982293/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/Train_911569.jpg",
+   "published": "2026-11-28T10:06:31+00:00",
+   "ts": 1795860391.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Vijay Sethupathi’s look from Thiagarajan Kumararaja’s Pocket Novel sparks curiosity, see pics",
+   "url": "https://indianexpress.com/article/entertainment/tamil/vijay-sethupathis-look-from-thiagarajan-kumararaja-film-pocket-novel-sparks-curiosity-10981068/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/Vijay-Sethupathi-Pocket-Novel-Look-2.jpg",
+   "published": "2026-11-28T02:08:55+00:00",
+   "ts": 1795831735.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Moonwalk trailer: AR Rahman deserved a better acting debut",
+   "url": "https://indianexpress.com/article/entertainment/tamil/moonwalk-trailer-ar-rahman-deserved-a-better-acting-debut-10981353/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/moonwalk-trailer-prabhu-deva-rahman.jpg",
+   "published": "2026-11-27T17:25:30+00:00",
+   "ts": 1795800330.0,
+   "category": "music"
+  },
+  {
+   "title": "‘Nothing comes before our nation’: Khushbu Sundar backs Jo Bachay Hain Sang Samait Lo ban",
+   "url": "https://indianexpress.com/article/entertainment/tamil/actor-politician-khushbu-sundar-backs-jo-bachay-hain-sang-samait-lo-ban-10981290/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/khushbu-sundar-Jo-Bachay-Hain-Sang-Samait-Lo.jpg",
+   "published": "2026-11-27T15:05:49+00:00",
+   "ts": 1795791949.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Vijay Sethupathi refuses to comment on CM Vijay after Bigg Boss controversy: ‘Not strong enough’",
+   "url": "https://indianexpress.com/article/entertainment/tamil/vijay-sethupathi-on-cm-vijay-bigg-boss-controversy-not-strong-enough-10979668/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/Vijay-sethupathi-with-Vijay.jpg",
+   "published": "2026-11-26T11:38:53+00:00",
+   "ts": 1795693133.0,
+   "category": "buzz"
+  },
+  {
+   "title": "‘Incredible actor’: Tom Hanks has watched Vijay Sethupathi’s Maharaja, praises Sachana Namidass",
+   "url": "https://indianexpress.com/article/entertainment/tamil/tom-hanks-has-watched-vijay-sethupathis-maharaja-praises-sachana-namidass-10979451/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/Tom-Hanks-Maharaja.jpg",
+   "published": "2026-11-26T09:42:07+00:00",
+   "ts": 1795686127.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Newlyweds Anirudh Ravichander-Kavya Maran host Sun Group employees, gift gold rings",
+   "url": "https://indianexpress.com/article/entertainment/tamil/anirudh-ravichander-kavya-maran-host-sun-group-employees-gift-gold-rings-10979006/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/Anirudh-Kavya-luncheon.jpg",
+   "published": "2026-11-26T05:15:20+00:00",
+   "ts": 1795670120.0,
+   "category": "music"
+  },
+  {
+   "title": "Kamal Haasan’s daughter in Nayakan quit acting at 22 after 50 films: ‘I never had a choice’",
+   "url": "https://indianexpress.com/article/entertainment/tamil/nayakan-child-actor-neena-quit-cinema-at-22-now-teacher-in-australia-10978041/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/nayakan-child-actor-neena-quit-cinema-at-22-now-teacher-in-australia.jpg",
+   "published": "2026-11-25T13:27:29+00:00",
+   "ts": 1795613249.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Mani Ratnam’s Inji Vellam drops first song Aachi Aachi, video teases Sai Pallavi’s character",
+   "url": "https://indianexpress.com/article/entertainment/tamil/mani-ratnams-inji-vellam-drops-first-song-aachi-aachi-video-teases-sai-pallavis-character-10978200/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/Sai-Pallavi-in-Inji.png",
+   "published": "2026-11-25T12:30:52+00:00",
+   "ts": 1795609852.0,
+   "category": "music"
+  },
+  {
+   "title": "OM box office day 5: Dhanush-starrer sells over 2 million tickets, crosses Rs 100 cr mark",
+   "url": "https://indianexpress.com/article/entertainment/tamil/om-box-office-day-5-dhanush-film-sells-over-2-million-tickets-rs-100-crore-worldwide-10977545/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/Om-Box-Office.jpg",
+   "published": "2026-11-25T07:19:22+00:00",
+   "ts": 1795591162.0,
+   "category": "box-office"
+  },
+  {
+   "title": "Vijay Sethupathi presents TV Movie/Mini-Series award at Int’l Emmys, showcases Tamil heritage",
+   "url": "https://indianexpress.com/article/entertainment/tamil/vijay-sethupathi-presents-tv-movie-mini-series-award-at-international-emmys-10973774/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/sethu.jpg",
+   "published": "2026-11-24T10:04:52+00:00",
+   "ts": 1795514692.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Fahadh Faasil and Prem Kumar’s long awaited collaboration is now titled Asareeri, watch",
+   "url": "https://indianexpress.com/article/entertainment/tamil/fahadh-faasil-and-prem-kumars-long-awaited-collaboration-is-now-titled-asareeri-watch-10975309/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/Asareeri.png",
+   "published": "2026-11-23T15:17:06+00:00",
+   "ts": 1795447026.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Shruti Haasan opens up about getting nose job: ‘If I lied, it would have been embarrassing’",
+   "url": "https://indianexpress.com/article/entertainment/tamil/shruti-haasan-opens-up-about-getting-nose-job-suhasini-10975101/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/shruti-haasan-opens-up-about-getting-nose-job-suhasini.jpg",
+   "published": "2026-11-23T14:31:57+00:00",
+   "ts": 1795444317.0,
+   "category": "buzz"
+  },
+  {
+   "title": "‘Chemo was tough, but I was tougher’: Uma Shankari on crossing crucial stage in cancer battle",
+   "url": "https://indianexpress.com/article/entertainment/tamil/uma-shankari-completes-chemotherapy-breast-cancer-treatment-recovery-10974735/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/uma-shankari-completes-chemotherapy-breast-cancer-treatment-recovery.jpg",
+   "published": "2026-11-23T09:22:47+00:00",
+   "ts": 1795425767.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Vijay, Rajinikanth unite at Anirudh-Kavya Maran reception; Sangeetha makes rare public appearance",
+   "url": "https://indianexpress.com/article/entertainment/tamil/anirudh-ravichander-kavya-maran-chennai-reception-vijay-sangeetha-rajinikanth-10973359/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/anirudh-ravichander-kavya-maran-chennai-reception-vijay-sangeetha-rajinikanth.jpg",
+   "published": "2026-11-22T05:05:56+00:00",
+   "ts": 1795323956.0,
+   "category": "music"
+  },
+  {
+   "title": "OM Box Office Day 1: Dhanush’s spy thriller fails to surpass Scene, earns Rs 31 cr worldwide",
+   "url": "https://indianexpress.com/article/entertainment/tamil/om-box-office-collection-day-1-dhanush-film-fails-to-surpass-scene-earns-rs-31-crore-worldwide-10972362/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/06/dhanush88.jpg",
+   "published": "2026-11-21T05:41:56+00:00",
+   "ts": 1795239716.0,
+   "category": "box-office"
+  },
+  {
+   "title": "Kamal Haasan’s Gunaa heroine Roshini acted in just one film, quit cinema over ‘restrictions’",
+   "url": "https://indianexpress.com/article/entertainment/tamil/roshini-kamal-haasan-gunaa-actress-why-she-quit-cinema-kanmani-anbodu-kadhalan-10971285/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/roshini-kamal-haasan-gunaa-actress-why-she-quit-cinema-kanmani-anbodu-kadhalan.jpg",
+   "published": "2026-11-20T12:29:35+00:00",
+   "ts": 1795177775.0,
+   "category": "buzz"
+  },
+  {
+   "title": "‘I won’t let down our culture’: Keerthy Suresh on Radhika Apte’s remark about ‘marrying uncle’",
+   "url": "https://indianexpress.com/article/entertainment/tamil/keerthy-suresh-reacts-radhika-apte-marrying-uncle-controversy-remarks-sathyavan-savithiri-10971173/",
+   "source": "Indian Express",
+   "summary": "",
+   "image": "https://images.indianexpress.com/2026/11/keerthy-suresh-reacts-radhika-apte-marrying-uncle-controversy-remarks-sathyavan-savithiri.jpg",
+   "published": "2026-11-20T10:00:51+00:00",
+   "ts": 1795168851.0,
+   "category": "buzz"
   }
  ]
 }
