@@ -1,48 +1,47 @@
 {
- "generated": "2026-12-12T09:55:34.697469+00:00",
- "count": 126,
+ "generated": "2026-12-13T01:45:05.983123+00:00",
+ "count": 97,
  "sources": [
-  "Cinema Express",
-  "DT Next",
-  "Deccan Herald",
-  "Digg",
-  "Digital Studio India",
+  "Dynamite News",
   "Esquire India",
   "Filmibeat",
   "Filmibeat Tamil",
   "Gadgets 360",
+  "Google News",
+  "Gulf News",
   "Hindustan Times",
   "Howl.Link",
   "IMDb",
+  "INDIA New England News",
   "India Today",
-  "India's News.Net",
-  "Indian Express",
   "IndulgExpress",
   "Kerala TV",
   "Koimoi",
   "Lensmen Reviews",
   "Livemint",
   "M9.news",
-  "Moneycontrol.com",
   "Movie Crow",
   "NDTV",
   "NDTV Profit",
   "News Today",
   "NewsBricks",
-  "Outlook Luxe",
-  "Pinkvilla",
+  "NewsGram",
   "Sacnilk",
   "Telangana Today",
+  "Telegraph India",
   "The Hindu",
+  "The Indian Express",
   "The PrimeTime News",
   "The Times of India",
+  "The Week",
   "Times of India",
   "Udayavani",
+  "YouTube",
   "Zoom TV",
-  "tennews.in"
+  "iDiva"
  ],
  "images": {
-  "total": 68,
+  "total": 40,
   "scraped": 24
  },
  "feeds": [
@@ -52,7 +51,7 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.17
+   "seconds": 0.06
   },
   {
    "name": "News18",
@@ -60,31 +59,31 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.17
+   "seconds": 0.06
   },
   {
    "name": "Cinema Express",
    "url": "https://www.cinemaexpress.com/feed",
-   "items": 1,
+   "items": 0,
    "ok": true,
    "error": null,
-   "seconds": 0.17
+   "seconds": 0.19
   },
   {
    "name": "Hindustan Times",
    "url": "https://www.hindustantimes.com/feeds/rss/entertainment/tamil-cinema/rssfeed.xml",
-   "items": 7,
+   "items": 6,
    "ok": true,
    "error": null,
-   "seconds": 1.17
+   "seconds": 0.12
   },
   {
    "name": "Indian Express",
    "url": "https://indianexpress.com/section/entertainment/tamil/feed/",
-   "items": 34,
-   "ok": true,
-   "error": null,
-   "seconds": 0.34
+   "items": 0,
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "seconds": 0.06
   },
   {
    "name": "The Hindu",
@@ -92,7 +91,7 @@
    "items": 7,
    "ok": true,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.07
   },
   {
    "name": "Filmibeat Tamil",
@@ -100,12 +99,12 @@
    "items": 24,
    "ok": true,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.1
   },
   {
    "name": "DT Next",
    "url": "https://www.dtnext.in/feed",
-   "items": 2,
+   "items": 0,
    "ok": true,
    "error": null,
    "seconds": 0.26
@@ -113,10 +112,10 @@
   {
    "name": "Times of India",
    "url": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
-   "items": 4,
+   "items": 3,
    "ok": true,
    "error": null,
-   "seconds": 0.21
+   "seconds": 0.11
   },
   {
    "name": "Google News",
@@ -124,7 +123,7 @@
    "items": 12,
    "ok": true,
    "error": null,
-   "seconds": 0.39
+   "seconds": 0.38
   },
   {
    "name": "Google News",
@@ -132,7 +131,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.38
+   "seconds": 0.4
   },
   {
    "name": "Google News",
@@ -148,7 +147,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.46
+   "seconds": 0.55
   },
   {
    "name": "Google News",
@@ -156,7 +155,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.48
+   "seconds": 0.59
   },
   {
    "name": "Google News",
@@ -164,7 +163,7 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.37
+   "seconds": 0.38
   },
   {
    "name": "Google News",
@@ -178,42 +177,34 @@
  "trending": [
   {
    "term": "Rajinikanth",
-   "count": 22
-  },
-  {
-   "term": "Makkal Kaavalan",
-   "count": 15
-  },
-  {
-   "term": "Kamal Haasan",
-   "count": 9
-  },
-  {
-   "term": "Vijay Sethupathi",
-   "count": 8
-  },
-  {
-   "term": "Ambedkar",
-   "count": 7
+   "count": 16
   },
   {
    "term": "Suriya",
+   "count": 13
+  },
+  {
+   "term": "Kamal Haasan",
    "count": 6
   },
   {
-   "term": "Nayanthara",
-   "count": 5
-  },
-  {
-   "term": "Train",
-   "count": 5
-  },
-  {
-   "term": "Ranjith",
+   "term": "Anirudh Ravichander",
    "count": 4
   },
   {
-   "term": "Dharman",
+   "term": "Vijay Sethupathi",
+   "count": 4
+  },
+  {
+   "term": "Nayanthara",
+   "count": 4
+  },
+  {
+   "term": "Dhanush",
+   "count": 4
+  },
+  {
+   "term": "Train",
    "count": 4
   },
   {
@@ -221,28 +212,306 @@
    "count": 3
   },
   {
-   "term": "Ranbir Kapoor",
+   "term": "Arun Matheswaran",
    "count": 3
   },
   {
-   "term": "Kollywood",
+   "term": "Makkal Kaavalan",
+   "count": 3
+  },
+  {
+   "term": "Birthday",
    "count": 3
   },
   {
    "term": "December",
    "count": 3
+  },
+  {
+   "term": "Trailer",
+   "count": 3
   }
  ],
  "articles": [
   {
-   "title": "Suriya launches Arun Vijay’s ‘Irulan’ teaser",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVT0M0bnM5eGtjZC1sMk5OLUZGUnVGS19jM0JVNjNGU0tXekRNWkJoR1IwYUsxSnV6R0RMa0Z1S2p2VkhTeUZraF93Mld5VG5YbG5idnNqX0Jadnl2Z1psSXFNWG1IV2g1VUFudGVR?oc=5",
-   "source": "tennews.in",
+   "title": "நயன்தாராவுக்கு 42 வயதுனு பொய் சொல்றாங்க போல.. V-Neck கவுனில் மெர்சல் செஞ்சுட்டாங்க மேடம்!",
+   "url": "https://tamil.filmibeat.com/heroines/nayanthara-stuns-in-black-v-neck-gown-at-time100-next-india-gala-2026-at-42-188339.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: நடிகை நயன்தாரா இந்த வருடத்தில் மொத்தம் மூன்று படங்களில் நடித்தார். ஆனால் மூன்று படங்களுமே தோல்வியை சந்தித்தன. அடுத்ததாக ரஜினிகாந்த்துடன் தர்மன் படத்தில் நடித்துவருகிறார். இந்நிலையில் மும்பையில் நடந்த TIME100 Next India Gala 2026 நிகழ்ச்சியில் அவர் கலந்துகொண்டார். அப்போது…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/nt-25441797125128.jpg",
+   "published": "2026-12-13T01:26:32+00:00",
+   "ts": 1797125192.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Bharath GS cause of death: What happened to Tamil actor-director?",
+   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/bharath-gs-cause-of-death-what-happened-to-tamil-actor-director-collapsed-while-watching-film-in-bengaluru/articleshow/136692179.cms",
+   "source": "Times of India",
+   "summary": "Tamil actor and filmmaker Bharath GS died in Bengaluru after reportedly experiencing chest pain while attending a cinema screening. He was rushed to a nearby hospital, where doctors were unable to save him. Although reports suggested a heart attack, officials had not confirmed…",
+   "image": "https://static.toiimg.com/photo/msid-136692225,imgsize-161903.cms",
+   "published": "2026-12-13T00:37:25+00:00",
+   "ts": 1797122245.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Om Leak Before OTT: Sai Pallavi Becomes a Troll Target?",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVl9HSFpvM1pTWXJUNERNUWdSUkk5MXdWMER4T1BONXRpLUNkcEwycV9pZlhwTGZIVVUxRUx1ZVMwWk1scE5wZ1U2dGtkdVhld3p1ekZ6OUlBR0xJRGUyQ2p5Z3dibjBJbldpOXUzdlFhZ2pEdzFtRHlvSU95cEo2ak9uZHZFalnSAYwBQVVfeXFMTkRNSkRHZ0RXSENLWmg5b095VjlUZHRleWFKdTV3V21tcHNyT2FoaGN4NDBfSGUyZGZHOXBXY2tsMHJ4ZE1PNUVEeWZjS3J6dVM3U1NabkVvaTVyb193aGg5Qzg1QnJUUHNQejhPdi1INHA3NVZmX0d5aG1sOWUyVUtvUEI3ODhfdVlpa0w?oc=5",
+   "source": "M9.news",
    "summary": "",
    "image": "",
-   "published": "2026-12-12T09:52:17+00:00",
-   "ts": 1797069137.0,
+   "published": "2026-12-12T17:25:56+00:00",
+   "ts": 1797096356.0,
+   "category": "ott"
+  },
+  {
+   "title": "Shatrughan Sinha Calls Rajinikanth ‘The Pride of Indian Cinema’ in Birthday Wish",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdkItWElTYXZadVBFMjFsaDU4dkpDSVJjU0U5c3lQT2F3NGZrRnFFUlROeUQ4UXdVU1NrTXp1OFJNdTJMZ2RkMDJEMGNHNkpWOWlEMFByVlpfczRkR0FUSDlMQWFwb2V5MWRlYjlENjVjVFk4SjBLeUxhTVEwZUh5a0NuSUNzV1RyZUZ0TE9EZXBFaE5RRlBZcGI4cUR2QWthc2t0S29NTnFaTE0?oc=5",
+   "source": "INDIA New England News",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T16:41:41+00:00",
+   "ts": 1797093701.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Suriya releases teaser of Arun Vijay's 'Irulan', a period action drama rooted in a community's fight against injustice",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOT0hNaG16OHVKcHFDaGlxMmEtc1pQQXBwbXlpWWIwd1M3TkFzZnlfTnlSQjhMNm5UU2tEQnhQTWRubTl6QXRGdG9wa2R5dlNLZXB3WUFiNXhidVQwa1NDc2tiUW84QUFsRnk2R2VuUTgwTm05dDM3ZXBuNmlWZ1U4SVZpaG9NeDJ4X01BeGVFWGdpbElmcHFsaWoxS2pENGhCNGtpT3dXMGVYTFlqVlZCbHBJM1VLc1FzZUFDcU9Ea1Y3aWNoWEE3Z29QRkZoeHhPU0hqUkt4S0dPTU9IaUlkZHdudmJja0pkWlRYNTE0Zy0zNDJ6Rkp0RGlPSUFQZUJMR0FV0gGWAkFVX3lxTE1zV2Z5TW5TYmllOGtvUFM5TTF3YWF4TjZXUF8ySzZsSFZESV9EZ2NxZFk1eDJDcjNzNDl5VU5KbUdfay1NNjg3dGFjeEl3Zzc4Vk4yVklRV1daTDJ2UDdXMHBFaVpTd0p6MkpvcnYtUi1Xa3QxMTBqczQ1a0UzU0lza2U4VkQzWHVjQ3g1TmxNdU9qTFl6RXV3TDlxWGM4eXVBc3p3QUxmaEl1NEw4em9RMnNRWVNWcGpiN1FWZ2puemhCdzRKNDNjcElLS3RZemZQWDZfNVhEX3BBNUhheDZ1WkQ4VzByeDJKbDQ5NXB1WjhwS2cwaGlLYUcxT1JWUDBVUU9aMWIybGNMazhfbWlfS1dnTE9n?oc=5",
+   "source": "Gulf News",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T16:18:09+00:00",
+   "ts": 1797092289.0,
    "category": "trailers"
+  },
+  {
+   "title": "Suriya 49: Suriya Teams Up with Arun Matheswaran and Anirudh Ravichander for a Raw Action Entertainer - Dadasaheb Phalke International Film Festival | DPIFF",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTNkVrZGZhaVZRbXp4ZUxhcEZacjJ6ZjlqZVFkaExwVHgzR0wyVkZLbENXTXJDQWlqSGRvQVFDblZBZ2VtN3JMU1VIbTA0T3RKWXZCeTFGdGViNXFBdzZmckx2RjJnVjRfVjBVVUN1b0FMbXZXaEJRaA?oc=5",
+   "source": "Google News",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T15:40:37+00:00",
+   "ts": 1797090037.0,
+   "category": "music"
+  },
+  {
+   "title": "2026 Suriya -கான வருஷமா.! எதிர்பார்க்காத படம் தான் கைகொடுத்துச்சு🥹 | TAMIL FILM CRITICS ROUND TABLE",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA1RnBxQlNRYjVFMmZRZlRjNmIzejRGWXZ3WnhyaEpnZ1o4Um5OT3dIeTc1SzVvZ1ludEpfeFVwNlJoUQ?oc=5",
+   "source": "YouTube",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T15:30:45+00:00",
+   "ts": 1797089445.0,
+   "category": "reviews"
+  },
+  {
+   "title": "Bigg Boss Tamil 10 promo: Vijay Sethupathi questions the unusual Money Box twist ahead of the grand final",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbDh3WVBSVUhtM2JaM09kMmd1UXk0bUlMaFp2ZGhzV3QzSmhUYk5KbVhRRDdFT1RPODlxR0Q2S1E2bVFHQUlHd0twWEdTVTZsNW12YW1VZjY2WWh3Y1BJdFZWODRIdTY5VVp1eU5IaGp0aG5fTGpIZ1RzRDlOYmEwSmdmTHpJR1JFcG05TWd1bXFzY2d1UUFxbW9nQkprdC1lUXlBdkRWcy15V01XZ1E4Nl9nU1lZUFkySFdHX3BreTdLaE5DM25kSGVyRFNHR01xV2hlbUFnWExKa0IyZGYwWDBlYjNPWHBjNUpZd2pKRHYwQTdyNzd6ZW9fZEdvR0xsc0tRbVdJR1dkMTJCaHfSAZMCQVVfeXFMTUlzNzRwaFZHajVhUGJpd3VfNEtoMmhDMGM1OWYyTkEyelc3WXFxTGtINUdXOXNBcWc3UHAxLUJPcThkVHZ6bG5ZTExldzBsYWVkVnNlc21wWldSV18xQ0RlSldRMkJlemtwVV9HekVRQ0NmX3JkQWotMHR6ZWNVWVpLWFgwS0lBZ0htMVpRSW1hUmQ3MHJ5QWZxRzhRRExUWERacnNWQjZBTTJOYlBsaDBGMHllUzVwS1paU25pVWk2Uk9oSG5FUWNpekFPSDVQM3o2SUc1TG13UWd5OWFfMEZaaDR0Q0xMUE1NR01tckZpMHBJeGh0T1pROFBwaTdyTl9zZEJqSlBKSUtkcWdadnpCamc?oc=5",
+   "source": "The Times of India",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T13:35:00+00:00",
+   "ts": 1797082500.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Rajinikanth As A Full-Fledged Villain? Why Tamil Cinema Could Witness One Of Its Most Compelling Performances",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVzMtckh5TGNNNUtQNGUwcjFKVVhnd0R5Q1A0UGZDaXBiOUxMbjJvR0dXY2kxZ1RYaHVncV9nWnNxZHBoaUZuYWdZLXNMUnRKNWNDMHBadnlOa2NxRnU4M2JZRjB4aFBWOXk1ZXFtMktQOHZGX19na3kxOGlTZlJNblhuSGl0MzZYZTlGU3RYNUJBRTNHcVJB0gGcAUFVX3lxTE5IVXd5N3pDb2ZBV2ZmMzJpdGJRUzdIVy1kbzdyUGdqenJpekN1RG5tR3Z4R2ZSS21HTHVramdZT3pmNjlUU1I5cXJodGZuXzRPNHFCekZBNWp0VVZaUjVLeWxTZ3d1UVQ1R1R2SmlDcldMR25FTEpselJ1OW56Wlg4SFJUTjVld2VraWFhZGdWU2N2cWdmc2Rub2dhTg?oc=5",
+   "source": "Dynamite News",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T13:34:50+00:00",
+   "ts": 1797082490.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Actor Suriya to reunite with Anirudh Ravichander after eight years for new film ‘S49’",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ3R6MGx0QUlBdTA2RzQ0dzRFMHhRRG54T29ub2RNRGpvS0FJVzlIOTNpY19tdFg2VmR3UVlkM0FvVjBkOFpHWkY0RzhvZldMWnJ2Znk2aEJXbVZYN0E1VEZqbW5OV1NWcFJ3S2l1NXFfWVVQN0FackFWcl9WR1VUdVVoVXJNcDNlRlgzNk8zZVpOSHV0c2xVeHFNZHFabUJIWnN5X0szakdFN0t4SU5EYjdfb1JybFE5YnZMRjBQMlRiWGZ1Y2xPUlBuTEt4ZUN6dWU4Qml1S3TSAd4BQVVfeXFMTV9VSXkxd2lfUlZpRWZMMVVYWDByTGpoMEQxb1cwbEV1TUtvakNrMjdUdHRZVEtsazZrNGdnU2tUczhtOXJYNXRmVEI1amR4V1doLXo4QWFPMGcxRXRxMVdPc25sVU1JOXMzNWdONHF1a2VLV3FYcUZiY19heTdfVWQyanI3bkpMbFJFLWh4eTMyMGFjQS1IMDNOS2s0MWRxa0t3a1U2UFNvbjB1YmZxSTJVa3Z6NWk5SkkzWnEzcEdzcWJRd1FnZzFQSE53Z3hta3N3dGJsbXV5SWNjNDZn?oc=5",
+   "source": "Telegraph India",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T13:29:58+00:00",
+   "ts": 1797082198.0,
+   "category": "music"
+  },
+  {
+   "title": "சதுரங்க வேட்டை ஸ்டைலில் மீண்டும் ஒரு சம்பவம்.. 70 முறை மேட்டிங் செய்யும் புலி .. கான்பாபு டீசர்!",
+   "url": "https://tamil.filmibeat.com/news/nattis-con-babu-movie-teaser-released-188337.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: எச் வினோத் கதை, திரைக்கதை எழுதி தயாரித்துள்ள திரைப்படம் தான் ‘கான் பாபு‘ குற்றம் கடிதல், மகளிர் மட்டும் ஆகிய திரைப்படங்களை இயக்கிய பிரம்மா இந்த படத்தை இயக்கியுள்ளார். சாம் சி.எஸ் இசைத்து இருக்கும் இந்த படத்தின் ஃபர்ஸ்ட் லுக் போஸ்டர் இன்று வெளியான நிலையில் படத்தின் டீசர்…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/con1-44411797082018.jpg",
+   "published": "2026-12-12T13:27:51+00:00",
+   "ts": 1797082071.0,
+   "category": "music"
+  },
+  {
+   "title": "Suriya announces 49th film with intense first poster, reunites with Anirudh Ravichander after 8 years",
+   "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/suriya-announces-49th-film-with-intense-first-poster-reunites-with-anirudh-ravichander-after-8-years-101797078328316.html",
+   "source": "Hindustan Times",
+   "summary": "Suriya’s upcoming film S49 marks his first collaboration with director Arun Matheswaran and his reunion with composer Anirudh Ravichander after eight years.",
+   "image": "https://www.hindustantimes.com/ht-img/img/2026/12/12/1600x900/logo/Suriya_1797078694624_Fg7h_1797078694830_qOGd_6028d4bc-0dc0-4bea-8c4e-ddd2772979e4_iMZ2.jpg",
+   "published": "2026-12-12T13:14:30+00:00",
+   "ts": 1797081270.0,
+   "category": "music"
+  },
+  {
+   "title": "கேமராவுக்குள் சிக்கிய ரத்தம் தோய்ந்த கண்.. குடும்பமா.. ரத்தமா? சூர்யா 49 போஸ்டர் சொல்லும் கதை என்ன?",
+   "url": "https://tamil.filmibeat.com/news/suriyas-49th-film-poster-released-by-the-movie-team-188335.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: கங்குவா, ரெட்ரோ பட தோல்விக்கு பின் நடிகர் சூர்யாவுக்கு தற்போது ஏறுமுகம் தொடங்கியிருக்கிறது என்றே சொல்லலாம். அவரது நடிப்பில் வெளியான கருப்பு, விஸ்வநாதன் & சன்ஸ், சீன் என அடுத்தடுத்து மூன்று திரைப்படங்களும் ரசிகர்களிடம் நல்ல வரவேற்பை பெற்று வெற்றிப்படங்களாக அமைந்துள்ளன.…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/sury2-17581797080188.jpg",
+   "published": "2026-12-12T12:56:50+00:00",
+   "ts": 1797080210.0,
+   "category": "buzz"
+  },
+  {
+   "title": "என்னோட முதல் காதலரே ரஜினி தான்.. கழுத்தில் செயின்.. கையில் டாட்டூ.. தலைவருக்காக உருகிய பெண் ரசிகை!",
+   "url": "https://tamil.filmibeat.com/news/female-fan-gets-emotional-on-superstar-rajinikanth-s-birthday-188333.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: சூப்பர் ஸ்டார் ரஜினிகாந்தின் 76-வது பிறந்தநாள் இன்று அவரது ரசிகர்களால் கோலாகலமாக கொண்டாடப்பட்டு வருகிறது. இணையத்தில் ரசிகர்கள் பலரும் ரஜினிக்கு வாழ்த்துகளை தெரிவித்து வரும் நிலையில், திரைப்பிரபலங்களும் தங்களது வாழ்த்துகளை பகிர்ந்து வருகின்றனர். இதற்கிடையே, ரஜினிகாந்தின்…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/rajini110-16411797079081.jpg",
+   "published": "2026-12-12T12:38:20+00:00",
+   "ts": 1797079100.0,
+   "category": "buzz"
+  },
+  {
+   "title": "From a bus conductor to becoming the ‘Thalaivar’ of Tamil cinema: How Shivaji Rao Gaikwad became Rajinikanth",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTzgtbHI2NTRaQmR6Q25UUlJaM1BEZXhPTDZLUkY1UTlsUTZXbm5qamtFdGhmVnJSb0xSMjk4Z21tcFJfRThQRGZNNGtNN2hYQ3VuLXlvLXh4UXJCcmtxZ3hDdjBvVmdWUTFkQ01YX21vcDJ3Sm9YV2hjbHJ0OV90RGxGZVhhQdIBkwFBVV95cUxOcTVzbzloaXVaeFdrUHE3Q1oxWUE2TXpERHV6OWxYYVlYZmNEY1RueGR2bjgzcnM4MmZQQTVvcWNhcGNPczl6U3Z5Qmx0Q1V0ZllhSWh0Q08xdlJXR0prZ1hhODhET0tvSGxDZ1QyUHp6OE1hUWE5S2xVcmpWdER3bHg5c09EN1o2TXlXMkpDaWtXcVE?oc=5",
+   "source": "NewsGram",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T12:30:00+00:00",
+   "ts": 1797078600.0,
+   "category": "buzz"
+  },
+  {
+   "title": "‘Suriya 49’: Suriya teams up with Arun Matheswaran, Anirudh to score music",
+   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/suriya-49-suriya-teams-up-with-arun-matheswaran-as-anirudh-ravichander-reunion-is-officially-confirmed/articleshow/136680498.cms",
+   "source": "Times of India",
+   "summary": "Suriya’s upcoming 49th film has been officially announced, reuniting him with director Arun Matheswaran. Anirudh Ravichander will compose the music, marking their first collaboration since 2018’s Thaanaa Serndha Koottam. The poster shows Suriya with a bloodied eye and hints at…",
+   "image": "https://static.toiimg.com/photo/msid-136680504,imgsize-136355.cms",
+   "published": "2026-12-12T12:29:04+00:00",
+   "ts": 1797078544.0,
+   "category": "ott"
+  },
+  {
+   "title": "‘Suriya 49’: Suriya teams up with Arun Matheswaran as Anirudh Ravichander reunion is officially confirmed",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNNVpjRHQ5OGU4TlNua1BGSE53QjNtVVRfaEVlWC1YM01WZkFkOVJkN1FCSzVjOFZ4VEgwc05QOFMxZTVqX2hNdkJ1cmluSjB0czVvTzJmZVdXWFdTbnpBNlY4dXVET0huTUZ4dmc4RVpydEFVOF9LNEVDVFhMTHMwV0p5MmpCRkNna2xPcFV0SDZMU3FfMTlQTnRiVjdUMDVxUW1zUWt3N1VNWFdaV3Z0WDFvbTlVLW9qZ2pGbldseWhBZ1BDLU92azN0cmVqOVRYWktnNnhaMTNWYlhGQ0taY3IyMjJEclJYT29XdlBRakx6ZHJKOGdQWU0wX05jblFuSXJWYUJzd1dNX253eDVsR1pDc0FfYzNQUHVqcW5NMlpjZ9IBpwJBVV95cUxPVmlCbnYxenRyQ2g0R3ppNEtpLTVVRFhfMkowZGN1d0NkNWdfWFN0cl9wSjRtM3RET3YyNllseTNiTjlkT0hjb1dnODVSdm5FVWNsbTVzU2ZXQjdubS1KQlUwVFV0RS1Ja3oydHJEb0RCQkRkc21LOUJ2bGNVWkRrR0U1Nnd1LURqWlpkamk1ZXh4a1JSZGJsZkYtWUtSQzFFNnpCQVNESDB5eFFLbERfcC1LYTFKLTQ2S2dqdnlpTXRmSWRKbWZwYVViaEdlMHAwY0xMaG5OLU44N1JTVTY5aExPS1R5WXZpeHRhWTJZUjZTN2dFcWdsdTJjOTRGQ2FDLWRPUXNsc01FcXUweXFSckhySDNfYUNYX0g2ZC1FWEY1cmdTXy1J?oc=5",
+   "source": "The Times of India",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T12:29:00+00:00",
+   "ts": 1797078540.0,
+   "category": "music"
+  },
+  {
+   "title": "Irulan Trailer | Irulan (2027) Tamil Movie Official HD Trailer, Teaser & Video Songs",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XRDNJQVdQNi1hOWhVblhVZlkxdjI3WXJUWXlGU3Mtc05XQWFKZXFRd2xENTAtaHYzcVhXZEk1SC1rd3lHRVNOdW16c0EzTjNfeDdRclNFT1dVcG9oNlVhUVpEbmpaUV9u?oc=5",
+   "source": "Filmibeat",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T12:20:49+00:00",
+   "ts": 1797078049.0,
+   "category": "music"
+  },
+  {
+   "title": "Suriya 49 Story",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96bGdUUjgyWXItM0pxdDViVkdEU3IzNzVtVzdfOXZIblFuaUk1X0Z1bkFLaURVbWlwOFZIQmFabDV5NWJteVpGOGhrVlFDLVB0aWl0Q3BuQXMzb3Z3UDR4emVwRQ?oc=5",
+   "source": "Filmibeat",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T12:05:42+00:00",
+   "ts": 1797077142.0,
+   "category": "buzz"
+  },
+  {
+   "title": "ரவி மோகனுடன் இருக்கும் வீடியோ நீக்கம்.. ரீலை நீக்கலாம்.. உண்மையை நீக்க முடியாது.. கெனிஷா ஆவேசம்!",
+   "url": "https://tamil.filmibeat.com/news/ravi-mohans-friend-kenishaa-questions-the-removal-of-her-instagram-reel-188331.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: நடிகர் ரவி மோகனின் தோழி பாடகி கெனிஷா ஒன்றாக இருக்கும் வீடியோ ஒன்று இன்ஸ்டாகிராமில் 9 மில்லியனுக்கும் அதிகமான பார்வைகளை கடந்த நிலையில், திடீரென இன்ஸ்டாகிராமில் இருந்து அந்த வீடியோ நீக்கப்பட்டிருப்பதாக கெனிஷா ஆதங்கத்துடன் கூறியுள்ளார். நடிகர் ரவி மோகனும் அவரது மனைவி…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/ravi11-13051797076965.jpg",
+   "published": "2026-12-12T12:04:05+00:00",
+   "ts": 1797077045.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Suriya unveils ‘Irulan’ teaser: Arun Vijay takes on two different avatars",
+   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/suriya-unveils-irulan-teaser-arun-vijay-takes-on-two-different-avatars-in-muthaiyas-action-drama/articleshow/136679611.cms",
+   "source": "Times of India",
+   "summary": "Suriya unveiled Muthaiya’s Irulan teaser on December 12, spotlighting Arun Vijay in a dual role. He reportedly portrays a tribal warrior and a police officer in a story rooted in community history. Mirnaa, Samuthirakani, John Kokken, Kishore, Deepa Shankar and Rashi join the…",
+   "image": "https://static.toiimg.com/photo/msid-136679618,imgsize-254180.cms",
+   "published": "2026-12-12T11:56:41+00:00",
+   "ts": 1797076601.0,
+   "category": "trailers"
+  },
+  {
+   "title": "CONFIRMED: Suriya joins hands with 'DC' fame Arun Matheshwaran for actor's 49th film, Anirudh to compose",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLVJaVHYxWWpNYkhfSm1jZ1V3aE0zYkV4cU9rdHNiSVY0Q3A2UW9GNWNBREhPZ25YclNMRWJpcThtZzZ1a3lDVWdnUmVlUUJMOTVUV0VpRFYwdnRxazAtSjM0dXBXZTdDdWdhNkxlSkhNRUxVYlBfQ0t5ektseW9FMWt3NVZRZVE3aVNuemFidGVhTW1BVnpxMmNNQ1c5RE8x0gGmAUFVX3lxTE9hTk93SjRTS2d5RlFTdjdrRHBJZVRSQW5iVjMyVlpGNEZlZmFYSEVGNXdCbGh5MXJpRjRVajFBU0FZcy1vX3ZlLTVjQTF4eFh2YlV1dXRtZjFUZ2VLNTR0YWhwM1g5WmdBc0tfdkRDYUFROU05d3VIWnQ1RGN2ZzVaWm5FMHJzXzcwdnF1aDZtV0FwTk1hQ1RKbVF4aFlYdnUzWDNZSFE?oc=5",
+   "source": "The Week",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T11:44:21+00:00",
+   "ts": 1797075861.0,
+   "category": "music"
+  },
+  {
+   "title": "Rajinikanth’s 76th Birthday: Kamal Haasan, Dhanush, Nayanthara And Anil Kapoor Share Heartfelt Wishes",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVTlld3M0Rld6OTVxR0pPMGZSWW4wdlNXaDZGZUY5bFN1cGNWdzZzUkI1aUE3bEtzcEt5X2I1WDB1YUQxSWpfVU1MODI1N3FFQXlqbGtqdW1RNWNIMFBjbDZLbEszSkxiRzV2VFk4akNxVVZsZjIzeXpCdmp4cnZzc2tzb0taVEF5bExNUTlDN1o4WDFyWC1DWXVvMHlJNE4wbjJ3WkFfWlgwQzhabkx4OFYwLTdXLW8zTXhpbGdfYjB2dlpfcWZBc2p0Uy1LVllpSlY1bnV1N1lva0hGS3ByUTV6QTZiQnPSAewBQVVfeXFMT0J3RlI4WGN6NkVRZUdhVk1BaTJKV1ZLclhNcjhWUEVxT1dFTUdNbmNRdHJWUDhFbHVDczlpUjZNNG9wc2c2clVxZnZKMnNUZFk4Q19lejlXWk42cXBpUUJCWXdtR3pwOWYxcURBX3JtdVZKQnJjRkRVa19XNmQ2bF9HS2RhWG1uTWR2S083dDZKUk04UURhMDhNTHRPeDg3UWNnQUhjN2FfMnpOM0NXUXNnbTBKek12N3dON29NYjlrMnBjUGRTYTZPSm1GOE12T3ZXYjJwRURWTHJyMWpWcDlPNUhvRE9TTk5XLVg?oc=5",
+   "source": "iDiva",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T11:38:50+00:00",
+   "ts": 1797075530.0,
+   "category": "buzz"
+  },
+  {
+   "title": "நீ செய்த பாவத்திற்கு தண்டனை.. குணசேகரனுக்கு விபூதி வைக்க மறுப்பு.. எதிர்நீச்சல் தொடர்கிறது!",
+   "url": "https://tamil.filmibeat.com/television/sun-tv-ethirneechal-thodargiradhu-serial-december-12th-2026-full-episode-review-188329.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: எதிர்நீச்சல் தொடர்கிறது இன்றைய எபிசோடில், குணசேகரனை நீதிமன்றத்திற்கு அழைத்து செல்ல வழக்கறிஞர்கள் அவரது வீட்டிற்கு வருகின்றனர். இதற்கிடையில், வழக்கறிஞர் ஆலிவருக்கு போன் செய்து, குணசேகரனை நீதிமன்றத்திற்கு அழைத்து செல்வதற்காக அவரது வீட்டிற்கு வந்துவிட்டதாகவும், அடுத்தடுத்து…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/ethi112-32601797074843.jpg",
+   "published": "2026-12-12T11:27:47+00:00",
+   "ts": 1797074867.0,
+   "category": "buzz"
+  },
+  {
+   "title": "'தலைவரைப் பார்த்தாலே போதும்..' Rajinikanth ரசிகர்கள் கொண்டாட்டம் | Birthday | Fans Celebration",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9zSHNMY3ZmTFpsNFVuVVJmTnZ3bEVHYXZEWUVQNngxMjJmZTkweWhxLVZYZUdlWi1lVWRrTmppZjJGZw?oc=5",
+   "source": "YouTube",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T11:14:42+00:00",
+   "ts": 1797074082.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Dharman: 3 Interesting Things You Probably Didn’t Know About Rajinikanth’s Upcoming Film",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40c2JWRUdxdWRzdmp0UU9ZN25RRXJFT0pMbndibHBLQ0NtOTJoMVVRRHlialk2N25QZFhDR0E2X0duUGhpTGRkWGVLUWxGNUthQmZZQ2xFd3pFczBaVEgwak52UVhWYjA?oc=5",
+   "source": "IMDb",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-12T11:02:34+00:00",
+   "ts": 1797073354.0,
+   "category": "buzz"
+  },
+  {
+   "title": "அவள் போகும்போது எங்க சிரிப்பை கொண்டு போய்டா.. மறைந்த சகோதரி கல்பனாவை நினைத்து கலாரஞ்சினி வேதனை!",
+   "url": "https://tamil.filmibeat.com/interview/kalaaranjini-gets-emotional-remembering-her-late-sister-kalpana-in-an-interview-kalaaranjini-actre-188327.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: தமிழ் மற்றும் மலையாள திரையுலகில் தனது தனித்துவமான நடிப்பாலும் நகைச்சுவை திறமையாலும் ரசிகர்களை கவர்ந்தவர் நடிகை கல்பனா. சின்ன வீடு, சதி லீலாவதி, பம்பல கே சம்மதம், டும் டும் உள்ளிட்ட பல திரைப்படங்களில் முக்கிய கதாபாத்திரங்களில் நடித்துள்ளார். கடந்த 2016-ம் ஆண்டு…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/2-43571797069774.jpg",
+   "published": "2026-12-12T10:03:22+00:00",
+   "ts": 1797069802.0,
+   "category": "buzz"
+  },
+  {
+   "title": "28 ஆண்டுகாலம் ஆகிடுச்சு சினிமாவுக்கு வந்து.. மனம் திறந்த சமுத்திரக்கனி!",
+   "url": "https://tamil.filmibeat.com/interview/samuthirakani-opens-up-about-his-28-years-of-cinema-journey-188325.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: இயக்குநர், எழுத்தாளர், தயாரிப்பாளர், நடிகர் எனப் பன்முகத் திறமைகளுடன் இந்தியத் திரையுலகில் தனக்கெனத் தனி அடையாளத்தை உருவாக்கியவர் சமுத்திரக்கனி. தொலைக்காட்சித் தொடர்களில் தொடங்கி திரைப்படங்கள் வரை, தமிழ் சினிமாவைக் கடந்து பல்வேறு மொழிப் படங்களிலும் தனது தனித்துவமான…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/samuthirakani-49151797069223.jpg",
+   "published": "2026-12-12T09:54:01+00:00",
+   "ts": 1797069241.0,
+   "category": "buzz"
   },
   {
    "title": "மொத்த மானமும் போச்சு.. தண்டச்சோறுன்னு திட்டிய குடும்பம்.. நடிகை அந்த முடிவை எடுக்க இதுதான் காரணமா?",
@@ -275,16 +544,6 @@
    "category": "buzz"
   },
   {
-   "title": "On Rajinikanth's Birthday, Dharman Makers Treat Fans To Film's New Poster",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVm5sYVVhX0VRcjkwNm9DaVRCd21sMWdFbE5NdEN2Y0ZDSEVvMFA5RU5ZNUpITGxOQ01ZM05IaXZlZUEzbGdqdUxscHFPeW94RmtFQ0ZZcUhPaldFTC1PMHBWYUxHZGljLWFnWHM0ZVJUTExmVnRRb1p0dDVPMFZ1UTE5VHdvZHFkUGxZVVpGamJsd0VSVTAtVFdFdW5lY3I5Tm9iSFhKMWZiYWE4Q0twaFdwVVpURDlWbHVN0gHDAUFVX3lxTE8tY2xqdXVFT01mV2Rsa0NCWXR0ZWlNSDM2Q3k5aHNPdXlueGRFdFZGdlYtZFRwTUJsVVljcHhfS1FCQjJiaUZNTFRkX2h4bzNzWFFDZlMwYWtvemZDNWdqa3VKTjhHQXZkSXJSVTVBYlE0R0NhclZ5N0FmSkgzYllvWHA2WUl0TDVydklmZlA3YXNFNlNMUXRpdzk3V1duZnJEb2VGYnJNRThqVHhoZzVWTXRKWlNXd2t4bVBxYzdvMkdIaw?oc=5",
-   "source": "NDTV",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-12T09:27:16+00:00",
-   "ts": 1797067636.0,
-   "category": "buzz"
-  },
-  {
    "title": "On Rajinikanth's 76th Birthday, Kamal Haasan, Nayanthara And Other Celebs Send Big Love",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeXlRejFCb2lGVV9OTVRlaGdLc1lZU3VsZmlvWW9qckpPX0ZUVlFQZlJLby1FTFRtSHdjbWNUaEtzRkdiOU1XeWxNQmdoYUZFdkczRDlCWWJPZ254U0Nhck5mVjBCejFBaDI3SFBlTksxbWtmNXFiQkhlZWtjdHpLQjd1b1ZrbHM3WkxLV0lFemFUSUg5c2N0ZEdJZXNwLVZCNjVHSGN0eWE4enE1VUFsVkhOSEhKQUNnbHBCSmlIRVBPd0XSAcsBQVVfeXFMTUZhUHQ1c2gwbGhVRWd1aVZYUlBReV9yblV3TEpOVFNtZm91elZhbkx5ZVhSeGxHeGJPU1V5aGhFS0lEQmE1clQyaURHYWxudVB0a21WbTloazhtQ2VhczVSM1NNSmoxYktBbGsyRlBxaUV3S3NETmxkT0dHOGdyNVZSVlg0ajRkNFpBMmRqUnhIRDU4d0dBUFd3by03d2FQMmdLZ3oxQUp5bDFsUmVxd2gzYXBYU3djTVZpOXl4SmhZR3ZFamlnS0hhUDg?oc=5",
    "source": "NDTV",
@@ -295,44 +554,14 @@
    "category": "buzz"
   },
   {
-   "title": "Pa Ranjith breaks silence on Ambedkar name controversy in 'Makkal Kaavalan'",
-   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/pa-ranjith-breaks-silence-on-ambedkar-name-controversy-in-makkal-kaavalan-says-he-was-never-afraid/articleshow/136676697.cms",
-   "source": "Times of India",
-   "summary": "Pa Ranjith said he was never afraid to defend the use of Ambedkar’s name in Makkal Kaavalan amid a censor dispute. At the film’s success meet, he recalled officials objecting to the protagonist’s name and the revising committee asking for its removal. Ranjith refused, saying it…",
-   "image": "https://static.toiimg.com/photo/msid-136676708,imgsize-127911.cms",
-   "published": "2026-12-12T09:00:22+00:00",
-   "ts": 1797066022.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Rajinikanth, 76, at His Villainous Best: A Birthday Tribute",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PamNFekJidjdLc1QwMzhBc2dpcUlLQkpFVjJSeWJMSHVrZjhBSU1rTmRsQ2oxeXRLQlQybU1zelVQelVPakRCNmxpalBKZmZIaFo1R1RsVEh5N1ZJaFoxNUZWanROVEVDdjRLOXpodTVNZw?oc=5",
-   "source": "Digital Studio India",
+   "title": "Train Box Office: Surpasses Ace To Become Vijay Sethupathi’s 2nd Lowest Post-covid Grosser",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVcGFvM2dJeFIxTEhCUjA1QVF3VlNvbFRWMjlWeWJVMVo2QTg4RHV1NVF5WWcxbDBBMzEwamxwRS1oMGp5VExrWW0zdVAwZ3RfVERMeEJya2JOZU51ZzVIVDJn?oc=5",
+   "source": "IMDb",
    "summary": "",
    "image": "",
-   "published": "2026-12-12T08:50:13+00:00",
-   "ts": 1797065413.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Happy Birthday Rajinikanth: 'Dharman' makers unveil gritty ‘Deadly Doctor’ poster on Thalaivar’s 76th birthday",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU1dKbkZHdGJDejczQWVGdURNVmd6YnFkQzQ4OTJOdGs0OXlpMDZfRmpVZW9sV2R1YXoyMnVMRkdTV1ZNbzNvNWZwVHh2QmphQ0NzbE1uTEF6LXp0dUFiMklsWG40ZjZKejkwZUd2MF9Ld1l0VDBGVXdMS2hGOExua2x0Q2o3NHROZk9TaTJHb0NWVWJEVnl1cUR3N3BQUHFpWjJPUU5jeVQ2c3FPLUFSVDZIM3dhUDQwMkhsWEZMY3lHZ1RPLWlJVm1RNnIzbzZldHRwSlZnMVpfQnVoaUFwUnRJMlE0Ny0wVmlz?oc=5",
-   "source": "Deccan Herald",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-12T08:28:29+00:00",
-   "ts": 1797064109.0,
-   "category": "buzz"
-  },
-  {
-   "title": "A R Rahman to score music for director Venkat Prabhu's next film",
-   "url": "https://www.dtnext.in/entertainment/cinema/a-r-rahman-to-score-music-for-director-venkat-prabhus-next-film",
-   "source": "DT Next",
-   "summary": "CHENNAI: Oscar winning music director A R Rahman is to score the music of well known Tamil filmmaker Venkat Prabhu's upcoming film, which incidentally will be his 13th film as a director. Music director A R Rahman, who shared an announcement video on his X timeline, wrote, \"My…",
-   "image": "https://media.assettype.com/dt-next/2026-12-12/cb9yesh1/AR-Rahman.jpg",
-   "published": "2026-12-12T08:20:44+00:00",
-   "ts": 1797063644.0,
-   "category": "music"
+   "published": "2026-12-12T09:19:38+00:00",
+   "ts": 1797067178.0,
+   "category": "box-office"
   },
   {
    "title": "அப்பா பெரிய ஆளா இருக்கலாம்.. அதுக்காக.. சரத்குமார் மகள் வரலட்சுமி அதிரடி பேட்டி!",
@@ -345,24 +574,14 @@
    "category": "buzz"
   },
   {
-   "title": "Rajinikanth’s blood-soaked avatar in ‘Dharman’ new poster grabs attention",
-   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/dharman-rajinikanths-blood-soaked-doctor-avatar-in-new-poster-grabs-attention-on-his-76th-birthday/articleshow/136674941.cms",
-   "source": "Times of India",
-   "summary": "Rajinikanth’s 76th-birthday poster for Dharman has sparked curiosity by showing him as a bloodstained doctor. An earlier image placed him in a white veshti and shirt beside a temple, echoing Arunachalam. His 173rd lead film, produced by Kamal Haasan and directed by Ashwath…",
-   "image": "https://static.toiimg.com/photo/msid-136674958,imgsize-120505.cms",
-   "published": "2026-12-12T07:52:30+00:00",
-   "ts": 1797061950.0,
-   "category": "buzz"
-  },
-  {
-   "title": "‘Dharman’: Rajinikanth’s blood-soaked doctor avatar in new poster grabs attention on his 76th birthday",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPVkFrbzlabmJrMTFaZnEzWFdpTVJlUk43YUZwakowWFJncmNWOGlHa0d1Y0JJY3VVeUlNa3pBc1JUa3dOMmNGWlVvMlU1WTd4V2ZlTnNTRG5fQUNqM3hrVVdleVY1VmlsdU1CcXM2RFBZVmZxSjE5a09HOFFPSWU0aFZRN0VyTV9zVmhQT3R1OEdzTjFBTFFpS21HTzhPUXNwSWNvQ3lIMnBhaWZENTR0ZXhKQVgzY2JiaWVjc3FxNTFJUXFQbmlOME53ZllONEdWV0RtZ251aEd4Si1KdFV3RjdzM3RrSnJRQ3hEQUlLU2FQd0s3S3VVc0hTNnlSSndnLWRmUVZndldBVEpQQy1SZE1hbVZBUmxuREJROdIBogJBVV95cUxPSGdDUHU2WktnSW5KRngwWVZBUXFsenk1VTNwc0NfWjVIU29pX2xQVFBhZ3JCeWhhNVdvYzBKdmpuaGdwWjR0YjBzREtoaDN4U1VFR0FCVTNLZXVZbUVBdVZzYzd3N1AwZ1pVNHNmSHBSdUw0dDVOVFdURDZON0RyRkJWdVV6aERqb2dnOFI5d0diRFA2NW92cEZCY3NjcmFQTER2aTFLbVRnSWtia05OY1B6WDBJY1JidV9ZVmFObXZaMjhRQU9HMWFXVEZ6cDI5VzJ4ZXBlRXMxQUI2MmtlOVJ4a01qM0p3ZWNsRlZHM1VqUUN6Vjl1b1RjUWI1blBTZ0p5UkZSQWlGUW92bTljQ0FwMHdKaUlzQkxoTlRucGFnUQ?oc=5",
-   "source": "The Times of India",
+   "title": "Kollywood (Tamil) Box Office Collection & Verdicts 2026",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWgyLVFQcW9nbnYzUzBTSnB6d2JFajFTN094TEtLLVVFX2V6RENMVjVqV3ZiVm03aGgtUHpTb2JpekNJSXBuZnlMdzZkMUp2cG5vVWV6OVJnN1JZZW5RYUJaMjVFSXpQc1RiQTNUTzBmWG0yS0ppMHV0UnpIb3l0VVNuM1NUTnpLZTZsbDFFT2o1SHYyRDNV?oc=5",
+   "source": "Koimoi",
    "summary": "",
    "image": "",
-   "published": "2026-12-12T07:52:00+00:00",
-   "ts": 1797061920.0,
-   "category": "buzz"
+   "published": "2026-12-12T08:08:07+00:00",
+   "ts": 1797062887.0,
+   "category": "box-office"
   },
   {
    "title": "Many Many Happy Returns Review: மெனி மெனி ஹேப்பி ரிட்டர்ன்ஸ் விமர்சனம்! காளிதாஸ் ஜெயராம் கலக்கினாரா?",
@@ -373,36 +592,6 @@
    "published": "2026-12-12T07:51:17+00:00",
    "ts": 1797061877.0,
    "category": "reviews"
-  },
-  {
-   "title": "Venkat Prabhu teams up with AR Rahman for the first time",
-   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/venkat-prabhu-teams-up-with-ar-rahman-for-the-first-time-announces-new-film-vp13-for-summer-2027/articleshow/136674916.cms",
-   "source": "Times of India",
-   "summary": "Venkat Prabhu and AR Rahman are joining forces for the first time on VP13, which is slated for a theatrical release in summer 2027. Drumsticks Productions announced the film with an AI-animated video tracing Prabhu’s career, revisiting Chennai 28, Mankatha, Maanadu and GOAT…",
-   "image": "https://static.toiimg.com/photo/msid-136674924,imgsize-144572.cms",
-   "published": "2026-12-12T07:41:11+00:00",
-   "ts": 1797061271.0,
-   "category": "music"
-  },
-  {
-   "title": "Inside Rajinikanth’s Rs 430 Crore Fortune: Properties, Cars And A Life Of Simplicity",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbEktY2pfWWRUODhma1ZYc1R4cHlHOXd4V19BeFZMdV94alZYT2V5cGhENkMzMjVsbjZMUFl4cGctVDJ2MzJkNEFqcHNkV0QtaXl1U1RiSTMySUUybmF4NXYzSjVhMUUxTk8yUGJyZzhyVl9ZVVlfYnpreHVuYzI4Z0NfOXJEbzB0eVYteTE1dm5vLUkxMVJDTFhLcXljVTN1WmF3MERoZVNUeW5Pd1VkWVVydi1OR3pERUFnNkxnRFU3ZnF3OG5F0gHHAUFVX3lxTE9sSS1jal9ZZFQ4OGZrVlhzVHhweUc5d3hXX0F4Vkx1X3hqVlhPZXlwaEQ2QzMyNWxuNkxQWXhwZy1UMnYzMmQ0QWpwc2RXRC1peXVTVGJJMzJJRTJuYXg1djNKNWExRTFOTzJQYnJnOHJWX1lVWV9iemt4dW5jMjhnQ185ckRvMHR5Vi15MTV2bm8tSTExUkNMWEtxeWNVM3VaYXcwRGhlU1R5bk93VWRZVXJ2LU5HekRFQWc2TGdEVTdmcXc4bkU?oc=5",
-   "source": "Outlook Luxe",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-12T07:30:00+00:00",
-   "ts": 1797060600.0,
-   "category": "box-office"
-  },
-  {
-   "title": "Vijay Raghavendra and Ruhani Shetty team up for Dr N Narasimhamurhty's multi-genre murder mystery Last Call",
-   "url": "https://www.cinemaexpress.com/kannada/news/2026/Dec/12/vijay-raghavendra-and-ruhani-shetty-team-up-for-dr-n-narasimhamurhtys-multi-genre-murder-mystery-last-call",
-   "source": "Cinema Express",
-   "summary": "One phone call, countless questions—that is the hook driving Last Call , an upcoming feature that promises to balance romance and humour with the tension of a murder mystery. Produced under the Surabhi Films banner, the project sees Dr N Narasimhamurthy stepping into four key…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-12/exopum2z/Last-Call.jpg",
-   "published": "2026-12-12T07:28:52+00:00",
-   "ts": 1797060532.0,
-   "category": "buzz"
   },
   {
    "title": "‘An artist must comfort the disturbed’: Manikandan opens up on ‘Makkal Kaavalan’ controversy",
@@ -435,23 +624,13 @@
    "category": "buzz"
   },
   {
-   "title": "'The Deadly Doctor': Rajinikanth's Dharman makers unveil bloodied poster on...",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRTNsLVBYUGI2RkppTUhzUVd4dnVLRjE3R2ZGNFJRX2NocWdmRmxoU0VfUW0zNlNrYzFzLUZlcmdFT1BFeThHMnJlS2ozbnBJSnBubnU3T00yN1lWVHk0dlRyc3hmMDVKeWFRaE9Md0RQOElEWWF2SnZ0eG1SeXEtQ0N6aUJtR0dTNlNxZnF0SDgybDJ2cEJOVFd3R0s4NEszRW00QXlNTUoyYW5wX0U0WGpxOV9RWHRxWGNvZU1QemFZM19pVnZFQVhfdFhJQkZYNmpFYTJ1V2l6Y3poUDVIblJQM29sS3ZKTXNfazZsUlltbi1tYnfSAfsBQVVfeXFMTXNPN2xVMFBSc29Ic1JsWXliVHlJeVduSUs1SFF0ek9xT1ZoX3pHYWl1OExtOThMaXRWYkpuR3NWZXpTS2x3MWppN1hWamotT05rVTlyQTdIT3BDM1dFcENpNHo4VHgwU1hLZDJsX2JEclhnY3ZTTDFwNUtkN1VnaHN2WGNreHEtQzBnNE16c014YUF3Wld5Q2JWUGFmRkFqdHZCejRHbXIzQi1jZWhDblZXelFwMkNINm9HLVI1eE95RjBrOTlkMTNEUDBKREpnVURxYWpXNFIta0QtMU1rbVVjVk5YRlZUd0lOenUxV0ZiR0R6LWtqMmF4akk?oc=5",
-   "source": "Moneycontrol.com",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-12T07:14:33+00:00",
-   "ts": 1797059673.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Rajini at 76: The superstar’s enduring magic continues to rule Tamil cinema",
+   "title": "Rajini at 76: The superstar's enduring magic continues to rule Tamil cinema - News Today | First with the news",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUHhNcWdER1BzclM0Ym1jV3VmSDNWbUo4d3hFSWFqbjA1Q01lbFRTRjdHdERPU1F6VDdHaWdDU3lDSkVFdXc0a1oyXy1Xc1dJNlpldDEwNFFXZ3UtcDFIM2Y0MHZubzU1WFJ0SnhiTXBZdjdxMjlQMEw1bDZBN25la1VFZG5WMVl5bTI0SllaTDlYR2E3ODZJbTJlOWJsbk1uUDNGbjMtMEhXZXFQb2I4?oc=5",
    "source": "News Today",
    "summary": "",
    "image": "",
-   "published": "2026-12-12T07:03:36+00:00",
-   "ts": 1797059016.0,
+   "published": "2026-12-12T07:06:51+00:00",
+   "ts": 1797059211.0,
    "category": "buzz"
   },
   {
@@ -495,26 +674,6 @@
    "category": "buzz"
   },
   {
-   "title": "Kamal Haasan calls Rajinikanth 'a superhuman' in his birthday tribute",
-   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/kamal-haasan-calls-rajinikanth-a-superhuman-in-his-touching-birthday-tribute-shares-unseen-bts-picture-from-dharman-sets/articleshow/136673893.cms",
-   "source": "Times of India",
-   "summary": "Kamal Haasan wished Rajinikanth a happy birthday, praising his warmth, conduct, and accomplishments in cinema. He also shared a photograph of the two seated together during the filming of Dharman. A temple-inspired backdrop framed their reunion, which has drawn attention because…",
-   "image": "https://static.toiimg.com/photo/msid-136673896,imgsize-183067.cms",
-   "published": "2026-12-12T06:22:03+00:00",
-   "ts": 1797056523.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Kamal Haasan wishes ‘superhuman’ Rajinikanth on his birthday, calls him a ‘dear friend’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/kamal-haasan-wishes-superhuman-rajinikanth-birthday-dear-friend-11002531/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Kamal-Haasan-Rajinikanth.jpg",
-   "published": "2026-12-12T06:13:31+00:00",
-   "ts": 1797056011.0,
-   "category": "buzz"
-  },
-  {
    "title": "பகல் கொள்ளையா இருக்கே.. மக்களின் பணத்தை திருடுது புக் மை ஷோ.. தயாரிப்பாளர் பகீர் குற்றச்சாட்டு!",
    "url": "https://tamil.filmibeat.com/news/daylight-robbery-by-bookmyshow-app-producer-dhananjayan-open-post-188313.html",
    "source": "Filmibeat Tamil",
@@ -533,16 +692,6 @@
    "published": "2026-12-12T05:46:33+00:00",
    "ts": 1797054393.0,
    "category": "buzz"
-  },
-  {
-   "title": "Rajinikanth turns 76, birthday celebrations sweep Tamil Nadu",
-   "url": "https://www.dtnext.in/entertainment/cinema/rajinikanth-turns-76-birthday-celebrations-sweep-tamil-nadu",
-   "source": "DT Next",
-   "summary": "CHENNAI: Superstar Rajinikanth turns 76 on Saturday, with fans across Tamil Nadu celebrating the occasion through special screenings of his popular films and gatherings, while political leaders joined in extending birthday wishes to the iconic actor. Born on December 12, 1950,…",
-   "image": "https://media.assettype.com/dt-next/2026-12-12/i0vlrj9p/rajini.jpg",
-   "published": "2026-12-12T05:35:08+00:00",
-   "ts": 1797053708.0,
-   "category": "reviews"
   },
   {
    "title": "Rajinikanth turns 76: Kamal Haasan, Dhanush, Nayanthara, stars shower birthday love",
@@ -575,16 +724,6 @@
    "category": "buzz"
   },
   {
-   "title": "Dhanush's OM trailer reported gaining fast likes among 2026 Kollywood trailers, per fan account Dhanush_Trends",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85Y0JtdEp4R09FVVYyX3lUckFsY3NtcGxVZUR1WlBHb0tMWTNaRjZSQ3JwUjdXS1VCMmxhb1BCREhLNUFhSTZJMjdHVkR2Zl94?oc=5",
-   "source": "Digg",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-12T04:49:13+00:00",
-   "ts": 1797050953.0,
-   "category": "trailers"
-  },
-  {
    "title": "Rajinikanth turns 76: Rajini re-releases to watch on superstar’s birthday",
    "url": "https://www.thehindu.com/entertainment/movies/superstar-rajinikanth-birthday-rajini-rereleases-sivaji-the-boss-thalapathi-murattu-kaalai/article71803468.ece",
    "source": "The Hindu",
@@ -595,13 +734,13 @@
    "category": "buzz"
   },
   {
-   "title": "Rajinikanth turns 76: Fans gather outside superstar's home; Nayanthara, Lokesh Kanagaraj and others...",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPX0s5RVRDMi1US05FTHFYTmFKUER6c0ZoVUx0R2Q1U3hUVGkybUJwdjFzYnFLbzRxb3BsQUxBUGd5eEpaWXQ2MEY2M3pHNmZoaHRtaEdSVUp1UXVZR0JoWXdBdklWLVkybHJiUnhzXzJIbmk0Y202ZHN1NHZxWGRQNkxYc25MbmZ6T3FUcHBWUHZJYkV5aGx4LVp1OWloNVFkY1BNS2N4X1ZVV25vbW5lRWNWS3lsR0JzWkg5MEFCbGlmRE1zRG5oUTczT1kteUQ2cnhDaVRyUTVhUjc4LURKSTJkelp3ZHVGdE0wd2hVQ3hJV1ZNaHVqMHlkdGM0d3RHV1cxc1FyVdIBjAJBVV95cUxQRHh4a2J3UjJNZkI0OW13QlJQUngzRjZheWY5SzIzcy1NMmhiLWdtRUVWLXFMR3IwbElER09XTk5jMGFkeFBEVVl5RmhTclpKMHpBaVl3ZkN6Q0FMSnRDM28zNWg0UXdteXpJM09KN09PaVJyRmJ0eWdIVGlmajE0bXFCeEFvWHRaVktDT1UyaWtuVEl4SmhlM1ZoS1lXWjlJR3ZWcG1QcjJ6dFphby05N1A5eC1zY2k4cTQ3cDB0OWVIMjBBSUlvZjQ1ZWhOTkRGRWd1NlpxQjhaSUxVMFFVMC1mcDhGUDdIR1R0UjFTZVozYnM2RzhTVUZzdG9hZU4zWnBaNWo0N0w4bENJ?oc=5",
-   "source": "Moneycontrol.com",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-12T04:37:11+00:00",
-   "ts": 1797050231.0,
+   "title": "Rajinikanth turns 76, birthday celebrations sweep Tamil Nadu",
+   "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/rajinikanth-turns-76-birthday-celebrations-sweep-tamil-nadu-101797050665211.html",
+   "source": "Hindustan Times",
+   "summary": "Rajinikanth turns 76, birthday celebrations sweep Tamil Nadu",
+   "image": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/tamil_cinema_1753008194866_1753008212765.jpg",
+   "published": "2026-12-12T04:44:24+00:00",
+   "ts": 1797050664.0,
    "category": "buzz"
   },
   {
@@ -645,16 +784,6 @@
    "category": "box-office"
   },
   {
-   "title": "Pa Ranjith refused to back down amid Makkal Kaavalan CBFC row, crew offered to restore film for free",
-   "url": "https://indianexpress.com/article/entertainment/tamil/pa-ranjith-refused-to-back-down-amid-makkal-kaavalan-cbfc-row-crew-offered-to-restore-film-for-free-11001589/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Makkal-Kaalavan-1.jpg",
-   "published": "2026-12-12T02:37:41+00:00",
-   "ts": 1797043061.0,
-   "category": "buzz"
-  },
-  {
    "title": "Mr. Bhaarath Box Office: முதல் நாளில் பலத்த அடி வாங்கிய மிஸ்டர் பாரத்.. சனி, ஞாயிறு வசூல் எகிறுமா?",
    "url": "https://tamil.filmibeat.com/news/mr-bhaarath-day-1-box-office-is-so-dull-start-due-to-late-release-188299.html",
    "source": "Filmibeat Tamil",
@@ -666,10 +795,10 @@
   },
   {
    "title": "Beyond style and stardom: Why Rajinikanth can still be Tamil cinema’s most convincing villain",
-   "url": "https://indianexpress.com/article/entertainment/tamil/rajinikanth-can-be-tamil-cinemas-most-convincing-villain-11001469/",
-   "source": "Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFpRMkVrQnNUeEdhY2oxeHR4Ni0yQy1rRkU3N3dtdUpBU0pXQ29tOFYwOVJhRXFPOXZKTGJYQW1RMTh2dXZIbW9PNlk0dE1KRkV1RG1BUnNOT1REVi03dXU5WUpya0tid1NpVWdoempGOU9WNkNISFRkUFlEM3ZjbDBFbkpxR0VoRTZhTThvcmcxZXpwNjR1akhWRnRpbWpFYW56THNWQTEyTlZiUFNtZ3ZfODA0SHBXTTVlVNIBwwFBVV95cUxOczB1eXhRaFRqcjhURDh4MUI1NXRQbGRNeVZlMzlMd0Q1UndjVXBXNHFHV2I3Rjd0MUhxNERXOFR5Tm1uWWJlSVJpYWtLVWVzc3ZvZS1TblUwVWxrUHkzM3VGT0pqSkxaMzJBb3hhRUFsaTUxRm9Ga0RDdTgyTWdBR0dCLWVsdE9zOWhub3VOcU1WM2VqTWJ1Q05DQ1hpRDdXUVFPTzhJUC16S2tRUlRMaDZXblNUVmhINTdidngxR0NLYUU?oc=5",
+   "source": "The Indian Express",
    "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Rajini_c02c24.png",
+   "image": "",
    "published": "2026-12-12T02:36:37+00:00",
    "ts": 1797042997.0,
    "category": "buzz"
@@ -705,16 +834,6 @@
    "category": "buzz"
   },
   {
-   "title": "Kollywood's Best On-Screen Couples",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxSndnOVVLVkJyY2gwbURYN1pYQlNxQnZodXpkdkVkNnBhR3JMRTBKN1lRdmRBQ3NodTdJUWs1MzAzaDg4SUNiZl9lWUdRNURyejNoVFl4c0NybHpZNXdsRkRaLU5PZkQ3WFFFaXE3MXRnbzZoZlE?oc=5",
-   "source": "IMDb",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-11T18:37:34+00:00",
-   "ts": 1797014254.0,
-   "category": "buzz"
-  },
-  {
    "title": "Ramayana Part 1 OTT release: When and where to watch Ranbir Kapoor, Sai Pallavi and Yash's ₹4,000 cr film online?",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOS0MwOWJpSXdmQmV6eTN4MmpqbzJMemg1QWhmeEdwd1dzUFdHVlBCUW9pMkVZcldWTVU3dUNnZ1oxQUJGUDREYW9Ka3pKS2I3aHpSTVR3X0VqTGFRcmNlV3drTmJncUNraGxndkZXWVBROTRfSTVUczJBTVE1dFlFckFJT2ZPOXNWdDJpRVJQa0RRZy1ueTVDREpWQUxMUnN5SHo3bndObDNYaG5TbW1ENjZCNU5sYzVMcGY1Nl8wbl9TdUZfRnRhU0dGWDZiSFpfMnBNakdyTVlsVi1rUkZOeDV2azZwS3hHQk1MX3RPdW1NbllwUVZqTll6R3c5VknSAYQCQVVfeXFMTTQ1Y1JPT2xGUmhqU3p3aVhmUnpOR252UFk2enB4UktiTF9icXZ2LXNhbzZ5cWxQMzBuSWM0T2c5dDRpbjFhQ2VqZUdWTHZFZmpFRXJ0SzB4V0dsWVdwSmNaWVZpdDFSVlFkOWFNRkU2X1R5dW9SR3JvdkJudU9PVjBNQVRjNGFudEMwSVJxa2lmbGNVODhlc3dWVHhKMVdyT1ZUV1ItT2t0R0EwaFAyQkNHZS05YzVJM0tHUWM2Q2RoN1hOdzFSclMtNVQxUzFRWkJya1NzVHdKSk94dVhxaDkzMVJUZEdXTmJNWlZBbjFLUDh6ei0zWlRtNndNOGRCbGFKRnQ?oc=5",
    "source": "Livemint",
@@ -745,16 +864,6 @@
    "category": "buzz"
   },
   {
-   "title": "‘After Rajinikanth sir and Kamal sir, it is Suriya…’: Producer hails Scene actor as biggest star in Tamil cinema",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNlJFMGpMcVR2eWp4VTZFckpaT1EyXzNNSVM4aVA2ajJDajhRQkZYRUpTQnBLV0FRUlREcWl4R1ZQRGJNd283c1BhVEtyM0x3SlhCdFJXLURwdGdpcmVjeXRwNXVTMUJVVmxNeHNKVFVVTER3cUdaM2dWd1ItMGJvRWRRcnByY2toaWgzZFJYMHZJVXZDcUlKeHRvcXV1NV8wejdOZ1JnaXBJdjR3WnZEdXd5clI5Tk9hU3dnOWx1MG4yU3psWjFyRDlRNDlVeFJtb0RoN1pTdDY2U2pvUW1IdGtHZUFBelMzZWJnT04zNlBwcEHSAfgBQVVfeXFMTlFERHJpT3ZTbDJwVjlyVlFCbHlSbkhTQkd0dGZEVUp3el9fZWdPWi1TZ0pvNTBmNUNxemNBZWFiMHJ5bWNOOGktOUJ1anAycllWei03ZDhORGJrVnZXRHpFdUhlS3RnQk5OSWllWktZcF9jdmN1VFJLY0FQN1ZfQUo3YVdlMkI4SjIzeTFlRDdCb2xZTnVxckVvQzRMSDNIcENxem9jZWppRXRlUXA1bjk1R2lCcm42QkxuY3pvZUdrUnBNTnRDTmd5cGQxTy04eW5qd3dycnVTM3BYMEFXc2xUQzljeFJ0TzlmRTlQaUMyYktJSG96OF8?oc=5",
-   "source": "Pinkvilla",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-11T12:42:37+00:00",
-   "ts": 1796992957.0,
-   "category": "buzz"
-  },
-  {
    "title": "செருப்பை நக்குறது பிடிக்காது.. வடபழனி கோயில் வாசல்ல பிச்சை எடுக்கிறேன்.. கடுப்பான விஜய் குமார்!",
    "url": "https://tamil.filmibeat.com/interview/arivu-movie-hero-uriyadi-vijay-kumar-open-interview-188293.html",
    "source": "Filmibeat Tamil",
@@ -762,16 +871,6 @@
    "image": "https://images.filmibeat.com/ta/img/2026/12/vijaykumar-75641796992414.jpg",
    "published": "2026-12-11T12:33:49+00:00",
    "ts": 1796992429.0,
-   "category": "buzz"
-  },
-  {
-   "title": "ரஜினிகாந்த் பிறந்தநாள்… அருணாச்சலம் மோடுக்கு மாறிட்டாரே.. தர்மன் ஸ்பெஷல் போஸ்டர் பக்கா மாஸ்!",
-   "url": "https://tamil.filmibeat.com/heroes/rajinikanth-birthday-special-poster-released-by-dharman-team-188291.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: சூப்பர் ஸ்டார் ரஜினிகாந்தின் 76வது பிறந்தநாள் விழா டிசம்பர் 12ம் தேதி நாளை கோலாகலமாக கொண்டாடப்படவுள்ள நிலையில், இன்றே ரஜினிகாந்தின் முரட்டுக்காளை படத்தை ரீ ரிலீஸ் செய்து தியேட்டர்களில் ஒரு பக்கம் ரஜினி ரசிகர்கள் திருவிழாவை ஆரம்பித்து விட்டனர். டிசம்பர் மாதமே சூப்பர்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/dharman-90871796990087.jpg",
-   "published": "2026-12-11T11:55:05+00:00",
-   "ts": 1796990105.0,
    "category": "buzz"
   },
   {
@@ -783,16 +882,6 @@
    "published": "2026-12-11T11:30:00+00:00",
    "ts": 1796988600.0,
    "category": "ott"
-  },
-  {
-   "title": "Rajinikanth at 76: Celebrating Five Decades of a Tamil Cinema Icon",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON21CS3VYR1UyRUFTZ3R5dzNlUGRIVGtaV1lfRTNWcUZhR1VRak1KeXdpOXU2VF96X25CM0RJTjEyc015MUhLYUxGeTRJeGMzdTR5SEROMTVmMFJYejJhTUxUTDFRbkRFLTN2Y3NTSF9kMkR0RDUzYV90akJkWUt2M2dtcy1fNDVGSDd0cVhGVHI3RWlIeS1HZ0FUbVBrSlRtbWNmUmo0bjNIWG1IV0dGV3drS0VBYTA?oc=5",
-   "source": "Zoom TV",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-11T11:06:23+00:00",
-   "ts": 1796987183.0,
-   "category": "reviews"
   },
   {
    "title": "Pa Ranjith calls out directors for not speaking up during Makkal Kaavalan row with CBFC, reveals how Priyadarshan helped receive certification",
@@ -815,26 +904,6 @@
    "category": "buzz"
   },
   {
-   "title": "என் மாமியார் தான் வில்லி.. தகப்பன் கதையின் உண்மைச் சம்பவத்தை போட்டுடைத்த இயக்குநர் ரா. வெங்கட் ஓபன்!",
-   "url": "https://tamil.filmibeat.com/interview/thagappan-movie-based-on-real-family-issue-says-director-ra-venkat-188289.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: ஜீவா நடிப்பில் உருவாகியுள்ள தகப்பன் திரைப்படம் அடுத்த வாரம் திரைக்கு வருகிறது. அந்த படத்தை இயக்கிய இயக்குநர் ரா. வெங்கட் தகப்பன் கதை தன்னுடைய சொந்த கதை தான் என்பதை அருள் தாஸ் ஓபனாக போட்டுடைத்த நிலையில், அவரும் ஒத்துக் கொண்டார். பொதுவாகவே மாமனார் எல்லாம் அமைதியாக போய்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/ravenkat-72351796984313.jpg",
-   "published": "2026-12-11T10:18:50+00:00",
-   "ts": 1796984330.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Shashi Tharoor slams CBFC for muting Ambedkar’s name in Makkal Kaavalan: ‘Ridiculous’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/shashi-tharoor-slams-cbfc-for-muting-ambedkars-name-in-makkal-kaavalan-ridiculous-11001345/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Shashi-Tharoor-on-Makkal-Kavalan.jpg",
-   "published": "2026-12-11T10:02:50+00:00",
-   "ts": 1796983370.0,
-   "category": "buzz"
-  },
-  {
    "title": "Mr Bhaarath morning shows cancelled across Tamil Nadu",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1VLNURXWUdPQloxSEYxLXJyNkZBNklqemZieWJWbUJzVnA2WjFmNXFKbDZJZXpMdkFuaXlrOUpiZk1tMUdjdnhUV0lYUkstdUg2T1lGdVg5NjV1UnFtRVJUMjF1akJTT1FTUFg0U2NaUk56MU1QRkhoRk1KRDFaR2d0NzBTVzBJRkF5QUhrUWRXSWRU?oc=5",
    "source": "Movie Crow",
@@ -842,36 +911,6 @@
    "image": "",
    "published": "2026-12-11T09:58:59+00:00",
    "ts": 1796983139.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Kollywood (Tamil) Box Office Collection & Verdicts 2026",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWgyLVFQcW9nbnYzUzBTSnB6d2JFajFTN094TEtLLVVFX2V6RENMVjVqV3ZiVm03aGgtUHpTb2JpekNJSXBuZnlMdzZkMUp2cG5vVWV6OVJnN1JZZW5RYUJaMjVFSXpQc1RiQTNUTzBmWG0yS0ppMHV0UnpIb3l0VVNuM1NUTnpLZTZsbDFFT2o1SHYyRDNV?oc=5",
-   "source": "Koimoi",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-11T09:58:32+00:00",
-   "ts": 1796983112.0,
-   "category": "box-office"
-  },
-  {
-   "title": "இந்தியா வந்த ஏஞ்சலினா ஜோலி.. கால பைரவர் சன்னதியில் வழிபாடு.. வாரணாசியில் வலம்!",
-   "url": "https://tamil.filmibeat.com/heroines/angelina-jolie-comes-to-india-and-visited-varanasi-temple-188287.html",
-   "source": "Filmibeat Tamil",
-   "summary": "வாரணாசி: இன்னமும் இந்திய ரசிகர்களுக்கு எப்படி நடிகை ஐஸ்வர்யா ராய் மீது கிரேஸ் உள்ளதோ, அதே போலத்தான் பிரபல ஹாலிவுட் நடிகை ஏஞ்சலினா ஜோலி மீதும் ரசிகர்களுக்கு கிரேஸ் உள்ளது. 20 ஆண்டுகளுக்குப் பிறகு இன்று திடீரென உத்தரப் பிரதேசத்தில் உள்ள வாரணாசிக்கு திடீர் பயணம் மேற்கொண்டு…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/angelinajolie-76021796982472.jpg",
-   "published": "2026-12-11T09:48:14+00:00",
-   "ts": 1796982494.0,
-   "category": "buzz"
-  },
-  {
-   "title": "காலில் விழுந்து கெஞ்சிய நடிகை.. ச்சீ போ என துரத்திய நடிகர்.. இதுதான் லேட்டஸ்ட் பஞ்சாயத்தாம்!",
-   "url": "https://tamil.filmibeat.com/gossips/tamil-actors-ex-lover-wants-him-back-after-failed-marriage-actress-begged-him-to-reunite-188285.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: ப்ளேபாய் நடிகர் என்று பெயர் எடுத்தவர் அந்த ஏழெழுத்து நடிகர். அவர் சில பெண்களை காதலித்து ஏமாற்றத்தை சந்தித்தார். கடைசியாக அவர் காதலித்த நடிகை; நடிகரை பிரிந்து சென்று வேறு திருமணம் செய்தார். ஆனால் அதுவும் நிலைக்கவில்லை. இந்நிலையில் மீண்டும் நடிகரிடமே தஞ்சம் அடையும்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/gosi-10471796981802.jpg",
-   "published": "2026-12-11T09:37:33+00:00",
-   "ts": 1796981853.0,
    "category": "buzz"
   },
   {
@@ -895,36 +934,6 @@
    "category": "ott"
   },
   {
-   "title": "Arivu Public Review - அறிவு பப்ளிக் விமர்சனம்.. படம் பார்த்த அத்தனை பேரும் கொண்டாடுறாங்க!",
-   "url": "https://tamil.filmibeat.com/reviews/arivu-public-review-uriyadi-vijay-kumars-film-wins-hearts-fans-praise-strong-message-on-womens-e-188283.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: சத்யசிவா இயக்கத்தில் உறியடி விஜயகுமார் ஹீரோவாக நடித்திருக்கும் திரைப்படம் அறிவு. இன்று படம் ரிலீஸாகியிருக்கிறது. நேற்று படத்தின் ஸ்பெஷல் ஸ்க்ரீனிங் செய்யப்பட்டது. அதில் ஓரளவு பாசிட்டிவ் விமர்சனத்தையே படம் பெற்றது. இந்நிலையில் இன்று படம் பார்த்த ரசிகர்கள் தங்களது…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/ari-22451796977592.jpg",
-   "published": "2026-12-11T08:27:26+00:00",
-   "ts": 1796977646.0,
-   "category": "reviews"
-  },
-  {
-   "title": "​Vijay Sethupathi pens lyrics for Nivas K. Prasanna’s independent single ‘Iruvar’ - News Today | First with the news",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNW1IWkdyZGZubmFEY3lXM0J4UDZhd041WWVGc1AxSU0weW5Rd0hHdXdodE5senVSdWVwaFNBM1Z1amhqazAxcTVwdGpxWVJOc2FFQjNYM1M4WlhLX1cyQmNlQlNDaDg1VVl5cTBGN1g5WWVYQ2Q4S3BoeGZIT1czRWU4QmkxREc2MUF2LWhncTBOZUl2SkkxdXdiMVZ0Xzk0bklCS2hrb25heldMbjRvLW02SQ?oc=5",
-   "source": "News Today",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-11T08:15:36+00:00",
-   "ts": 1796976936.0,
-   "category": "music"
-  },
-  {
-   "title": "ரஜினி தலையில் அமெரிக்காக்காரன் மொட்டை அடிச்சுட்டான்.. சூப்பர் ஸ்டாருக்கு இப்படி ஒரு சோதனையா?",
-   "url": "https://tamil.filmibeat.com/throw-back-stories/rajinikanth-birthday-special-throwback-us-salon-shaved-his-head-for-120-superstar-recalls-188281.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: ரஜினிகாந்த் நடிப்பில் சில மாதங்களுக்கு முன்பு வெளியான ஜெயிலர் 2 மெகா ஹிட்டடித்தது. இந்த வருடத்தில் கோலிவுட்டில் வெளியான படங்களிலேயே அப்படம்தான் அதிக வசூல் செய்தது. அடுத்ததாக அவர் நடிப்பில் தர்மன், KHXRK ஆகிய படங்கள் வருகின்றன. நாளை அவர் தனது பிறந்தநாளையும்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/sup-69111796976609.jpg",
-   "published": "2026-12-11T08:10:49+00:00",
-   "ts": 1796976649.0,
-   "category": "box-office"
-  },
-  {
    "title": "Suriya 49: Dream Trio or Risky Gamble?",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWxEMEFqemJ4bGhqaE1VQUVuTFFQVHdPOC1ndlhiZUdhTHdGdFVJSjFYOG9Jc01BTU5uZHdzNGh4enFhZlN6WWJrQzFudVlPT3kxdGtTbHZjdWY0RUV0SGRlUF94Wm5aX2NhQW1ucmxXaXhEaFY3UnNocGY2d3V3QkdvYlB2cm9LaDdSRGxR0gGTAUFVX3lxTE9wQWRiZ2dqbjQzQ0UwejZKSl9kVjVUalhHb3lwSUVNVWtpZ1VvUjIxQ1BVMi1PYWtUb2Z1dDd4dTNxVzFnYVhqekxwOEFPeEFPREJuZW9lM0c1RUppbG5VbUV3VjlFNUd6WElPUU5XVEJLNnJmU05uSEYtX0QyZ2RVd1RWeXI0T0xMRloydnNaREFKYw?oc=5",
    "source": "M9.news",
@@ -933,16 +942,6 @@
    "published": "2026-12-11T07:52:49+00:00",
    "ts": 1796975569.0,
    "category": "buzz"
-  },
-  {
-   "title": "100 கோடி ரூபாய்னு பொய் சொல்லுங்க.. தயாரிப்பாளருக்கு அழுத்தம் கொடுத்த சிம்பு.. போட்டுடைத்த தயாரிப்பாளர்",
-   "url": "https://tamil.filmibeat.com/news/simbu-pressured-maanaadu-producer-to-claim-100-crore-collection-tiruppur-subramaniams-revelation-188279.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: சிம்பு இப்போது வெற்றிமாறன் இயக்கத்தில் அரசன் படத்தில் நடித்துவருகிறார். இதன் ஷூட்டிங் விட்டு விட்டு நடந்துவருகிறது. அதற்க்ம் எஸ்டிஆர்தான் காரணம் என்று படக்குழுவுக்கு நெருக்கமானவர்கள் சொல்கிறார்கள். இந்நிலையில் மாநாடு படத்தின் வசூல் நூறு கோடி ரூபாய் என பொய் சொல்லச்சொல்லி…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/ttriup-41911796975359.jpg",
-   "published": "2026-12-11T07:49:55+00:00",
-   "ts": 1796975395.0,
-   "category": "box-office"
   },
   {
    "title": "Mr Bhaarath Box Office Collection Day 1: Film Collects Rs 25 Lakh, Tamil Version Leads",
@@ -963,16 +962,6 @@
    "published": "2026-12-11T07:21:06+00:00",
    "ts": 1796973666.0,
    "category": "ott"
-  },
-  {
-   "title": "Guru The Mentor Review: ’குரு தி மெண்டார்’ விமர்சனம்.. 2 வருஷத்துல 1 கோடி சம்பாதிப்பது எப்படி?",
-   "url": "https://tamil.filmibeat.com/reviews/guru-the-mentor-review-in-tamil-movie-teaches-how-to-earn-1-crore-rupees-in-2-years-188277.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: நடிகை ரேவதியின் முன்னாள் கணவரும் நடிகருமான சுரேஷ் மேனன் தயாரித்து இயக்கி ஹீரோவாக நடித்துள்ள படம் தான் குரு தி மெண்டார். டிசம்பர் 11ம் தேதியான இன்று பல படங்களுடன் போட்டியாக இந்த படமும் ரிலீஸ் ஆகியுள்ளது. இந்த படத்தை கமர்ஷியல் சினிமா என்று சொல்வதை தாண்டி ஒரு பொருளாதார…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/guru-62711796972626.jpg",
-   "published": "2026-12-11T07:07:06+00:00",
-   "ts": 1796972826.0,
-   "category": "box-office"
   },
   {
    "title": "Love Bite Trailer: Santhanam's Zombie Comedy Adventure Film",
@@ -1025,16 +1014,6 @@
    "category": "ott"
   },
   {
-   "title": "Vijay attends Nobel Peace Prize ceremony as Navi Pillay receives prestigious honour, see videos",
-   "url": "https://indianexpress.com/article/entertainment/tamil/vijay-attends-nobel-peace-prize-ceremony-as-navi-pillay-receives-prestigious-honour-11000309/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/vijay-pillay.jpg",
-   "published": "2026-12-10T16:55:51+00:00",
-   "ts": 1796921751.0,
-   "category": "buzz"
-  },
-  {
    "title": "Suriya is Tamil cinema's biggest star after Rajinikanth and Kamal Haasan, says producer Elred Kumar: 'He'",
    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNcWlDZWRWQm5jUUMwWVp3ZFd2d3FTQXV5M29JUWNrbEZQZEIydlZjZk9EekhRTTVfOHMxem5ZTTJ0UWROaEpWS01lUUhrR0ZkWUszT3dJMTVneEREZjY4cUhYQXd1VVdiZmZBcFRrNThRRUVGc2NPUXl1cG5TS0U4Y3ZzUzhPWVVUOHlBOWVNRWUteFp1b3hMV0ZPaXVfSW5UVzIzRzFjQl9aN2RYaFpWZW9ockxYRldDVVR4SW5yUFpEdTZ3ZVBSYl9ZTlB5OWVsT3lWWUpPVC1XbTc4eHl1eTJrRnVraVhSTFI4bEs1ZTV6NVVlLUZ2amV0N196Y1p2a1k2c2JHYUFCcUJMQ3h6cWZMVE15NGtlbW95aS1zS1FUcnBEbEV5QklET05aYnhqOVNyb05kd9IBvAJBVV95cUxNYnVxcjBITXVxXzkzVHVlTG9LTGhINGp2TDFqc3RjTnYyTzFtczh6ZWNxZC1XZzgyZVVsZTl2YzdYeWh1bTNTdmJpWGNnTEtTTTBmZEdBZEVzRko5ZFNQQ01BNDV4U2tzUWtTWm1ZQkFyc2hWUzRQUGtlck5YdzFTWnBIWEs2eUZocUM4djlpU2ZuQmZhM09hZ01Zc2VkY29ZZkRVS0JNNXpuQzJKd1Y1UHdLQWx1OFVJb3htNVR3ZDQzaC1tQWhhSlJGTlZyckVZdGdJWDU1dDNHTXVleUd3WjVfcWhxMzNENnp5RVFNR19aeWpjdGpneWYyd09SLXhuS0pmcjhxSGZDZnVQRUFlYzhsaE5lY3lBaHpSdVBfckw2VXJweG11Z2RPNXFsVmRzaFhvdHNqd3lDV3dQ?oc=5",
    "source": "The Times of India",
@@ -1042,26 +1021,6 @@
    "image": "",
    "published": "2026-12-10T15:56:00+00:00",
    "ts": 1796918160.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Suriya is the biggest superstar in Kollywood, barring Rajinikanth and Kamal Haasan, says Tamil producer",
-   "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/suriya-is-the-biggest-superstar-in-kollywood-barring-rajinikanth-and-kamal-haasan-says-tamil-producer-101796907498697.html",
-   "source": "Hindustan Times",
-   "summary": "Producer Elred Kumar Santhanam believes Suriya can do better than Karuppu, Vishwanath & Sons and Scene to deliver a ₹100 crore share in Tamil Nadu alone.",
-   "image": "https://www.hindustantimes.com/ht-img/img/2026/12/10/1600x900/logo/Suriya_Karuppu_2_1796907486460_7UDd_1796907493382_Pb7a_0a58070d-ea57-426f-92bc-c577bfb5f380_L4ma.jpg",
-   "published": "2026-12-10T15:45:45+00:00",
-   "ts": 1796917545.0,
-   "category": "box-office"
-  },
-  {
-   "title": "After 2026 hat-trick, producer calls Suriya biggest Tamil star after Rajinikanth, Kamal Haasan",
-   "url": "https://indianexpress.com/article/entertainment/tamil/after-2026-hat-trick-producer-calls-suriya-biggest-tamil-star-after-rajinikanth-kamal-haasan-11000300/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/suriya44.jpg",
-   "published": "2026-12-10T14:51:35+00:00",
-   "ts": 1796914295.0,
    "category": "buzz"
   },
   {
@@ -1073,36 +1032,6 @@
    "published": "2026-12-10T14:30:00+00:00",
    "ts": 1796913000.0,
    "category": "ott"
-  },
-  {
-   "title": "Vijay Sethupathi calls Baththa a 'superhit,' busts 100/200-crore myths",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTnJGbHRjeXRTTGR2T1VvRjgxa25oSmIzZHpGLTcycVVVNE5ralBJMWtwR0paYWg4bi1CbEdxZEpFenRKcWUyWDdJbVphOXFrNmc4UWhtdFN1WElHSnR6N3BONDA4YXVrQkdSM2hJVUpXaG90Qkg5LUNHSW9WcVdBaHdWcDZzVnNrMHotcHN4YzZlMW4tREtBMWlVNmZtbUxockJlbm9UNTJldFNDQUV1VHdpTWwwQmxSYkxKVGNkazlfbDBVVWtDR9IByAFBVV95cUxPTnJGbHRjeXRTTGR2T1VvRjgxa25oSmIzZHpGLTcycVVVNE5ralBJMWtwR0paYWg4bi1CbEdxZEpFenRKcWUyWDdJbVphOXFrNmc4UWhtdFN1WElHSnR6N3BONDA4YXVrQkdSM2hJVUpXaG90Qkg5LUNHSW9WcVdBaHdWcDZzVnNrMHotcHN4YzZlMW4tREtBMWlVNmZtbUxockJlbm9UNTJldFNDQUV1VHdpTWwwQmxSYkxKVGNkazlfbDBVVWtDRw?oc=5",
-   "source": "Cinema Express",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-10T13:55:58+00:00",
-   "ts": 1796910958.0,
-   "category": "box-office"
-  },
-  {
-   "title": "'If A Film Collects Double The Amount Invested, It's A Hit': Vijay Sethupathi On Baththa's Box Office Success",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT2RfUEpDU1paY1BDRGU5YWRHMEc2S2x2emUtSUVEQ3dqN1VQMTh4T0c3Y3hyRWp1c01ncWc5RjVYcko3WTV1WW95dlNGUjhQVDkwZW0zbWplUE41alBNc2VmLXAxak9PTm5uSnlPZ1c0VGVtSE0zUklmaEE1SFJVQnVobnNrWW1kSjI2NTBKWXBhRjhJenVMdjkwUTdMa0QxczNTUnZzZ0dMeUFtRUhnanFVU2tkbExDVDU5cmtwc3lSeVF1eU13N0dMZklSc3JvSUZpZFktRnE3Mk52Q25TMmtDSDhXbVdDYWhj?oc=5",
-   "source": "NDTV Profit",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-10T12:40:46+00:00",
-   "ts": 1796906446.0,
-   "category": "box-office"
-  },
-  {
-   "title": "Sobhita Dhulipala shows off motorcycling skills she picked up for Vettuvam, Naga Chaitanya wants her to take him on a ride",
-   "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/sobhita-dhulipala-shows-off-motorcycling-skills-she-picked-up-for-vettuvam-naga-chaitanya-wants-her-to-take-him-on-a-ride-101796902054570.html",
-   "source": "Hindustan Times",
-   "summary": "Pa Ranjith's Vettuvam teaser was recently released and Naga Chaitanya seemed bowled over by a shot of Sobhita Dhulipala riding a bike in it.",
-   "image": "https://www.hindustantimes.com/ht-img/img/2026/12/10/1600x900/logo/Sobhita_Dhulipala_bike_1796902220893_IBhp_1796902236891_ixO2_a57816b5-956d-4671-bb16-c8bd53cf87e4_kDeu.jpg",
-   "published": "2026-12-10T12:04:40+00:00",
-   "ts": 1796904280.0,
-   "category": "trailers"
   },
   {
    "title": "John Doe OTT Release Date: When and Where to Watch Arjun Das' Tamil Thriller Online?",
@@ -1135,16 +1064,6 @@
    "category": "ott"
   },
   {
-   "title": "Rajinikanth denies rumours about being considered for President of India: ‘No truth’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/rajinikanth-denies-rumours-president-of-india-no-truth-10999491/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Rajini.png",
-   "published": "2026-12-10T06:50:28+00:00",
-   "ts": 1796885428.0,
-   "category": "buzz"
-  },
-  {
    "title": "‘Raftaar’: Rajkummar Rao-Keerthy Suresh starrer gets new release date",
    "url": "https://www.thehindu.com/entertainment/movies/raftaar-rajkummar-rao-keerthy-suresh-starrer-gets-new-release-date/article71798428.ece",
    "source": "The Hindu",
@@ -1152,16 +1071,6 @@
    "image": "https://th-i.thgim.com/public/entertainment/movies/coe6h3/article71798450.ece/alternates/LANDSCAPE_1200/Rajkummar%20Rao%20and%20Keerthy%20Suresh",
    "published": "2026-12-10T05:25:11+00:00",
    "ts": 1796880311.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Vijay Sethupathi defends Rs 30 cr earner Baththa, calls Rs 100 cr benchmark flawed: ‘It’s a hit’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/vijay-sethupathi-defends-rs-30-cr-earner-baththa-calls-rs-100-cr-benchmark-flawed-its-a-hit-10999276/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/10/Vijay-sethupathi.png",
-   "published": "2026-12-10T04:57:13+00:00",
-   "ts": 1796878633.0,
    "category": "buzz"
   },
   {
@@ -1185,16 +1094,6 @@
    "category": "buzz"
   },
   {
-   "title": "Makkal Kaavalan makers on CBFC’s U-turn on film: ‘It’s the people’s response’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/makkal-kaavalan-makers-on-cbfc-u-turn-film-peoples-response-10998801/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Makkal-Kaalavan.jpg",
-   "published": "2026-12-09T16:28:56+00:00",
-   "ts": 1796833736.0,
-   "category": "buzz"
-  },
-  {
    "title": "Lokesh Kanagaraj’s G Squad: First Hit or Just PR Hype?",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdnF6MDZsU2loOHRKaWtIM2s5aVY5M3lETkoyb0xzUllGR19HVk01LWpTdFNHaWltMGhSQjd3SWJ5ZWtYQ2JPRy0tOUtoUDh6UUw4M0I5UXFkbmw0ZHZPM3JSSHo4czZtZW5GcUZ3TEdNWnVXQzZzSzdkSWlLLVc0YlNiNUbSAYoBQVVfeXFMTTZzQ09pUWpIOGVyRWhjb3BaaXcyUklMX3dyWFFoMEJabzk4akh1R2JZNXZpTDNoLWk1RE5SOTJZTG82eDY1dGJzRXBuakJxbGkzMWE5LUVNZVBfT2NuNWcyVXB1LUZDRk50aVR6RER0OXF3TWxscGtVY1lHRGVhT2E2MHJnVlMzZ093?oc=5",
    "source": "M9.news",
@@ -1202,26 +1101,6 @@
    "image": "",
    "published": "2026-12-09T15:40:56+00:00",
    "ts": 1796830856.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Makkal Kaavalan wins censorship battle as CBFC restores Ambedkar’s name in the film",
-   "url": "https://indianexpress.com/article/entertainment/tamil/makkal-kaavalan-wins-censorship-battle-cbfc-restores-ambedkar-in-film-10998832/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/makkal-kaavalan-1.jpg",
-   "published": "2026-12-09T14:49:00+00:00",
-   "ts": 1796827740.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Makkal Kaavalan director Santhosh Kumar thanks audience amid CBFC row: ‘Belief in humanity’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/makkal-kaavalan-director-santhosh-kumar-thanks-audience-amid-cbfc-row-10998628/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/makkal-kaavalan.jpg",
-   "published": "2026-12-09T13:01:51+00:00",
-   "ts": 1796821311.0,
    "category": "buzz"
   },
   {
@@ -1233,26 +1112,6 @@
    "published": "2026-12-09T12:48:55+00:00",
    "ts": 1796820535.0,
    "category": "reviews"
-  },
-  {
-   "title": "Pa Ranjith unveils first look of ‘REI’",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVkJpVWFlT1d0YU5nRGpvZkRDb2ZOZFFuMm5veUs0Rmw0U1NYdFJMVGEtVmdadGxIVDNKNDVObmpCeXluRGl5aTRDMGlYc2U2bk44MzVsUG92QWM0NnI3OFdvRXNXWTFHaWxqU29YMmNEWDYwWHVWZ1RYeHJyM002UUs4ajNsUdIBkwFBVV95cUxQblJfT092WUpYTEcxZ2FNYlZPTjFFOGlmMHQ3eTJyeVpkd2dXLUpLbUhjbzdzejQzRGxuZWZ5dVBOS0FlRWl6VVM3UE4teEpkUHJCN01zMjZFSjlRQkJ3OGZxS2VDY2I4Q1FkaGtGdjhhTDU2SGZSWGxLcURqbGdQVGl6RkpFWHd5REJ5QUxuY2tqTzA?oc=5",
-   "source": "DT Next",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-09T11:22:48+00:00",
-   "ts": 1796815368.0,
-   "category": "trailers"
-  },
-  {
-   "title": "Actor SJ Suryah’s car collides with two-wheeler in Chennai, elderly woman sustains head injury",
-   "url": "https://indianexpress.com/article/entertainment/tamil/actor-sj-suryahs-car-collides-with-two-wheeler-in-chennai-elderly-woman-sustains-head-injury-10998377/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/SJ-Suryah.jpg",
-   "published": "2026-12-09T10:53:50+00:00",
-   "ts": 1796813630.0,
-   "category": "buzz"
   },
   {
    "title": "‘America Aavi’: How Nepoleon turned his new US home into a film idea",
@@ -1295,26 +1154,6 @@
    "category": "reviews"
   },
   {
-   "title": "CBFC clarifies no censorship of Ambedkar's name or image in Tamil film 'Makkal Kaavalan', fresh application under review",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRFVTYk15bWp0clRWYms1VjFVUEkzU1NyMlRQZzF4azUyZmtXQzBvSklJWktuY2V4Y2VYNGJEc2JsT1JkdzFQanRIeTZ3dy01QkFnNGJSRGtETGR5SzhFYVY5aFRYdkdPWVUyYkhtWVpoTklXV3ZKMFVheTVhdlZoSXhfOGdzTWlfemtsQkFSSVdoY25fX3NOa0IzSXVSV1hKQXd1Q3ZQN21uekF1ZzE3X2x0dG9zaTYtcUR5MVVsb0MxM2lQbnEwN1VkQXlFNGJ1b3laZmZ2MHFxVTRJNTNoUkhJS0lpcnRqLVdYRi1n?oc=5",
-   "source": "India's News.Net",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-08T15:46:00+00:00",
-   "ts": 1796744760.0,
-   "category": "reviews"
-  },
-  {
-   "title": "Makkal Kaavalan director Santhosh on CBFC cuts: ‘I broke down, felt like I’d lost the film’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/makkal-kaavalan-director-santhosh-on-cbfc-cuts-i-broke-down-felt-like-id-lost-the-film-10997263/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/tamilkk.jpg",
-   "published": "2026-12-08T15:02:49+00:00",
-   "ts": 1796742169.0,
-   "category": "buzz"
-  },
-  {
    "title": "Sudha Kongara’s Parasakthi movie payment dispute: Madras HC stays order directing Dawn Pictures to furnish bank guarantee",
    "url": "https://www.thehindu.com/news/national/tamil-nadu/sudha-kongara-parasakthi-movie-payment-dispute-madras-high-court-stays-order-directing-dawn-pictures-to-furnish-bank-guarantee/article71790416.ece",
    "source": "The Hindu",
@@ -1323,16 +1162,6 @@
    "published": "2026-12-08T08:56:33+00:00",
    "ts": 1796720193.0,
    "category": "music"
-  },
-  {
-   "title": "CBFC says Ambedkar’s name muted in Makkal Kaavalan due to ‘revered stature’, to re-examine plea",
-   "url": "https://indianexpress.com/article/entertainment/tamil/cbfc-says-ambedkars-name-muted-in-makkal-kaavalan-due-to-revered-stature-to-re-examine-plea-manikandan-10996491/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/makkal-kaavalan-1.jpg",
-   "published": "2026-12-08T08:42:55+00:00",
-   "ts": 1796719375.0,
-   "category": "buzz"
   },
   {
    "title": "Scene Wraps Up Overseas Run With $9.5 Million, Ranks 8th Among Indian Films of 2026 as Suriya's Overseas Business Crosses ₹238 Crore",
@@ -1345,16 +1174,6 @@
    "category": "box-office"
   },
   {
-   "title": "Scene Tamil Movie: Release Date, Cast, Story, Ott, Trailer, Photos, Reviews - Filmibeat Official",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNS19GRXVDNG9DcFIzb3V5VDB6QW01bmR2Ny1NenIwWTlITkhSRmp2bE81T0VndUJIS25CYlhwTUg2OGdFNEppUTU3NFpGbzdhREJoREo4b3JuZG50NVVWaHo4TmZyaG8?oc=5",
-   "source": "Filmibeat",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-08T08:00:00+00:00",
-   "ts": 1796716800.0,
-   "category": "reviews"
-  },
-  {
    "title": "Marvellous Marghazhi: Kamal Haasan, Carnatic musicians walk the ramp in Chennai",
    "url": "https://www.thehindu.com/entertainment/music/marvellous-marghazhi-kamal-haasan-carnatic-musicians-walk-the-ramp-in-chennai/article71790016.ece",
    "source": "The Hindu",
@@ -1362,16 +1181,6 @@
    "image": "https://th-i.thgim.com/public/incoming/2o82l3/article71790061.ece/alternates/LANDSCAPE_1200/12.JPG",
    "published": "2026-12-08T06:53:13+00:00",
    "ts": 1796712793.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Tamil Nadu SC/ST Commission questions CBFC amid Makkal Kaavalan row: ‘Why mute Ambedkar?’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/tamil-nadu-sc-st-commission-cbfc-makkal-kaavalan-row-why-was-ambedkar-muted-10996069/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/TN-sc-st-commission-demands-CBFC-reply-over-Makkal-Kaavalan-row.jpg",
-   "published": "2026-12-08T04:09:24+00:00",
-   "ts": 1796702964.0,
    "category": "buzz"
   },
   {
@@ -1393,106 +1202,6 @@
    "published": "2026-12-07T19:26:00+00:00",
    "ts": 1796671560.0,
    "category": "box-office"
-  },
-  {
-   "title": "'Ramayana: Rise of a Legend' box office collection day 31: Ranbir Kapoor, Sai Pallavi and Yash's film col",
-   "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQU25nWXRPR3dHZXM5RlE2OFhobkZFTVd6NXFpU3lScGVWTWs1REFoTjZZUjBUbTZiTlFLd0szR1dHNlV0MXJBYXJ6MGdiM0ZyTzVsTG1YWlZxMEYyNWl2NUx3OFJmeTVPaFZPX0laV2dGem9senpPZ3dJc2pZbzFZS1ZPWTU5NERzUjNqMVBsUnpFLWlBOWZhY3dWVERnVHNxRVVuVnliS19lWFlHMXJaRHBkRkNBYk5mTzlUTnA3X01Qc255V2tiamRud1pvaGhnZzNFQjhRaE5YUE1qb3NQSGFBMFNKUjFCc3BSRzdCTGlvTGZXUVJpcWxMSl96eWxHdGstNEVrRGtTUFJCd1RVNlpKUmptNU4xV0h1QXRWT0pyRjhKMnpENGlYLXpyMGd2Wm95LUthS0d5dHpYTndSTVFkWXlOd3RBNXFOY3A4Q0xfUG04a2o1dS1VWnV5TnoxWmlvbVZFYWp0Z19GVlV0X3BOaEotLWQxaVEyazVXQTlORTdFbzFPMGo0YXMyaWMyUW5vdURUVEhHTlFB0gGiA0FVX3lxTE9OTFpEZjd2T1pqR1JTMGVoTVhmYk54cTZzZ1ZrRjJGbV81eXdiTmstQU56a3BlcVVzNktLQ2M2ejV2R0hVUVpWTGJYOGUtYlhRX2tzUWZBckg2a09CNGZRYU0zU1NONnJiMDVmWEdreDlta2RKN3kwRUQzYzlkUndLd2trLS1PTmVKV1lDV21EMFRscmlzTDN6TC1iWmRyMTBVQW9YY1ZqSXFlUXI2TlUwY2VoNnZkcktEdjN2MXJzQ0Nvc0k2TFJ5QnNVZF9oRmpsOEZqeURzUlNpOFFLYm9FbGNIR3NRRkhwaUFIdnNrNllDYkw1Mk1YZDQ5MjM1bnpPT3kxNTZySi1ZZnNoRks2UWFCUmdoTE5OdkpUeU9OckJpVWJRY2UyRmM0dUlNdERaTGVzQTZ6TXRsa3ZwRUc2OG0tUmlzeGpkVGJFOHZ1TE9HSVBiUGZXZ3YxQjJTNTlSSWFMMUhiOVh3QVlLdlZmM3V4QVh5QTdMbnRfVFlROUlaR0s4dkZ4OENZWl9hdVJocnlFd2NlbF9rY3lKZ29VZkE?oc=5",
-   "source": "The Times of India",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-07T18:25:00+00:00",
-   "ts": 1796667900.0,
-   "category": "box-office"
-  },
-  {
-   "title": "Angaali teaser: Shruti Haasan takes on an ancient evil as a paranormal investigator, watch",
-   "url": "https://indianexpress.com/article/entertainment/tamil/angaali-teaser-shruti-haasan-takes-on-an-ancient-evil-as-a-paranormal-investigator-10995539/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Shruti-Haasan.jpg",
-   "published": "2026-12-07T14:31:57+00:00",
-   "ts": 1796653917.0,
-   "category": "trailers"
-  },
-  {
-   "title": "Tamil Nadu minister slams CBFC for muting Ambedkar’s name in Makkal Kaavalan: ‘Deeply painful’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/rajmohan-arumugam-slams-cbfc-for-muting-ambedkar-name-in-makkal-kaavalan-10995287/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Makkal-Kaavalan.png",
-   "published": "2026-12-07T11:33:08+00:00",
-   "ts": 1796643188.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Muting of Ambedkar’s name, blurring of signature in Makkal Kaavalan cause political furore",
-   "url": "https://indianexpress.com/article/entertainment/tamil/muting-of-ambedkars-name-blurring-of-signature-in-makkal-kaavalan-cause-political-furore-10994589/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/makkal-kaavalan.jpg",
-   "published": "2026-12-07T03:57:55+00:00",
-   "ts": 1796615875.0,
-   "category": "buzz"
-  },
-  {
-   "title": "‘Will pay them Rs 1 crore’: Train producer challenges audience to guess plot before interval",
-   "url": "https://indianexpress.com/article/entertainment/tamil/train-producer-challenges-audience-guess-plot-before-interval-rs-1-crore-bet-10992568/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/11/Train_911569.jpg",
-   "published": "2026-12-05T06:05:46+00:00",
-   "ts": 1796450746.0,
-   "category": "box-office"
-  },
-  {
-   "title": "Mysskin wrote his debut film for Vijay but never told him: ‘Your dad would have changed scenes’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/mysskin-wrote-debut-film-for-vijay-never-told-him-your-dad-would-have-changed-scenes-10989859/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Mysskin.jpg",
-   "published": "2026-12-03T11:06:05+00:00",
-   "ts": 1796295965.0,
-   "category": "buzz"
-  },
-  {
-   "title": "‘A villain role’: Rajinikanth tells Karthik Subbaraj he wants to play ‘unredeemed antagonist’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/rajinikanth-tells-karthik-subbaraj-he-wants-to-play-villain-in-his-film-10988225/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Karthik-with-Rajinikanth.jpg",
-   "published": "2026-12-02T12:44:15+00:00",
-   "ts": 1796215455.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Vijay Sethupathi lost Rs 17 cr on Kadaisi Vivasayi: ‘But respect I earned was immense’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/vijay-sethupathi-lost-rs-17-cr-on-kadaisi-vivasayi-but-respect-i-earned-was-immense-10988132/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/11/Vijay-Sethupathi-Pocket-Novel-Look-2.jpg",
-   "published": "2026-12-02T10:05:54+00:00",
-   "ts": 1796205954.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Trisha Krishnan says ‘no interest, inclination’ to join politics, issues statement",
-   "url": "https://indianexpress.com/article/entertainment/tamil/trisha-krishnan-says-no-interest-in-joining-politics-issues-statement-amid-rumours-10986845/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/08/trisha1.jpg",
-   "published": "2026-12-01T12:16:35+00:00",
-   "ts": 1796127395.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Soundarya Rajinikanth drops unseen photo from Anirudh Ravichander wedding: ‘My heart is so full’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/soundarya-rajinikanth-drops-unseen-photo-from-anirudh-ravichander-wedding-my-heart-is-so-full-10983371/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/11/Soundarya-Rajinikanth.jpg",
-   "published": "2026-11-29T09:41:00+00:00",
-   "ts": 1795945260.0,
-   "category": "music"
   }
  ]
 }
