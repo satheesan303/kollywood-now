@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T14:49:43.411902+00:00",
- "count": 101,
+ "generated": "2026-12-20T18:59:00.983407+00:00",
+ "count": 98,
  "sources": [
   "Bollywood Hungama",
   "Cinema Express",
@@ -15,7 +15,6 @@
   "Hindustan Times",
   "Howl.Link",
   "Howl.link",
-  "IBTimes India",
   "IMDb",
   "India Today",
   "IndiaGlitz",
@@ -45,8 +44,8 @@
   "Zoom TV"
  ],
  "images": {
-  "total": 36,
-  "scraped": 24
+  "total": 32,
+  "scraped": 23
  },
  "feeds": [
   {
@@ -55,7 +54,7 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.05
+   "seconds": 0.15
   },
   {
    "name": "News18",
@@ -63,15 +62,15 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.09
+   "seconds": 0.15
   },
   {
    "name": "Cinema Express",
    "url": "https://www.cinemaexpress.com/feed",
-   "items": 4,
+   "items": 2,
    "ok": true,
    "error": null,
-   "seconds": 0.23
+   "seconds": 0.35
   },
   {
    "name": "Hindustan Times",
@@ -79,7 +78,7 @@
    "items": 1,
    "ok": true,
    "error": null,
-   "seconds": 0.08
+   "seconds": 0.21
   },
   {
    "name": "Indian Express",
@@ -87,7 +86,7 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.09
+   "seconds": 0.1
   },
   {
    "name": "The Hindu",
@@ -95,7 +94,7 @@
    "items": 4,
    "ok": true,
    "error": null,
-   "seconds": 0.07
+   "seconds": 0.41
   },
   {
    "name": "Filmibeat Tamil",
@@ -103,23 +102,23 @@
    "items": 24,
    "ok": true,
    "error": null,
-   "seconds": 0.05
+   "seconds": 0.42
   },
   {
    "name": "DT Next",
    "url": "https://www.dtnext.in/feed",
-   "items": 2,
+   "items": 0,
    "ok": true,
    "error": null,
-   "seconds": 0.18
+   "seconds": 0.44
   },
   {
    "name": "Times of India",
    "url": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
-   "items": 1,
+   "items": 2,
    "ok": true,
    "error": null,
-   "seconds": 0.14
+   "seconds": 0.3
   },
   {
    "name": "Google News",
@@ -127,7 +126,7 @@
    "items": 12,
    "ok": true,
    "error": null,
-   "seconds": 0.38
+   "seconds": 0.46
   },
   {
    "name": "Google News",
@@ -135,7 +134,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.35
+   "seconds": 0.49
   },
   {
    "name": "Google News",
@@ -143,7 +142,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.44
+   "seconds": 0.47
   },
   {
    "name": "Google News",
@@ -151,7 +150,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.46
+   "seconds": 0.54
   },
   {
    "name": "Google News",
@@ -159,7 +158,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.47
+   "seconds": 0.48
   },
   {
    "name": "Google News",
@@ -167,7 +166,7 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.34
+   "seconds": 0.45
   },
   {
    "name": "Google News",
@@ -175,33 +174,29 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.46
+   "seconds": 0.53
   }
  ],
  "trending": [
   {
-   "term": "Telugu",
-   "count": 7
-  },
-  {
    "term": "Vijay Sethupathi",
-   "count": 5
+   "count": 6
   },
   {
-   "term": "Ajith Kumar",
-   "count": 5
+   "term": "Telugu",
+   "count": 6
   },
   {
    "term": "Dare Devil",
    "count": 5
   },
   {
-   "term": "October",
+   "term": "Review",
    "count": 5
   },
   {
-   "term": "Review",
-   "count": 5
+   "term": "Ajith Kumar",
+   "count": 4
   },
   {
    "term": "Kollywood",
@@ -220,6 +215,10 @@
    "count": 4
   },
   {
+   "term": "October",
+   "count": 4
+  },
+  {
    "term": "Trailer",
    "count": 4
   },
@@ -228,15 +227,75 @@
    "count": 3
   },
   {
-   "term": "Anirudh Ravichander",
+   "term": "Bigg Boss Tamil",
    "count": 3
   },
   {
-   "term": "Aakasamlo Oka Tara",
+   "term": "Sivakarthikeyan",
    "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "Bigg Boss Tamil 10 winner: TTF Vasan wins Vijay Sethupathi-hosted show; Jason Kaushi is runner-up",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLW83UVRuQTY1MFRnNTgxZFpSXzd0akhRN2I4V04xS1Y5U0xSalA1dzUzOXNxUEwxa1I4QlFJWUt2ZENlaWNRU3E5WmVWOGw1ZmRZeW5sNVF3LWtvTEMwZmduZlFPd0NJd0x2NElCd3k3MUJNUWNSTEVlUnRoUC1ENkJENnBBckRrSE5vZGZBWW01QzJYVi1fUDN2Vkxjb3dNbzE5aE9ERGZ1V0xOazJQNTMwRlI0MnNfT1hfSzV6ZU1SakpHSEMwZWR5Q3RvMWo3WTNEd1htX3FjdE16eVRaVVVTRGdFMkVRdGhIWGVTUWLSAfcBQVVfeXFMTVNLMFllUnUyQUZCUGVsZ0J6R1dZTXBRVFRjc1Y2TnhiQU5VQi1WVS1Dc3hFZXN3X1hEbDJtYTJvajU5Ri1NYUZRQ2NLYXZTbEs1ZDR5MUZUd0xlVDVIWnp4LXNOOFlhSGprWWZHNXVneGlOWVQtWGZ0UElXMjNlUlpIajQ0UG9BYTlqSGNkbC1VczgtcklKRUVZdV9LTnluWmhHRjE4Y1RfVnlqVGlhVXl2bC00b0FkV2hPLXd5bWQ3QVF4WkU2bmZ6TGd2Rjl3LU9qbG8wcUJlaS1PUmRLR0tCMVFKbVdPYldKc3k5VW1rdkRVS3lFVQ?oc=5",
+   "source": "The Indian Express",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T17:41:46+00:00",
+   "ts": 1797788506.0,
+   "category": "buzz"
+  },
+  {
+   "title": "பிக் பாஸ் கோப்பையை வென்ற TTF வாசன்.. கார், வைர நகை.. மொத்த பரிசு தொகை எவ்வளவு தெரியுமா?",
+   "url": "https://tamil.filmibeat.com/television/how-much-prize-money-did-bigg-boss-season-10-winner-ttf-vasan-receive-188709.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: பிக் பாஸ் சீசன் 10 நிகழ்ச்சியின் கிராண்ட் ஃபினாலே கோலாகலமாக நடந்து முடிந்துள்ளது. பல வாரங்களாக ரசிகர்கள் மத்தியில் மிகப்பெரிய எதிர்பார்ப்பை ஏற்படுத்திய இந்த நிகழ்ச்சியில், இறுதியாக TTF வாசன் டைட்டில் வின்னராக அறிவிக்கப்பட்டு வெற்றி கோப்பையை தட்டி சென்றுள்ளார். ஏற்கனவே…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/vasan13-20301797787150.jpg",
+   "published": "2026-12-20T17:24:45+00:00",
+   "ts": 1797787485.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Exclusive | Modha Rathri director Raja Karuppasamy: 'This year the heroes were very secure'",
+   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/20/exclusive-modha-rathri-director-raja-karuppasamy-this-year-the-heroes-were-very-secure",
+   "source": "Cinema Express",
+   "summary": "Among other things that were discussed about Modha Rathri , Rishikanth's character Maruthu, was praised for his secure nature. Director Raja Karuppasamy, speaking in a roundtable interview with Cinema Express, spoke about male actors' roles in 2026, citing Rajinikanth's Jailer 2…",
+   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/4c5ke6od/Scene-Raja-Karuppasamy.png",
+   "published": "2026-12-20T16:40:04+00:00",
+   "ts": 1797784804.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Exclusive | Aju Varghese opens up on his favourite Prabhu Deva song",
+   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/20/exclusive-aju-varghese-opens-up-on-his-favourite-prabhu-deva-song",
+   "source": "Cinema Express",
+   "summary": "Days ahead of the release of Moonwalk , star of the film, Aju Varghese spoke about some of the works of his co-star Prabhu Deva. Moonwalk , which also features Yogi Babu and Arjun Ashokan, is set to release on December 24. When asked what songs of Prabhu Deva he like, in an…",
+   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/amt31ekr/Moonwalk-Prabhu-Deva-Aju-Vargheses.png",
+   "published": "2026-12-20T16:24:53+00:00",
+   "ts": 1797783893.0,
+   "category": "music"
+  },
+  {
+   "title": "Dare Devil: How Dare Ajith Clash with Vanga-Prabhas?",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHpSTFlNSHN3bk55c3NRaGw5MVdzaUdUYnVTUFhQaW1PRFBGWnFZU3JjNV84RGVJVEtrazhfWWc2aG9GWTUzQUdZQTF3QU51eEFfbmVVanVjUG9SeFBOaVdRV3hPU0U0VDVuamhueXhYSmE2R2MzUzBzdm1FQ2k3UmZJQWx1cTFWM0hBUDg2b9IBlAFBVV95cUxPQUVYX2duLUpvaWJpTWlEZUVPNFhHN01jMHpKWER3TE5JY09BRE1zcTlrdHl5dzdYcDB6TG1keFlrLUNKOVp0SmVTTE1FOWNiUVZnTFFMaHJONWZNY0Vrd25lVS1BRHA3WHlLRlhoVlh3NUdhU2cyM291Rjd4RlFJVThjZW9ZdlZEOHR3bzdpTW1zVFdj?oc=5",
+   "source": "M9.news",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T15:35:58+00:00",
+   "ts": 1797780958.0,
+   "category": "buzz"
+  },
+  {
+   "title": "போர்க்களத்தில் காயம்பட்டாலும் அசராத வீரன்.. கண்ணீருடன் வெளியேறிய வினோத் பாபு!",
+   "url": "https://tamil.filmibeat.com/television/vinoth-babu-secures-5th-place-in-bigg-boss-season-10-188707.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: செப்டம்பர் 6ந் தேதி தொடங்கிய பிக் பாஸ் சீசன் 10 நிகழ்ச்சியின் கிரண்ட் பினாலே இன்று கோலாகலமாக நடைபெற்று வரும் நிலையில், இறுதிப்போட்டியில் ஐந்தாவது இடத்தை பிடித்த வினோத் பாபு பிக் பாஸ் வீட்டில் இருந்து வெளியேறியுள்ளார். இறுதிப்போட்டியை எட்டிய போட்டியாளர்களின் ஆட்டமும்,…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/vinod18-73991797779293.jpg",
+   "published": "2026-12-20T15:08:35+00:00",
+   "ts": 1797779315.0,
+   "category": "buzz"
+  },
   {
    "title": "கொலை, கொள்ளை, ரவுடியிசம்.. மதுரையை மீட்க வரும் ‘வெற்றி ஐபிஎஸ்’.. படத்தின் கதை என்ன?",
    "url": "https://tamil.filmibeat.com/news/dr-saravanan-produces-directs-and-stars-in-vetri-ips-movie-188705.html",
@@ -246,6 +305,16 @@
    "published": "2026-12-20T14:30:54+00:00",
    "ts": 1797777054.0,
    "category": "buzz"
+  },
+  {
+   "title": "Namit Malhotra hits back at Ramayana criticism: 'You make a better version'",
+   "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/namit-malhotra-hits-back-at-those-criticising-ranbir-kapoor-starrer-ramayana-what-have-you-done-you-make-a-better-version/articleshow/136897828.cms",
+   "source": "Times of India",
+   "summary": "Facing criticism, Namit Malhotra challenged detractors to create their own Ramayana. The film, starring Ranbir Kapoor, Sai Pallavi and Yash, reportedly crossed Rs 1,950 crore worldwide. Malhotra addressed concerns from Sunil Lahri, Dipika Chikhlia, Mukesh Khanna and Nitish…",
+   "image": "https://static.toiimg.com/photo/msid-136897932,imgsize-263790.cms",
+   "published": "2026-12-20T14:12:41+00:00",
+   "ts": 1797775961.0,
+   "category": "box-office"
   },
   {
    "title": "Love Bite Day 3 Collection: Santhanam Film Crosses ₹6.5 Cr",
@@ -288,16 +357,6 @@
    "category": "buzz"
   },
   {
-   "title": "Aakasamlo Oka Tara on OTT: Here's when and where you can watch the Dulquer Salmaan-led drama",
-   "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/20/aakasamlo-oka-tara-on-ott-heres-when-and-where-you-can-watch-the-dulquer-salmaan-led-drama",
-   "source": "Cinema Express",
-   "summary": "Dulquer Salmaan is currently busy with projects in Telugu, Tamil and Malayalam. One of his Telugu films, Aakasamlo Oka Tara , is now gearing up for its digital premiere. Directed by Pavan Sadineni, the emotional drama received appreciation from audiences. Satvika Veeravalli made…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/kezqqri5/AakasamloOkaTaraOTT.jpg",
-   "published": "2026-12-20T12:49:53+00:00",
-   "ts": 1797770993.0,
-   "category": "ott"
-  },
-  {
    "title": "S49: Suriya starrer action film with Arun Matheswaran to hit big screens for Diwali 2027? Here’s what we know",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVkpXTnlRR2MyQXJsNXpoTlgyRWtKNlF4TGtpX09FN1BLdk9mTFAtOExndDhrR0hFR0JwU1RreXE2bkhzMlVMRW1qc1NLQVoyMHRwR1g0UU9hb1ZpRU53WUdRdVRNSXlScFIyc0pLems3QTlQSGFsM2Rsc3M1MThfNmsyc05IaDBNeV9UbkVINFlPaFFrSHVoWW9hdnhjei1iTVZDb0lkc1drMHBZbzh0V19NMmhZYjVhNEdtV3EwZ2xMVXhBcV9aaktOOVZvakxXd2FOR3Etd3JkVWdhVnoxMDNsWTVCRy1wMnMtUHVXd05rd9IB9wFBVV95cUxOUDF0eUNVdHFOQXV0MVNORkpkcjZfSmN0MVFQSTR1bHlsbi1TLWpocXh3S1BTeXBYeDMxRDQtQVZGSzVYR1NaOWZJSVBVd3pKNWswX0Vqc21hQnZqcnVpVVpKM2IweTI1SDJjSkh0azF6Q085YmNib3U4ZE5DNUw1NTVkZzhwUVdFeVlVNzJ2Q1g2ZS1HYXdhaEktNWQ0N191c0ZaWFYyTHdLemJZTzlHN3V4OV80RXh0blhJeThPc1N1QXlxbllva0cxdlBEUlB3b05yWTRYYXVITWl6YjhpNmRNRkU4ZkpQWkxiTDIwRW1kNUxyOC0w?oc=5",
    "source": "Pinkvilla",
@@ -318,16 +377,6 @@
    "category": "buzz"
   },
   {
-   "title": "Vijay Kumar Konda to direct Virat, film launched today",
-   "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/20/vijay-kumar-konda-to-direct-virat-film-launched-today",
-   "source": "Cinema Express",
-   "summary": "Director Konda Vijay Kumar's memorable film Gunde Jaari Gallanthayyindhe , starring Nithiin and Nithya Menen, was released in 2013. The romantic comedy emerged as a big hit and earned the director considerable recognition. Now, he is returning with another film that carries a…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/36dml87i/GJGayyindhe.jpg",
-   "published": "2026-12-20T12:01:49+00:00",
-   "ts": 1797768109.0,
-   "category": "casting"
-  },
-  {
    "title": "Kollywood (Tamil) Box Office Collection & Verdicts 2026",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWgyLVFQcW9nbnYzUzBTSnB6d2JFajFTN094TEtLLVVFX2V6RENMVjVqV3ZiVm03aGgtUHpTb2JpekNJSXBuZnlMdzZkMUp2cG5vVWV6OVJnN1JZZW5RYUJaMjVFSXpQc1RiQTNUTzBmWG0yS0ppMHV0UnpIb3l0VVNuM1NUTnpLZTZsbDFFT2o1SHYyRDNV?oc=5",
    "source": "Koimoi",
@@ -336,26 +385,6 @@
    "published": "2026-12-20T11:33:35+00:00",
    "ts": 1797766415.0,
    "category": "box-office"
-  },
-  {
-   "title": "'It felt like a rocket heading to the sky': C Premkumar on Fahadh Faasil's call for Asareeri",
-   "url": "https://www.cinemaexpress.com/malayalam/news/2026/Dec/20/it-felt-like-a-rocket-heading-to-the-sky-c-premkumar-on-fahadh-faasils-call-for-asareeri",
-   "source": "Cinema Express",
-   "summary": "The director of Fahadh Faasil's upcoming Tamil film Asareeri , C Premkumar, opened up about the story behind the film's origin. He revealed that his previous film, Meyyazhagan , paved the way for Asareeri . In a conversation with Galatta Plus , he said that it was Fahadh who…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/e270h7qo/pREMKUMAR.jpg",
-   "published": "2026-12-20T11:31:31+00:00",
-   "ts": 1797766291.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Actor Dhanush's welfare movement rolls out free Class 12 coaching in Chennai",
-   "url": "https://www.dtnext.in/news/chennai/actor-dhanushs-welfare-movement-rolls-out-free-class-12-coaching-in-chennai",
-   "source": "DT Next",
-   "summary": "CHENNAI: Actor Dhanush's welfare movement, \"Dhanush Narpani Iyakkam,\" has rolled out a free coaching initiative for Class 12 students at Dhanush Tuition Centre in Chennai. Located in Maduravoyal's Pallavan Nagar, the centre offers free tuition in Mathematics, Physics and…",
-   "image": "https://media.assettype.com/dt-next/2026-10-26/77q6xqh8/1.jpg",
-   "published": "2026-12-20T11:30:56+00:00",
-   "ts": 1797766256.0,
-   "category": "buzz"
   },
   {
    "title": "Ajith Kumar's Dare Devil First Look Out: Here's When The Action Film Will Hit Theatres",
@@ -368,16 +397,6 @@
    "category": "trailers"
   },
   {
-   "title": "Ajith Kumar’s Dare Devil gears up for October release",
-   "url": "https://www.dtnext.in/entertainment/cinema/ajith-kumar-sports-rugged-look-in-new-dare-devil-first-look-poster",
-   "source": "DT Next",
-   "summary": "CHENNAI: Actor Ajith Kumar is set to return to the big screen with director Adhik Ravichandran’s upcoming action entertainer Dare Devil, which is scheduled for a theatrical release in October 2027. Sporting silver hair, a grey beard and red-tinted sunglasses, Ajith appears…",
-   "image": "https://media.assettype.com/dt-next/2026-12-20/nifjpgxs/Dare-Devil.jpg",
-   "published": "2026-12-20T11:24:44+00:00",
-   "ts": 1797765884.0,
-   "category": "buzz"
-  },
-  {
    "title": "Ajith Kumar sports rugged look in new ‘Dare Devil’ first-look poster",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0U1RENjTi03OERaQTBEX1BMbFM3TlNBSm9HR2pMVkExM1MxM0JjSUdUd2ZDX3ktcGJiT1ptT2tIUHVxRmF4bHBFNE13Y1VUUlhzTk81VEhXaWI1cWxzUmlFZnN1TlQwVm9MNmhOYm9uNDZrTVRpZjRCVGUtOVhJMGg3bHpyYkZVc2NmY0JsSVd0SzVZOXQtOUFrTncxak9lbWN4XzVlX19XbzdLMGfSAbsBQVVfeXFMUEctVDBjcFpCQjFCR3lCUjNDS3ItdEk2VTNhRTVuazg1RFVldUZ3OGIxSUowaHJiZDlDVEFPLWxqR2Ewd3gxQ2hWdUtMZkRqU2dXT2hCTnUtdlJBYWt5aXd3c19Wd05lVENibF9TTjhZcXJzbkM5aVJIbG91U1hMSzIxa0FhZWxOZGNPNnV4SnVFS3Q3OG5kdGhmRXJNRzRMOTdMODhudWZreEFlc2J6b1NDOUlTTXBETXdOVQ?oc=5",
    "source": "DT Next",
@@ -385,16 +404,6 @@
    "image": "",
    "published": "2026-12-20T11:24:44+00:00",
    "ts": 1797765884.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Mamitha Baiju addresses rumour about her not giving dates for Telugu films",
-   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/20/mamitha-baiju-addresses-rumour-about-her-not-giving-dates-for-telugu-films",
-   "source": "Cinema Express",
-   "summary": "Mamitha Baiju has plenty of fans in the Telugu states thanks mainly to her film Premalu , directed by Girish AD and co-starring Naslen. The actor is gearing up for the release of her Tamil film Irandu Vaanam , directed by Ram Kumar and also starring Vishnu Vishal in the lead…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/qgesusxn/Mamitha-Baiju.jpg",
-   "published": "2026-12-20T11:16:14+00:00",
-   "ts": 1797765374.0,
    "category": "buzz"
   },
   {
@@ -718,16 +727,6 @@
    "category": "music"
   },
   {
-   "title": "ஜேசனை பின்னுக்கு தள்ளி டைட்டிலை தட்டித் தூக்கிய TTF வாசன்.. கடைசி நேரத்தில் நடந்த தரமான சம்பவம்!",
-   "url": "https://tamil.filmibeat.com/television/ttf-vasan-wins-the-bigg-boss-season-10-title-188669.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: பிக் பாஸ் சீசன் 10 நிகழ்ச்சி தொடங்கியதில் இருந்தே பல்வேறு எதிர்பாராத திருப்பங்களுடன் விறுவிறுப்பாக நடைபெற்று வந்தது. குறிப்பாக இந்த முறை வழக்கத்திற்கு மாறாக காமன் போட்டியாளர்களுக்கும் பிக் பாஸ் வீட்டிற்குள் நுழைய வாய்ப்பு வழங்கப்பட்டது. 25 ஆயிரத்திற்கும் மேற்பட்டோர்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/ttf1-50711797696444.jpg",
-   "published": "2026-12-19T16:08:12+00:00",
-   "ts": 1797696492.0,
-   "category": "buzz"
-  },
-  {
    "title": "வாசனா vs ஜேசன்.. கடைசி நேரத்தில் மாறிய பிக் பாஸ் ஓட்டம்.. வெளியேறிய வினோத், லட்சுமி பிரியா!",
    "url": "https://tamil.filmibeat.com/television/who-will-win-bigg-boss-season-10-vinoth-and-lakshmi-priya-eliminated-188667.html",
    "source": "Filmibeat Tamil",
@@ -768,26 +767,6 @@
    "category": "buzz"
   },
   {
-   "title": "50 கோடி பட்ஜெட்டில் உருவாகும் பிரபாஸ் படம்!",
-   "url": "https://tamil.filmibeat.com/news/prabhas-new-movie-will-be-made-on-just-50-crores-budget-buzz-trending-188661.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: பாகுபலி 2 படத்துக்குப் பிறகு 500 கோடிக்கு குறைவான பட்ஜெட்டில் உருவாகும் படங்களில் பிரபாஸ் நடிக்கவே மாட்டார் எனக் கூறப்பட்டு வந்த நிலையில், சூர்யாவின் சீன் படத்தை பார்த்த பிறகு அவருக்குள் ஏற்பட்ட மாற்றம் காரணமாக தற்போது வெறும் 50 கோடி பட்ஜெட்டில் பிரபாஸ் படம் உருவாகப்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/prabhas-34571797676476.jpg",
-   "published": "2026-12-19T10:35:50+00:00",
-   "ts": 1797676550.0,
-   "category": "box-office"
-  },
-  {
-   "title": "தபுவுக்கு வீடு வாங்கி கொடுத்த நாகார்ஜுனா.. எல்லாம் பணம் படுத்தும்பாடு.. சேகுவேரா!",
-   "url": "https://tamil.filmibeat.com/interview/che-guevara-jaishankar-talks-about-tabu-and-nagarjuna-188659.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: தெலுங்கு திரையுலகின் முன்னணி நடிகர்களில் ஒருவராக வலம் வருபவர் நடிகர் நாகார்ஜுனா. இவருக்கும் நடிகை தபுவுக்கும் இடையே ஒரு காலத்தில் காதல் இருந்ததாக நீண்ட நாட்களாகவே பேசப்பட்டு வந்த நிலையில், சமீபத்தில் நாகார்ஜுனா அளித்த பேட்டியில், நடிகை தபுவுக்காக தான் சொந்தமாக ஒரு…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/ethi113-64251797676025.jpg",
-   "published": "2026-12-19T10:27:49+00:00",
-   "ts": 1797676069.0,
-   "category": "buzz"
-  },
-  {
    "title": "Balaji Tharaneetharan reveals Vijay Sethupathi's hilarious suggestion for 'Baththa': 'He wanted to clean",
    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbTlabnBwU0Zya1MxVy1ibjVtNU1MbU9zWnRwMGtteTlwOXpucnFVSnVKS1BwZ3RjTEZSeGNXYU4waUZrZEJ5MmpCQm14NDdObUhPaU9WWHNQTm0xakNwam1jR2hMSmF1ajR4aFlWNFppLTRKUDcxZnVGUXN3cHNxZ1BuT2lVNGhNZENCZUJvYk9MNlVacHhUZGJJLTdYcEtHMmtTZHQyYm5TeHI5NGtaNV8yY2F0cThfbzNYQVh2MFA5bEdKYUF6SXBYZE9acTRWUWxlQkJjYVU3Rjh1SHlBVmpfbGJ1MHQzRmJ1anZ2NHpkemp4M1JfVk00WEpMczVXVFdzcUFTY2REZUVLeThnUUVYVDQxdHhkajZ3SkNiQ1dIYm41LU05YjBRa3FIMzDSAbQCQVVfeXFMUHd6b2l6bnZfMVNHU2VpcVhYYVc0b1NTeUFHQzA3SEZaZHlFUE5iRWE0RkxSbVR4TXB2NkJFcDF4Qnc1MVJOTUh2amFSWVJmZFBCaEhNSjNFUkxKZ1FQQlExbF9IVV94OVlDNDJyMi1UME9OY2g0bURXLVhmX2tGekRhRnV3U2F3bm0zTnF5Tk43akphVkI4OXQ3U3c2R2tOZWFQMVhSaHFnN0xZTlkwR1hZS2llYk9Oa00xMFBid2FXT3BySjF6SDRxT25FRjd3blpyOG1qMmItMk9BU1czNUdUd2lfd3VxNld2a2Q4cXI4STZVbnRNWjRfdXlCTGFpUFZHY1g4ai1Da3gzUVU4Ul9CMFgta2FrM294amp6c2NxTS1WVlFVVHJKMVRHbjZpRHJsakw?oc=5",
    "source": "The Times of India",
@@ -825,16 +804,6 @@
    "image": "",
    "published": "2026-12-19T08:50:39+00:00",
    "ts": 1797670239.0,
-   "category": "music"
-  },
-  {
-   "title": "DJ Snake brings Anirudh Ravichander on stage in Bengaluru; duo perform Hukum ahead of Mumbai Sunburn concert",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMXBwUkh5SGFqeWV2a0xyMFlaWHMtSy1RSktjVWpvTXdWZTFhOHd4N05fTGg0SWdHaXNsWTQ1blhsZFMtRXdWUG53dUt0ekFsZEFIeDhUOTdaN29kMGRHdDNSYS1zbWRXdmdOY2V5N0pDb0NIcVRmWVNRWFVOanFCb25xLXNVZDA5dkQ3WkFWRl8tTTBReGJhVm5hU3lBSFdqNWNNbkNkMnJGQ0UtUG85MkpkQWpTaW85cTA2NkFQV0w?oc=5",
-   "source": "IBTimes India",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-19T07:38:41+00:00",
-   "ts": 1797665921.0,
    "category": "music"
   },
   {
