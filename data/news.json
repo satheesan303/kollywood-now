@@ -1,30 +1,32 @@
 {
- "generated": "2026-12-20T08:32:22.468502+00:00",
- "count": 119,
+ "generated": "2026-12-20T14:49:43.411902+00:00",
+ "count": 101,
  "sources": [
   "Bollywood Hungama",
   "Cinema Express",
   "DT Next",
+  "ETV Bharat",
   "Erithazhal News",
   "Esquire India",
   "Filmibeat",
   "Filmibeat Tamil",
+  "Flickonclick",
   "Google News",
   "Hindustan Times",
   "Howl.Link",
   "Howl.link",
   "IBTimes India",
+  "IMDb",
   "India Today",
   "IndiaGlitz",
-  "Indian Express",
   "Koimoi",
   "Lensmen Reviews",
   "M9.news",
   "Madhyamam",
-  "Mathrubhumi English",
+  "Mashable India",
   "Moneycontrol.com",
+  "NDTV",
   "NDTV Profit",
-  "News Today",
   "News18",
   "Only Kollywood",
   "Pinkvilla",
@@ -34,15 +36,16 @@
   "The Hans India",
   "The Hindu",
   "The Hollywood Reporter India",
+  "The Indian Express",
+  "The News Mill",
   "The Rahnuma Daily",
-  "The Statesman",
   "The Times of India",
   "The Week",
-  "WION",
+  "Times of India",
   "Zoom TV"
  ],
  "images": {
-  "total": 57,
+  "total": 36,
   "scraped": 24
  },
  "feeds": [
@@ -52,7 +55,7 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.1
+   "seconds": 0.05
   },
   {
    "name": "News18",
@@ -60,31 +63,31 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.1
+   "seconds": 0.09
   },
   {
    "name": "Cinema Express",
    "url": "https://www.cinemaexpress.com/feed",
-   "items": 2,
+   "items": 4,
    "ok": true,
    "error": null,
-   "seconds": 0.13
+   "seconds": 0.23
   },
   {
    "name": "Hindustan Times",
    "url": "https://www.hindustantimes.com/feeds/rss/entertainment/tamil-cinema/rssfeed.xml",
-   "items": 2,
+   "items": 1,
    "ok": true,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.08
   },
   {
    "name": "Indian Express",
    "url": "https://indianexpress.com/section/entertainment/tamil/feed/",
-   "items": 30,
-   "ok": true,
-   "error": null,
-   "seconds": 0.28
+   "items": 0,
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "seconds": 0.09
   },
   {
    "name": "The Hindu",
@@ -92,7 +95,7 @@
    "items": 4,
    "ok": true,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.07
   },
   {
    "name": "Filmibeat Tamil",
@@ -100,23 +103,23 @@
    "items": 24,
    "ok": true,
    "error": null,
-   "seconds": 0.09
+   "seconds": 0.05
   },
   {
    "name": "DT Next",
    "url": "https://www.dtnext.in/feed",
-   "items": 1,
+   "items": 2,
    "ok": true,
    "error": null,
-   "seconds": 0.15
+   "seconds": 0.18
   },
   {
    "name": "Times of India",
    "url": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
-   "items": 0,
+   "items": 1,
    "ok": true,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.14
   },
   {
    "name": "Google News",
@@ -124,7 +127,7 @@
    "items": 12,
    "ok": true,
    "error": null,
-   "seconds": 0.44
+   "seconds": 0.38
   },
   {
    "name": "Google News",
@@ -132,7 +135,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.35
   },
   {
    "name": "Google News",
@@ -140,7 +143,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.47
+   "seconds": 0.44
   },
   {
    "name": "Google News",
@@ -148,7 +151,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.44
+   "seconds": 0.46
   },
   {
    "name": "Google News",
@@ -156,7 +159,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.42
+   "seconds": 0.47
   },
   {
    "name": "Google News",
@@ -164,7 +167,7 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.38
+   "seconds": 0.34
   },
   {
    "name": "Google News",
@@ -172,40 +175,28 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.44
+   "seconds": 0.46
   }
  ],
  "trending": [
   {
-   "term": "Makkal Kaavalan",
-   "count": 11
-  },
-  {
-   "term": "Dare Devil",
+   "term": "Telugu",
    "count": 7
   },
   {
    "term": "Vijay Sethupathi",
-   "count": 6
+   "count": 5
   },
   {
    "term": "Ajith Kumar",
-   "count": 6
+   "count": 5
   },
   {
-   "term": "Rajinikanth",
-   "count": 6
-  },
-  {
-   "term": "Ambedkar",
-   "count": 6
+   "term": "Dare Devil",
+   "count": 5
   },
   {
    "term": "October",
-   "count": 6
-  },
-  {
-   "term": "Telugu",
    "count": 5
   },
   {
@@ -213,11 +204,7 @@
    "count": 5
   },
   {
-   "term": "Anirudh Ravichander",
-   "count": 4
-  },
-  {
-   "term": "Kamal Haasan",
+   "term": "Kollywood",
    "count": 4
   },
   {
@@ -231,27 +218,293 @@
   {
    "term": "Santhanam",
    "count": 4
+  },
+  {
+   "term": "Trailer",
+   "count": 4
+  },
+  {
+   "term": "Box Office Collection",
+   "count": 3
+  },
+  {
+   "term": "Anirudh Ravichander",
+   "count": 3
+  },
+  {
+   "term": "Aakasamlo Oka Tara",
+   "count": 3
   }
  ],
  "articles": [
   {
-   "title": "Fahadh Faasil-starrer Asareeri's first single Adaavadi released",
-   "url": "https://www.dtnext.in/entertainment/cinema/fahadh-faasil-starrer-asareeris-first-single-adaavadi-released",
-   "source": "DT Next",
-   "summary": "CHENNAI: The makers of director Premkumar's eagerly awaited upcoming Tamil thriller, 'Asareeri', featuring Malayalam star Fahadh Faasil in the lead, on Saturday released, 'Adaavadi', the first single from the film, much to the delight of fans and film buffs. Taking to its social…",
-   "image": "https://media.assettype.com/dt-next/2026-12-20/z30sqgpb/202612194053336.png",
-   "published": "2026-12-20T07:57:45+00:00",
-   "ts": 1797753465.0,
-   "category": "music"
+   "title": "கொலை, கொள்ளை, ரவுடியிசம்.. மதுரையை மீட்க வரும் ‘வெற்றி ஐபிஎஸ்’.. படத்தின் கதை என்ன?",
+   "url": "https://tamil.filmibeat.com/news/dr-saravanan-produces-directs-and-stars-in-vetri-ips-movie-188705.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: தமிழ் சினிமாவில் காவல்துறை அதிகாரிகளின் அதிரடி நடவடிக்கைகள், குற்றப் பின்னணி மற்றும் புலனாய்வு தொடர்பான கதைகளுக்கு எப்போதுமே ரசிகர்கள் மத்தியில் தனி வரவேற்பு உண்டு. அந்த வகையில், மதுரையில் நடைபெற்ற உண்மை சம்பவத்தை மையமாக கொண்டு அதிரடி ஆக்‌ஷன் திரில்லர் திரைப்படமாக…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/-73841797777034.jpg",
+   "published": "2026-12-20T14:30:54+00:00",
+   "ts": 1797777054.0,
+   "category": "buzz"
   },
   {
-   "title": "Gold Spot teaser introduces four rebellious friends and their take on society",
-   "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/20/gold-spot-teaser-introduces-four-rebellious-friends-and-their-take-on-society",
+   "title": "Love Bite Day 3 Collection: Santhanam Film Crosses ₹6.5 Cr",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vQkJ4N2NhVmlra2ZXd0lxZjlnV0pWa0I3VjBaVDA2MG9FT0Ryc0Z2MTZtdG50SmVSZmdaczQ3NUYwOHlOZHpCV1VLajBoNGxfYlRwTjRDU1BTMFJRemw2U3NWbWhwS0NIVjY4ZTA3cEtjQndDLW5wcw?oc=5",
+   "source": "Flickonclick",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T14:00:00+00:00",
+   "ts": 1797775200.0,
+   "category": "buzz"
+  },
+  {
+   "title": "என் தலைவிக்கு சப்ஸ்கிரிப்ஷனே தேவையில்ல.. மெல்லிய சேலையில் மொத்த அழகையும் காட்டிய சனம் ஷெட்டி!",
+   "url": "https://tamil.filmibeat.com/heroines/sanam-shetty-saree-photos-trending-on-social-media-188703.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: தமிழ், தெலுங்கு, மலையாளம், கன்னடம் என நான்கு மொழிகளிலும் நடித்துள்ள பிரபலமா நடிகை தான் சனம் ஷெட்டி. சமூக வலைதளங்களில் மிகவும் ஆக்டிவாக இருந்து வரும் இவர், அவ்வப்போது தனது புகைப்படங்களையும் வீடியோக்களையும் வெளியிட்டு ரசிகர்களின் கவனத்தை ஈர்த்து வருகிறார். அந்த வகையில்…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/sanam13-15581797774877.jpg",
+   "published": "2026-12-20T13:55:13+00:00",
+   "ts": 1797774913.0,
+   "category": "buzz"
+  },
+  {
+   "title": "அவன் இன்னும் சாகலையா? உங்களுக்கு மனசாட்சியே இல்லையா? முத்துக்குமரனுக்கு ஆதரவாக பேசிய வஹிதா!",
+   "url": "https://tamil.filmibeat.com/news/wahidha-speaks-in-support-of-bigg-boss-muthukumar-188701.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: முத்துக்குமரன் மீது இளம்பெண் வஹிதா திருமணம் செய்து கொள்வதாக கூறி தன்னை ஏமாற்றியதாகவும், பாலியல் வன்கொடுமை செய்ததாக புகார் அளித்திருந்த நிலையில், தற்போது அவருக்கு நீதிமன்றம் நிபந்தனைகளுடன் முன்ஜாமின் வழங்கியுள்ளது. இதையடுத்து முத்துக்குமரனை பலர் மோசமாக விமர்சித்து…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/1-63581797772831.jpg",
+   "published": "2026-12-20T13:20:56+00:00",
+   "ts": 1797772856.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Dare Devil poster shows Ajith Kumar in fierce, fearless look",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdzZPLXJTbEVhZmxTaFhySHEyR09EVHlKU0tYaDB6WG0zaVdxRm5KNVVJTGMwNXhuU09GNDd3c1VCbzltTFdtOHItR3ZiREVJb2hLT1dlUmhvN2tKWFIwOThrVkJibzVjWV9rdk8tMHo2YXdkNVk2OUFLZWV0WmNJcG1yTmhGTE1kMGJ3c0ZsMzhBUlcwUG5R?oc=5",
+   "source": "The News Mill",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T12:52:32+00:00",
+   "ts": 1797771152.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Aakasamlo Oka Tara on OTT: Here's when and where you can watch the Dulquer Salmaan-led drama",
+   "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/20/aakasamlo-oka-tara-on-ott-heres-when-and-where-you-can-watch-the-dulquer-salmaan-led-drama",
    "source": "Cinema Express",
-   "summary": "Ravi Teja Pachipala is producing a film titled Gold Spot under his Radix Cinemas banner. Vijay Krishna Lingamaneni is presenting the film, which features Abhishek and Kajal Choudhary in the lead roles. Interestingly, Dushyanth Katikaneni, who earned recognition with Ambajipeta…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/ilgw3msz/GoldSpotfilm.jpg",
-   "published": "2026-12-20T07:47:49+00:00",
-   "ts": 1797752869.0,
+   "summary": "Dulquer Salmaan is currently busy with projects in Telugu, Tamil and Malayalam. One of his Telugu films, Aakasamlo Oka Tara , is now gearing up for its digital premiere. Directed by Pavan Sadineni, the emotional drama received appreciation from audiences. Satvika Veeravalli made…",
+   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/kezqqri5/AakasamloOkaTaraOTT.jpg",
+   "published": "2026-12-20T12:49:53+00:00",
+   "ts": 1797770993.0,
+   "category": "ott"
+  },
+  {
+   "title": "S49: Suriya starrer action film with Arun Matheswaran to hit big screens for Diwali 2027? Here’s what we know",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVkpXTnlRR2MyQXJsNXpoTlgyRWtKNlF4TGtpX09FN1BLdk9mTFAtOExndDhrR0hFR0JwU1RreXE2bkhzMlVMRW1qc1NLQVoyMHRwR1g0UU9hb1ZpRU53WUdRdVRNSXlScFIyc0pLems3QTlQSGFsM2Rsc3M1MThfNmsyc05IaDBNeV9UbkVINFlPaFFrSHVoWW9hdnhjei1iTVZDb0lkc1drMHBZbzh0V19NMmhZYjVhNEdtV3EwZ2xMVXhBcV9aaktOOVZvakxXd2FOR3Etd3JkVWdhVnoxMDNsWTVCRy1wMnMtUHVXd05rd9IB9wFBVV95cUxOUDF0eUNVdHFOQXV0MVNORkpkcjZfSmN0MVFQSTR1bHlsbi1TLWpocXh3S1BTeXBYeDMxRDQtQVZGSzVYR1NaOWZJSVBVd3pKNWswX0Vqc21hQnZqcnVpVVpKM2IweTI1SDJjSkh0azF6Q085YmNib3U4ZE5DNUw1NTVkZzhwUVdFeVlVNzJ2Q1g2ZS1HYXdhaEktNWQ0N191c0ZaWFYyTHdLemJZTzlHN3V4OV80RXh0blhJeThPc1N1QXlxbllva0cxdlBEUlB3b05yWTRYYXVITWl6YjhpNmRNRkU4ZkpQWkxiTDIwRW1kNUxyOC0w?oc=5",
+   "source": "Pinkvilla",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T12:48:57+00:00",
+   "ts": 1797770937.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Bigg Boss Tamil and Telugu finale Live: Vijay Sethupathi, Nagarjuna to announce winner tonight",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTmRZQlN4aDZfN0l0N0FoS2x5VURSMEE0Y0l3VEhtcFZTLUZvckl6OWxURHFackVNUFV4YV8ycDNXakdnMUpJQWVDaUlNZW5leHZCQ1o1QUEtS05maXNiSm9POUUzTFdEWmhFOTQwVmdlMzhRS1NsRVVXQU5DQXoyVWp4YUR3X2NkMFdkcVFQQUpQMUtzT1VoWno4UmtubUVqUGpiUnN2NHUzb1ZYS2ttR3R5X056TkU0TWVHR0MwN2p4R1VqRzlmd29fYmtQdnlaZ0ZBbHQycWZkMVRZQVZQZ1VtdDRBbUxKN0hCSzl1Y3FneGMzTlVDTngwVTJXSTVKZHQ2RTdrVGlLS2xmdEJ3dENUTlJPV1V0THEtVUdPRmxJV3fSAaMCQVVfeXFMUE5kWUJTeGg2XzdJdDdBaEtseVVEUjBBNGNJd1RIbXBWUy1Gb3JJejlsVERxWnJFTVBVeGFfMnAzV2pHZzFKSUFlQ2lJTWVuZXh2QkNaNUFBLUtOZmlzYkpvTzlFM0xXRFpoRTk0MFZnZTM4UUtTbEVVV0FOQ0F6MlVqeGFEd19jZDBXZHFRUEFKUDFLc09VaFp6OFJrbm1FalBqYlJzdjR1M29WWEtrbUd0eV9Oek5FNE1lR0dDMDdqeEdVakc5ZndvX2JrUHZ5WmdGQWx0MnFmZDFUWUFWUGdVbXQ0QW1MSjdIQks5dWNxZ3hjM05VQ054MFUyV0k1SmR0NkU3a1RpS0tsZnRCd3RDVE5ST1dVdExxLVVHT0ZsSVd3?oc=5",
+   "source": "India Today",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T12:04:57+00:00",
+   "ts": 1797768297.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Vijay Kumar Konda to direct Virat, film launched today",
+   "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/20/vijay-kumar-konda-to-direct-virat-film-launched-today",
+   "source": "Cinema Express",
+   "summary": "Director Konda Vijay Kumar's memorable film Gunde Jaari Gallanthayyindhe , starring Nithiin and Nithya Menen, was released in 2013. The romantic comedy emerged as a big hit and earned the director considerable recognition. Now, he is returning with another film that carries a…",
+   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/36dml87i/GJGayyindhe.jpg",
+   "published": "2026-12-20T12:01:49+00:00",
+   "ts": 1797768109.0,
+   "category": "casting"
+  },
+  {
+   "title": "Kollywood (Tamil) Box Office Collection & Verdicts 2026",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWgyLVFQcW9nbnYzUzBTSnB6d2JFajFTN094TEtLLVVFX2V6RENMVjVqV3ZiVm03aGgtUHpTb2JpekNJSXBuZnlMdzZkMUp2cG5vVWV6OVJnN1JZZW5RYUJaMjVFSXpQc1RiQTNUTzBmWG0yS0ppMHV0UnpIb3l0VVNuM1NUTnpLZTZsbDFFT2o1SHYyRDNV?oc=5",
+   "source": "Koimoi",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T11:33:35+00:00",
+   "ts": 1797766415.0,
+   "category": "box-office"
+  },
+  {
+   "title": "'It felt like a rocket heading to the sky': C Premkumar on Fahadh Faasil's call for Asareeri",
+   "url": "https://www.cinemaexpress.com/malayalam/news/2026/Dec/20/it-felt-like-a-rocket-heading-to-the-sky-c-premkumar-on-fahadh-faasils-call-for-asareeri",
+   "source": "Cinema Express",
+   "summary": "The director of Fahadh Faasil's upcoming Tamil film Asareeri , C Premkumar, opened up about the story behind the film's origin. He revealed that his previous film, Meyyazhagan , paved the way for Asareeri . In a conversation with Galatta Plus , he said that it was Fahadh who…",
+   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/e270h7qo/pREMKUMAR.jpg",
+   "published": "2026-12-20T11:31:31+00:00",
+   "ts": 1797766291.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Actor Dhanush's welfare movement rolls out free Class 12 coaching in Chennai",
+   "url": "https://www.dtnext.in/news/chennai/actor-dhanushs-welfare-movement-rolls-out-free-class-12-coaching-in-chennai",
+   "source": "DT Next",
+   "summary": "CHENNAI: Actor Dhanush's welfare movement, \"Dhanush Narpani Iyakkam,\" has rolled out a free coaching initiative for Class 12 students at Dhanush Tuition Centre in Chennai. Located in Maduravoyal's Pallavan Nagar, the centre offers free tuition in Mathematics, Physics and…",
+   "image": "https://media.assettype.com/dt-next/2026-10-26/77q6xqh8/1.jpg",
+   "published": "2026-12-20T11:30:56+00:00",
+   "ts": 1797766256.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Ajith Kumar's Dare Devil First Look Out: Here's When The Action Film Will Hit Theatres",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWlRdzNPVnpoSExnWjBDTnB3WEhPUU50NzI1YlVwVlR0dWQzLXZ3UC1jeHptTUZ4WnRQd2RhNXhIOFEyR2VMU2ZuY2lOM2NiaGxPcUNlLUQxdlpRZHpUVVZfa09GN0FqQl9Ld1l6cnJRT0JJNzItLUVvZUduVUpWcnBsYUNNdGlraDZjSXJwMEk3ZEM4SDBxVFpOVk9NczNfWFdua09uQlp4eEtjS2JfZkdKWWhBRlhHaVpmNi05MkVINlpSMlk4?oc=5",
+   "source": "Mashable India",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T11:27:09+00:00",
+   "ts": 1797766029.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Ajith Kumar’s Dare Devil gears up for October release",
+   "url": "https://www.dtnext.in/entertainment/cinema/ajith-kumar-sports-rugged-look-in-new-dare-devil-first-look-poster",
+   "source": "DT Next",
+   "summary": "CHENNAI: Actor Ajith Kumar is set to return to the big screen with director Adhik Ravichandran’s upcoming action entertainer Dare Devil, which is scheduled for a theatrical release in October 2027. Sporting silver hair, a grey beard and red-tinted sunglasses, Ajith appears…",
+   "image": "https://media.assettype.com/dt-next/2026-12-20/nifjpgxs/Dare-Devil.jpg",
+   "published": "2026-12-20T11:24:44+00:00",
+   "ts": 1797765884.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Ajith Kumar sports rugged look in new ‘Dare Devil’ first-look poster",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0U1RENjTi03OERaQTBEX1BMbFM3TlNBSm9HR2pMVkExM1MxM0JjSUdUd2ZDX3ktcGJiT1ptT2tIUHVxRmF4bHBFNE13Y1VUUlhzTk81VEhXaWI1cWxzUmlFZnN1TlQwVm9MNmhOYm9uNDZrTVRpZjRCVGUtOVhJMGg3bHpyYkZVc2NmY0JsSVd0SzVZOXQtOUFrTncxak9lbWN4XzVlX19XbzdLMGfSAbsBQVVfeXFMUEctVDBjcFpCQjFCR3lCUjNDS3ItdEk2VTNhRTVuazg1RFVldUZ3OGIxSUowaHJiZDlDVEFPLWxqR2Ewd3gxQ2hWdUtMZkRqU2dXT2hCTnUtdlJBYWt5aXd3c19Wd05lVENibF9TTjhZcXJzbkM5aVJIbG91U1hMSzIxa0FhZWxOZGNPNnV4SnVFS3Q3OG5kdGhmRXJNRzRMOTdMODhudWZreEFlc2J6b1NDOUlTTXBETXdOVQ?oc=5",
+   "source": "DT Next",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T11:24:44+00:00",
+   "ts": 1797765884.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Mamitha Baiju addresses rumour about her not giving dates for Telugu films",
+   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/20/mamitha-baiju-addresses-rumour-about-her-not-giving-dates-for-telugu-films",
+   "source": "Cinema Express",
+   "summary": "Mamitha Baiju has plenty of fans in the Telugu states thanks mainly to her film Premalu , directed by Girish AD and co-starring Naslen. The actor is gearing up for the release of her Tamil film Irandu Vaanam , directed by Ram Kumar and also starring Vishnu Vishal in the lead…",
+   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/qgesusxn/Mamitha-Baiju.jpg",
+   "published": "2026-12-20T11:16:14+00:00",
+   "ts": 1797765374.0,
+   "category": "buzz"
+  },
+  {
+   "title": "ஜனனிக்கு உதவிதோழி.. சக்திக்கு போலீஸ்காவல்.. ஈஸ்வரி அதிரடி முடிவு.. எதிர்நீச்சல் தொடர்கிறது",
+   "url": "https://tamil.filmibeat.com/television/sun-tv-ethirneechal-thodargiradhu-serial-december-20th-2026-full-episode-review-188699.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: சன் டிவியில் ஒளிபரப்பாகி வரும் எதிர்நீச்சல் தொடர்கிறது சீரியலில், ஜனனி எப்படியாவது தப்பித்து விட வேண்டும் என முயற்சி செய்து வரும் நிலையில், அவருக்கு எதிர்பாராத விதமாக தனது தோழியை சந்திக்கும் வாய்ப்பு கிடைக்கிறது. இதையடுத்து தனது தோழியிடம் தனக்கு நேர்ந்த அனைத்து…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/1884-62831797764898.jpg",
+   "published": "2026-12-20T11:08:47+00:00",
+   "ts": 1797764927.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Ajith Kumar's 'Dare Devil' New Poster Out, Film Locked For October 2027 Release",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12S2dDWFlsdTEybF9UTWxTSWIteHIxUjQ4WlJPRVluemw0eDdfNXp1X1l0N09McGtZT2lqcnVQNXpkajZSNEd4U21VTFE1dEdQeHFYWklYQ3drWUl4X01EWWV3?oc=5",
+   "source": "IMDb",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T10:31:46+00:00",
+   "ts": 1797762706.0,
+   "category": "buzz"
+  },
+  {
+   "title": "உதட்டில் 12 அறுவை சிகிச்சைகள்.. வில்லன் நடிகருக்கு பின்னால் இப்படி ஒரு சோகமா? மனம் திறந்த அஷ்வின்!",
+   "url": "https://tamil.filmibeat.com/interview/ashwin-k-kumar-reveals-he-had-12-surgeries-on-his-lips-in-an-interview-188697.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: ஜீ5 ஓடிடி தளத்தில் வெளியாகி ரசிகர்களிடம் நல்ல வரவேற்பை பெற்றுள்ள 'ஆக்டோபஸ்' வெப் தொடரில் தனது மிரட்டலான நடிப்பால் கவனம் ஈர்த்தவர் நடிகர் அஷ்வின் கே குமார். சினிமாவில் வில்லத்தனமான கதாபாத்திரங்களில் நடித்து ரசிகர்களை மிரள வைக்கும் நடிகர் அஷ்வின் கே குமாரின் வாழ்க்கைக்கு…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/1-99851797761732.jpg",
+   "published": "2026-12-20T10:16:49+00:00",
+   "ts": 1797761809.0,
+   "category": "ott"
+  },
+  {
+   "title": "சிவகார்த்திகேயன் படத்துக்கு எதிரான வழக்கு.. விளக்கமளித்த பார்க்கிங் இயக்குநர் ராம்குமார்",
+   "url": "https://tamil.filmibeat.com/news/sk-27-copyright-row-no-court-order-issued-director-ramkumar-issues-strong-clarification-188695.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: சிவகார்த்திகேயன் இப்போது சிவக்குமார் முருகேசன் இயக்கத்தில் சேயோன் படத்திலும், பார்க்கிங் இயக்குநர் ராம்குமார் இயக்கத்தில் தனது 27வது படத்திலும் நடித்துவருகிறார். எஸ்கே 27 படத்துக்கு எதிராக டான் பிக்சர்ஸ் நிறுவனம் வழக்கு தொடர்ந்திருக்கிறது. இந்நிலையில் அதுகுறித்து…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/kart-21951797759617.jpg",
+   "published": "2026-12-20T09:41:08+00:00",
+   "ts": 1797759668.0,
+   "category": "buzz"
+  },
+  {
+   "title": "பைரவா ஷூட்டிங்கில் விஜய் செய்த அந்த உதவி.. என்னைக்குமே மறக்க முடியாது.. இயக்குநர் பரதன்!",
+   "url": "https://tamil.filmibeat.com/interview/vijays-bairavaa-to-re-release-in-theatres-on-january-1st-188693.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: தமிழக முதல்வரும் நடிகருமான விஜய் நடிப்பில் கடந்த 2017 ஆம் ஆண்டு பொங்கல் பண்டிகையை முன்னிட்டு வெளியான திரைப்படம் ‘பைரவா'. இயக்குநர் பரதன் இயக்கத்தில் உருவான இப்படத்தில் கீர்த்தி சுரேஷ் கதாநாயகியாகவும், ஜெகபதி பாபு வில்லனாகவும் நடித்திருந்தனர். சந்தோஷ் நாராயணன்…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/18-71981797758567.jpg",
+   "published": "2026-12-20T09:23:15+00:00",
+   "ts": 1797758595.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Ajith Kumar's First Look From 'Dare Devil' Unveiled; Film To Release In October 2027",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQckxCM1RtcXZwc0dNaTJkUEViT21jRXpiWllxMmxHR2Qyckp3ZDMyYnRPRVZnY0ZYRE5tejQ3YTVHbDNJMXVvRERWY0ZfS1Jwd3ZqYmp6VDZHS0ZGN29qZlRmdTBqRkhTOVJGYm5CMnRBYVNRclhGLXhGRWU5NG1NYy1hR0lXbmlDR0Y1bUtfRnN1RjQ3ZXp0dDlRampfa0tYUjJtTk4yTnp0TEt6MXZ1Y0RVUGo4RTNhdU9zWXktLU5qbHM2akdzWjNn?oc=5",
+   "source": "NDTV Profit",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T09:11:16+00:00",
+   "ts": 1797757876.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Dare Devil first look out: Ajith Kumar's rugged salt-and-pepper avatar in new poster breaks the internet.",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQRmJUQjRKZHBVYk1BcUZJRDZHUFV3VE5NMFlETl92dHM1WG41b2xHZzlKVThuamw1NVprZkpOcFFubkZwODB2RkxtU3VDX2NKYk5IN3ZDcExNMWNNRWNYc1A4d2VUOUdJbmFMMlRHY2ltZVVFTXlJeEFCMEhzRHF5ZlNfR3dpekdhMktCYTlLMnA2WWJBQ28yeTR1QXI3ZDBWcGMzNWdVcm5qOUExaDVTMGVOSWFiQXMwSVJ2cUNsbjY2VFRGRWxoOW5DSDJoejFWc3paSjR2dl9SOHpTMGV0RjFRaEgxUUdqOTQtYlNaaTZ1UkwwQ1BCMTBPMEdXVVlwYW51bWdiQkFFVUJrOGphbmZjZkh6c1E1R0pZVzBhOU5HZFE1N0o4WlV4akpCellWWTFkTNIBugJBVV95cUxPVFE1cXdrRHZVbjBKejUzUF9vbU9rLVdQMDctTzJsbVZMd0dZMU5ib2tUdVJwZkQ4ZVl0R3NYbVZjQ0F3bFk0eEMwdEZMLUZ1LVFROWJEVEJTeXJTd1NrZ0poVC1Sa2RzRkEtWVZCR092ckhUQVpmRWVqbnRQY0xsUlN1R0dxUUh5blZzTVI4ODR2OHNscU53Wmc5cWNNM1hLTVhtXzNwRlVTTFNfTjZrM1ljbjg5R0hZYUMwdFNfWmVORTB4c1NiaVhvc3hIMzQ5aEpGSC1UQUFqZXA3TDZJYjEyclV4MDgycXVjTl9rMjkybk4xVE14Y1JCNXdHcEhpeVQ5andybUZnLUowLUtkUDlIREgzNjlzR1FaY1FOcU5reG81UVFQak1MRlhSMThDdEZVRVgxaGNjdw?oc=5",
+   "source": "The Economic Times",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T08:46:43+00:00",
+   "ts": 1797756403.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Dare Devil First Look: Ajith Kumar Goes Rugged, Film To Release In October 2027",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVHg0SmE3VkVNV1pta0JnaUY0V0tmQVRfd3UtMjA1MlpjanlEckc5dTE0ZTdiSkowRmR1OHBPMjlmZEl4cjNNbUZlXzNsU2psVjR6WFppZFlIZWhGWHQwV2JIaUx6S08wdkxuVWRrSjNkZHU5Q3JsMkgybUhNOHJjSDc5ZHhicEUtSVg3bU1nOUNLaGNybkxkWlJjUmVQVFNHVXhqc01HNmZwaWZFU3hnLXNNQjM0d1V1NXJVN3J3Vlh4M2_SAcsBQVVfeXFMTWxPcXc5SHhfZ0c0MUE0Yk55LW9TU0M0aWFTQ1YxbG5yMVhkY3FUMHBQcW5CWldDVVQzMXNVMlBSa01mSkYtQ2lmcmpGS2w2MDZXaW1ZVm03eHl3d3FRa0E1X0prNlBzenZwcTVXYk42SzkzRU9rcU9QYTV3MmEwMktkdmNmVXk4MFBuVm5WYlJXeXNXbVVXaGJLTzJZQkdReENpVjVOR1VZZV9YMmROX3NsUHVNUWVZd3NrWnp3SFZLb1QyNElyandtMGc?oc=5",
+   "source": "NDTV",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T08:35:56+00:00",
+   "ts": 1797755756.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Dulquer Salmaan's ‘Aakasamlo Oka Tara’ confirmed OTT release date",
+   "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/aakasamlo-oka-tara-ott-release-dulquer-salmaans-inspirational-drama-locks-christmas-2026-online-premiere/articleshow/136892349.cms",
+   "source": "Times of India",
+   "summary": "After its theatrical run, Aakasamlo Oka Tara will begin streaming on December 25, 2026, in Telugu, Tamil, Kannada, Malayalam and Hindi. Directed by Pavan Sadineni, the film follows 16-year-old Kalpana, a student in Palalanka who dreams of becoming an astronaut. Her father…",
+   "image": "https://static.toiimg.com/photo/msid-136892379,imgsize-54026.cms",
+   "published": "2026-12-20T08:31:44+00:00",
+   "ts": 1797755504.0,
+   "category": "ott"
+  },
+  {
+   "title": "Exclusive | Silambarasan Completes Shoot For Ajith Kumar's 'Gladiators'",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZkNTOGw2ZkhZd0c5QzBYU3lOYUhJSlpFbTg0UmcySFh3UFk3eE5MOGVKOGhyZ2h1ejNpT0RoMFVqbXQxNWw4T2RhOWJfWThhNXVOY3h4S2pNeUFSeDhQY2xPMHVHaDJRYmZuX2djMmNza0RlQm1Cc21PNlNNdlhJanZfRDA4ZWcyMXMwODEyczE3cThLY2RQNXJyZ3F0OHpqY3BDeXpyVGJYbmszUkVOQ2lyMFM3OTVWa01QLVNPd9IBzAFBVV95cUxNMVhJRzVVWVMzRnp6Ul9zb2lzMU1NUWs2bGNiY2p1YVpabXVlV254TWpyMDNJTWNwX0VXM1Y1OE5wekhOYlpydXAySy1Cd0t0dG5WSmF0WmtXUmZwNTd6OXl1WDF3MDN4YTFiWWZlcWhVaGxQZGFmakdCX0NHby1FSkxsTVF4c1NJWTdhTURmUUVRbU56RlVjZ2ZXX2preXFqU1BEYklEbHdnUFNDNTdZZVJwck5LcGNmX21yM3NGR2pELUFHeEZiNi1MeVQ?oc=5",
+   "source": "The Hollywood Reporter India",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T08:30:07+00:00",
+   "ts": 1797755407.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Daredevil: Ajith Kumar Goes Rugged In First Look Poster, Reunites With Good Bad Ugly Director Adhik Ravichandran After Racing Break",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZl82UUVfcnpVajV0RmNhUGxCaXl6ei1sMnVFNDZNVHNuQS0telJkbS1aZ01URUo2ajRHNWY1a2J0REZCOHVlNkdPTUlKQzU0dGdtWDdyeENTdEdYdEoxOFNDWkhXdEczeWFNSHJYdjhnVldDMnhuTm54eXBSNi1zcHlhXzRaVlJ6WWZER3F2N1FJRmJpNmdZUmcxMndGVUZXZEtac3V0SWRJWVFtcmlyU0tKMDBFRnQ5Nmo0X3hMZ1lSamM0YkEyUlcta01QbjZqaG5oV1AycG12TC1YSmhtLTVPejFObXpGcmdfTHdQUnZ0ZEJ2bkJULUgtdnjSAYICQVVfeXFMTmdmZUg5dkRXSVhPUGNQVkZwdDBoTVd5UmVDdjJWY3hJZFhTZHVlMkluYTlxOTU1YUcxVWdFaWVBTTlNLWRHcGptWm5yLTZxci1BRXY2aVFpZ2lYdXhpS21FMzhrZ3Y1eE9rVHhfUUNnNm45bDVjdmxlY3RRRzNNWG82eHVCcGw4RVo3WVQ5WUdYbVVLNkg0NkNBS0xDVUZ3b1pFUzVSeUtCb1VBQktXM2Y0NEdxTFE0SF9xekt5X0pkZDF1QS03OUZfaGtfNXBJekI3VXRuTThHcXNWN2YxbUg3VVdzWXFFMHNrOHY3VW5ac3dBTEtqQjBPcUFQTnVpVHNn?oc=5",
+   "source": "ETV Bharat",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T08:30:03+00:00",
+   "ts": 1797755403.0,
    "category": "trailers"
   },
   {
@@ -295,16 +548,6 @@
    "category": "buzz"
   },
   {
-   "title": "Ajith Kumar's new avatar in Dare Devil comes with a health warning, Film sets October 2027 release",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNekRteXBNa1pTb2VzakplZk1ySzhGMnJqLUFnUnR5WFpMSHBEUWVuYjVKS0VRSlVHWFdlVTZHR2J5OGpIUjFtcWF3a1RldjMxN3R6UjFWN3JYODlibUlTY1RjVnVDSzRXZUJsYVlCSnlzOXhWSWRtYk9PWHMtTW42aFo2dWl1T2ZTUzJCRUtKLTZSdXplY3pTTmczcFN6SThNazU5R2JDM0JZbV9CVktsbGJKb002VV9RLTM5TEMtSWdKaV8zOXU0emtvanVoUHc1NDRDY2xuZzhZNmI0Y0FsOFl5QUpuZFdrRkFzQU1TTnhnWURq0gH6AUFVX3lxTE9TVVFFMGtQN3Jkd1dTV2dRQ1pGcEFjYVUtVURXYTRZdEM4a2Nta2gyZmJncE9OVnVWelBlS1FxZXZtZFBDcTc1MEp2OU1kczFpQWZfTlJWMGVJdUdwMERkeDl4QU5WcjR4S3NNMXZPaEVIZURnTDRPUmVRbnFGNGcwdnJEOFJ3aXpBa1RvU2wxbTBjbm43OUtMSEliV1h6bmVVSG1sS3FTc280MGl2Z3pQS0IyYTM5R3lhNlo0d1VtN0o0VUJacjlwVFQ2VDdER3I0X2NaWDdwVGhORFFUUlhOZWMtSXVfdnhNRkZWaF9xWFp3bXBiZU5LQmc?oc=5",
-   "source": "WION",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-20T06:33:00+00:00",
-   "ts": 1797748380.0,
-   "category": "buzz"
-  },
-  {
    "title": "ரஜினி அரசியலுக்கு வர வேண்டும்.. மனம் திறந்து பேசிய விஜய்.. தளபதி பட்ட ஆசை நிறைவேறவே இல்லை!",
    "url": "https://tamil.filmibeat.com/throw-back-stories/vijays-throwback-video-goes-viral-thalapathy-wanted-rajinikanth-to-enter-politics-188685.html",
    "source": "Filmibeat Tamil",
@@ -313,16 +556,6 @@
    "published": "2026-12-20T06:30:31+00:00",
    "ts": 1797748231.0,
    "category": "casting"
-  },
-  {
-   "title": "Ajith Kumar's ‘Dare Devil’ first look out; Film set for October 2027 release",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdGw5c1h2TGw4eEM4THVZR2dKODFEWjFRNEFjRW1aNXh1cFVmOC1kZzRTVWs2MGdpRmRqLXQ1U3FfUl9jVTIyY0ZLMXpYN2tDeDE5bXRzMk5HVGdKaFVNTmxYZ1hFZmxNMGV2alk2T29wS1hmb0NYeUJPVkwyQ2M1OXN3bkRlbXU1eGlBdlZpR21rSUpMRmh2cnlBdWpuR1MyMkMyMXJPUTZrMVlYR1BxWm1WV01rZktlYmRLZ2F3cDZxVUNDeWpIdkFETHdhaXZr0gHWAUFVX3lxTFA5T0NEX0EtSWtIWFVrbWxyYjAtMmZkYmNzclZYNk10eFBFUjhvSk5peHd4dHI2SFFhV2ZwSTRzT0h4Ync0RkVQZTlyRXd2SzhHR0FmM0EzNkRyT01Vc1RpYnZlMjBuTnJXR0N4ZWo2MDJQZlh6QjdQNzR3cEJsNUlDWG5aV2s2dHByZmdyT1FJQlZIOFV4dFFFY3JVSHphajVFREdDc2pfLXRYeVBQeU1NX2VkOE80ZEFpYlB5OHVXRTFTYjlVclRWbHVfQjRUME9rcGJQaFE?oc=5",
-   "source": "Mathrubhumi English",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-20T06:25:05+00:00",
-   "ts": 1797747905.0,
-   "category": "trailers"
   },
   {
    "title": "Ajith Kumar adopts rugged avatar in DareDevil first look, Adhik Ravichandran announces release window",
@@ -335,16 +568,6 @@
    "category": "trailers"
   },
   {
-   "title": "Ajith Kumar's 'Dare Devil' New Poster Out, Film Locked For October 2027 Release",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRTZmWmEwLWpsUm1yMHhJV3lvQ0hOcWgtemNweDJnbFlnU2JvNUtqMWNOX3oyU3c2cmNpbk9tMkZFQWdXS3B4M3dHYU5wYTEwS21sSEg4anc5VlpheDNlVUVPM3JubG5ScldzYTUySGo0RDg0a2RuaU1Ub0ppMGJ4cGNhZ3NBRVIyaVhqRmhRMjFuQ2tVLWU3SDZBSXQwT3R4MVBKNnM1cw?oc=5",
-   "source": "Sacnilk",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-20T05:55:31+00:00",
-   "ts": 1797746131.0,
-   "category": "buzz"
-  },
-  {
    "title": "தனுஷுடன் இணைந்திருக்கும் வடிவேலு.. D56 படத்தில் வைகை புயலுக்கு போலீஸ் கேரக்டர்.. செம வீடியோ!",
    "url": "https://tamil.filmibeat.com/news/dhanushs-d56-vadivelus-police-look-goes-viral-from-tamilarasan-pachamuthus-film-shoot-188683.html",
    "source": "Filmibeat Tamil",
@@ -352,26 +575,6 @@
    "image": "https://images.filmibeat.com/ta/img/2026/12/vvv-82651797745758.jpeg",
    "published": "2026-12-20T05:50:09+00:00",
    "ts": 1797745809.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Dare Devil: Ajith Kumar’s next film by Adhik Ravichandran locks release for October 2027 with first look",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbG5QbE0zd3pWU2ZaZk5paFdVTC1VcGRxNVozT2g3ZFBvenc4M0pvVVMzNUFjMjVxZk5seW5NMW9SVVRjdHhZX1ZLLUZENmdqcDBEZ25mZlJnakZRam9FT2pZTUxzVHVwUGlBUjNxLXl3TkJENE9EbkNBWFc2SmFnSDhaNHNmeWEyNm9WNHcwQS1TRkVFR0RIaGFubC1uNDMtQkhkQ0EwZGp1RFp5b1hnUTBZZXc5bHdKNFhTdDBxVkk3S0hIT013U2F1a2YxWnQyXzBJMlV0YUZWbVpnOEluUVdvbmt5Ti1PTnItT9IB8gFBVV95cUxOU3lzdHRZTUhxejd2azJtdC1iTDk1dUk4Z2t6SU1ELTZidzRnaWVuNWxHUHg0ZlhOWnBTbkNJMGl5OC1FTkFYXy1sMW1oRFQ5WDEzRlNyd2RBd09uR1I5eTFFc1ZEbzdDSkdtZjl2WFFJbmNEOU0tUVNZQmZrOFRJZ254TTFQMzF2cHB4eVBuWEc4XzhPcVI1R2NJYWh2SU1OVXhnVnB4bXdHS0h3MklpbEwwYTI2bTNtdXNkYTBMZ1J2cTVnS2ZrN0MwRnVxY0JjbDdRc3BWbnlBeVZ3elVaczhJTEhmU3FRUkZrV01JMU5Hdw?oc=5",
-   "source": "Pinkvilla",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-20T05:39:46+00:00",
-   "ts": 1797745186.0,
-   "category": "trailers"
-  },
-  {
-   "title": "Bigg Boss Tamil 10 Winner is Lakshmi Priya, reveals SCREEN poll",
-   "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-winner-is-lakshmi-priya-reveals-screen-poll-11012864/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Bigg-Boss-Tamil-Season-10-Winner.jpeg",
-   "published": "2026-12-20T05:35:00+00:00",
-   "ts": 1797744900.0,
    "category": "buzz"
   },
   {
@@ -396,23 +599,13 @@
   },
   {
    "title": "Bigg Boss Makes History? Salman Khan, Nagarjuna, Vijay Sethupathi To Crown Their Winners On The Same Day",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUFVXdkEtYWpHYjlxU1UybzhPOUVvN2lkME1rZ3U1SUJpOUNGMWwwWkpOY0R1VEQ2R3Rhalg0c210U1pPMlJ4LTVtMXAtc1Bybks3NVRCZ1lvR25QN2hQOVhTM3pRcTFRalpFbmN3VDhLb2FORkFNSXVUYkdLZjhHOXNHZ0dwSHdJRzVqeGJaME13YURTMVpyeWtUdGg5c1FJN0dGa1hBT1FiOVc4bzg0R1dDa0RvaXlxeWJaNWxvMm0wdENBVy10N3RNVjcxOXlRTk9oajFXRDVEcHYtVnNwZ0tkS0Qyc1ZLQldycQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUFVXdkEtYWpHYjlxU1UybzhPOUVvN2lkME1rZ3U1SUJpOUNGMWwwWkpOY0R1VEQ2R3Rhalg0c210U1pPMlJ4LTVtMXAtc1Bybks3NVRCZ1lvR25QN2hQOVhTM3pRcTFRalpFbmN3VDhLb2FORkFNSXVUYkdLZjhHOXNHZ0dwSHdJRzVqeGJaME13YURTMVpyeWtUdGg5c1FJN0dGa1hBT1FiOVc4bzg0R1dDa0RvaXlxeWJaNWxvMm0wdENBVy10N3RNVjcxOXlRTk9oajFXRDVEcHYtVnNwZ0tkS0Qyc1ZLQldycdIB8gFBVV95cUxPYnNjSlB4c2M5WHYwVjVnWjRsSVdrUXlDazlYckh6bVM0bS12aVZqeWNLWWtvUjhsTzlqd08wYjVPUUNXRHllT1pfNFRxRTdoZDByZjYtYXQ0Qm1IQlFPTkNrUDhOYTgyZHpGZW93OUhwQkV4bThuVEtWZFNLcUdEc25wODlFenh6QlZSTzh6b21obG1sZXg4cnlQUmpWUGJNSWFUVldiZVJtMjZBeTZhV2JaYnFCbUVYa2xYOFJWWXF1QWtidk8yUHIxTElTREt1RnhUZnI1XzlBTE1rRV9yM19jTFlRUXVrRUJ6aXNFVWNKdw?oc=5",
    "source": "News18",
    "summary": "",
    "image": "",
    "published": "2026-12-20T04:59:33+00:00",
    "ts": 1797742773.0,
    "category": "buzz"
-  },
-  {
-   "title": "Fire, fury and dice: Ajith Kumar’s ‘Dare Devil’ first look out, and fans now have a release month to mark",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVFZpWTctLTNjWnNDRWxRXzNyUklLTHNrTVUyc1drM3BMZjhmLWl1NllwNHIyaEE2bERtTk8xQ2R5SzhmZWY1bmlwWHZPOER3MnBaYmtOQk1vcXdRRHM3aXpMRUFvZnc2S1lwX013SWRCUVVuRkdQTExrZFNiSHI4bWprTTV6Q1J2NG56QUpZRmotMDlfNnhSc1pBbXlfNGJmakw0a3ZnR1BoTWtqQUd4dThQUF9PNkV0Xy1HMjRMYVR2VWVvY0ZRRFhwUC1NTUs2ZWNJLWdzODBNWDNNNzBsVWIxeEdiNnBhOEpCenFvdkRGdzRhWm9nT1E1OHE0UlZQVE1nZ9IBigJBVV95cUxON3Y1dUhyckNFWjM5MTdsR1RpUE5SU0dZWXVjeEVORUtoSHBWWUY3YXF1TWhkM0hwbjFZZW5hWG1pN3lUbVBLblFNVFpRNWxiZnc1cG94anNXcGJBdFJadjA5WDJfbE5SX0ZxZk9XMlpEeTZzN1lva1RfMVB3dmUtaEFRNW5qM216WTZlMWh5akZsSkhNcG5CcHpwM0gzb0hmSjladkQxOWNLNTlVUzJBaU1xU0pRNFBKSW1JYUI0NzFaQVZCWkEyeGFEY2pBUC11UlMwM1lVVXlKU3dBYXdaVmFUOVlfakFMYXZkY29UY2NzYlowdWFFYjJKZnEtdnFqTHdlbF80UjNGdw?oc=5",
-   "source": "The Statesman",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-20T04:56:00+00:00",
-   "ts": 1797742560.0,
-   "category": "trailers"
   },
   {
    "title": "Hail Mary, Udumbanchola Vision, Bachelor Party D’eux, Once More, Vishakha: Tamil, Telugu, Kannada and Malayalam OTT releases in the week December 21 to December 27, 2026 — The Cinema Post",
@@ -435,16 +628,6 @@
    "category": "buzz"
   },
   {
-   "title": "Ajith Kumar is fire and fury in Dare Devil first look, film locks October release",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORlZLZHo4aERyU2R6QU03blYwQVNGLWJYNzE0cHdDR2poV2RFTmVDUkRqQ09sYkxiYm1zNHpYYXVsXzIyVm00ZUwyUVoycngzbDJVYlI5SmxOVC1EQU9pV19lTEVYUEdOLUh4S1Y0azI4eW1iclBoNGVmR3YtUktpYUFhVlZZZk9XdWpWWE9JaTR5NWVhNF9vOW04cjVEenlFeE42TE5GZU50VmZkVG5GMTFaUkF5ZnE4RUJ0bzJlSk14QWdOMmNXSUVXOVJOcUgzdTBpZXpWdWZlZmNiLWJpcEhzcWJfRmM1ZUE?oc=5",
-   "source": "India Today",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-20T04:11:30+00:00",
-   "ts": 1797739890.0,
-   "category": "trailers"
-  },
-  {
    "title": "சூர்யாவை புகழ்ந்து தள்ளிய ஜோதிகா.. அதெல்லாம் எடுத்துக்க வேணாம்னு பிஸ்மி பதிலடி",
    "url": "https://tamil.filmibeat.com/news/jyothikas-suriya-comment-sparks-backlash-journalist-bismi-calls-her-statement-absurd-188681.html",
    "source": "Filmibeat Tamil",
@@ -453,16 +636,6 @@
    "published": "2026-12-20T04:07:42+00:00",
    "ts": 1797739662.0,
    "category": "buzz"
-  },
-  {
-   "title": "Dare Devil, starring Ajith Kumar, gets release window",
-   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/20/dare-devil-starring-ajith-kumar-gets-release-window",
-   "source": "Cinema Express",
-   "summary": "On Sunday, Dare Devil director Adhik Ravichandran revealed that the film, starring Ajith Kumar in the titular role, will release in October next year. The filmmaker made the announcement with a new poster offering a first look at Ajith's character in the film. In the poster,…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-20/5n3139uf/1000277200.jpg",
-   "published": "2026-12-20T03:38:12+00:00",
-   "ts": 1797737892.0,
-   "category": "trailers"
   },
   {
    "title": "Love Bite Prashanth's Review - லவ் பைட் பிரசாந்த் விமர்சனம்.. தரமான காமெடி படமாம்!",
@@ -555,16 +728,6 @@
    "category": "buzz"
   },
   {
-   "title": "Kollywood (Tamil) Box Office Collection & Verdicts 2026",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWgyLVFQcW9nbnYzUzBTSnB6d2JFajFTN094TEtLLVVFX2V6RENMVjVqV3ZiVm03aGgtUHpTb2JpekNJSXBuZnlMdzZkMUp2cG5vVWV6OVJnN1JZZW5RYUJaMjVFSXpQc1RiQTNUTzBmWG0yS0ppMHV0UnpIb3l0VVNuM1NUTnpLZTZsbDFFT2o1SHYyRDNV?oc=5",
-   "source": "Koimoi",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-19T12:28:10+00:00",
-   "ts": 1797683290.0,
-   "category": "box-office"
-  },
-  {
    "title": "வாசனா vs ஜேசன்.. கடைசி நேரத்தில் மாறிய பிக் பாஸ் ஓட்டம்.. வெளியேறிய வினோத், லட்சுமி பிரியா!",
    "url": "https://tamil.filmibeat.com/television/who-will-win-bigg-boss-season-10-vinoth-and-lakshmi-priya-eliminated-188667.html",
    "source": "Filmibeat Tamil",
@@ -592,16 +755,6 @@
    "image": "",
    "published": "2026-12-19T11:34:01+00:00",
    "ts": 1797680041.0,
-   "category": "buzz"
-  },
-  {
-   "title": "'Sandiyar' shoot update: Kamal Haasan offers reduced salary for film or overseas rights, but Lingusamy se",
-   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQNDF3ZVJyc3lPSE03Q25PQmtwQkUzY2Fud29tTGM4RndwR1BBNHZUYml1LUVkdTQ1MDBFUHFuVmFLSHdobEdTX18wMVlKMmNNR2otY1dXZk9KRVNlY1hoRlIwOW5XbDc3SUlaVm9tSXNRMkVBN3RPcFdEMzRKMl9NQ2h0SVo3b2ZSV2ZKYS1fT2Z4QVB5M2VRN0hfZ3hCVTduY3FjM294WEZQTzFNbmFzUzg5enREYkJQZWNfQzJ0UVFPR1JnNktEbGlKSmlURGpkU1lCZXF3VFlxcEI3ZDRYajc5Zk5sQXVSRkZwTDJTSFQyZ1hnbnpNM0RGdV9teS1yY2NrYkNyS2liaXdzZjcwcDZDZGdYSTA3c2w1Q1dKVTd2eWVTWWhiU3k4eFpZOWdQWXhjYTY5dl8xcmVBVDF3cGtMa1o5QmlXYnfSAc8CQVVfeXFMT210aExlLWRncHc4M084VlF2RUEtMzVtb0RFdnVCRHI2d3M1RTFsN1ZqaGVNb25Yc3pvZU9IQWxBRHgwUG9oWkVJbl9GUmRXMGJCY1BsTl9INDh2d0VKX01sci10bERtTHlKVnpXZk45bFI4Q1V0Nm9MNVltSGlnSXd0cWVHT05ZRmFUeXhlcXF3eXRxM0RHTFVqc1p2MkM5c1VZR3AzQmNNUmt6TEVwQWJxWUFxNnZBdnFORDdQcTFiWmkzSjdGbjBEd0x4UXZMUHVMMnJGSHVxcEg1VnhQLVZNNWpCRnRvbDIwVFFvVGRZUXQ0TF9TTXdGUVlEOUpzN3o4RDdRY2FwOG5TMTgtTlV5ai1yS01mVnVjRElYWUxGVDgxbTBFZFh0SUt6emtwMmduaWZMaVJxak1QTDRYYjkwMlA3YmtjOGkyeDhpWGc?oc=5",
-   "source": "The Times of India",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-19T11:11:00+00:00",
-   "ts": 1797678660.0,
    "category": "buzz"
   },
   {
@@ -665,16 +818,6 @@
    "category": "buzz"
   },
   {
-   "title": "விஜய் சேதுபதி படம் ஓடவே இல்லை.. சக்சஸ் மீட் ஏன் கொண்டாடுறாங்க.. திருப்பூர் சுப்ரமணியம் பேட்டி!",
-   "url": "https://tamil.filmibeat.com/interview/tiruppur-subramaniam-slams-fake-success-meet-held-in-kollywood-within-a-day-188657.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: இந்த ஆண்டு பாலிவுட் சினிமாவுக்கு அடுத்தபடியாக நல்ல வசூல் வேட்டையை நடத்தி 2வது இடத்தில் உள்ள கோலிவுட் நல்ல நல்ல படங்களை கொடுத்து மற்ற மொழி சினிமாக்களை தாண்டி முதலிடத்திலும் உள்ளது என்று சொன்னால் அது மிகையாக இருக்காது. சிறிய பட்ஜெட்டில் நல்ல கதையம்சம் கொண்ட வித்தியாசமான…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/success-66141797671662.jpg",
-   "published": "2026-12-19T09:14:40+00:00",
-   "ts": 1797671680.0,
-   "category": "box-office"
-  },
-  {
    "title": "Anirudh Ravichander, Kaviya Maran look like a match made in heaven in these unseen wedding glimpses - Mid-Day",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRWpobXNYcWlHLTJRS3ZiWFRsdlliQ25PdERJXzliNHE4ZGZ0WE5KMWQ4TUsybzFyRi1JWmpDaklqV0xXRFN4UTNFOHQwS2Yyc3lMdHl2bDVLZ3BFVkdhMEJrdWYxajU4ZlNTX18xLWVYYVRSMDlaTE5IalVEdUpybGlhVl9UbTZYNzIxMzRJek1Db2NPaWgyY215dEtNdkVEaVhIN25PU3JEMDNwZ1dKaWNjUUJUS0ZhVUJEVXdTTy1QTlZJOHBfNTA0SXE3clRrak1jcm40bXpwNFNWVmVoSTJ5SDhxN2NtMzBLM2l3M0x3YXlpNTE1LXlqY3VJdHdaSDRSZHNmbE9maUZF?oc=5",
    "source": "Google News",
@@ -685,36 +828,6 @@
    "category": "music"
   },
   {
-   "title": "மகாராணி போல வாழவைக்கிறேன்னு ஏமாற்றிய தயாரிப்பாளர்.. நடுத்தெருவில் நடிகை.. இப்படி ஆகிடுச்சே?",
-   "url": "https://tamil.filmibeat.com/gossips/producer-gives-many-fake-promises-to-young-actress-and-cheated-188655.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: ஏற்கனவே ஒரு வாழ்க்கையை இழந்த அந்த நடிகைக்கு வாழ்க்கைத் தருகிறேன் என அழைத்துச் சென்று தயாரிப்பாளர் ஒருவர் மகாராணி போல வாழ வைக்கிறேன் என சொன்ன நிலையில், பல எதிர்ப்புகளையும் கடந்து தயாரிப்பாளரை மலை போல நம்பி நடிகை அவருடன் வாழ சம்மதம் தெரிவித்தாராம். ஆனால், தயாரிப்பாளருடன்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/gossipnew-81881797669678.jpg",
-   "published": "2026-12-19T08:41:43+00:00",
-   "ts": 1797669703.0,
-   "category": "buzz"
-  },
-  {
-   "title": "ஜனனியை கொல்ல ராவணன் போட்ட பிளான்.. போலீசிடம் சிக்கிய சக்தி.. எதிர்நீச்சல் தொடர்கிறது!",
-   "url": "https://tamil.filmibeat.com/television/sun-tv-ethirneechal-thodargiradhu-serial-december-19th-2026-full-episode-review-188653.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: சன் டிவியில் பரபரப்பாக ஒளிபரப்பாகி வரும் எதிர்நீச்சல் தொடர்கிறது சீரியலில், ராவணன் மற்றும் ஆலிவர் திட்டமிட்ட சதியின்படி ஜனனி, சக்தி வேடத்தில் இருப்பவர்கள் குணசேகரனை சுட்டுவிட்டு அந்த பழியை ஜனனி, சக்தி மீது சுமத்துவதற்கான வேலைகளில் இறங்குகின்றனர். இதற்காக ஜனனி மற்றும்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/ethir128-62361797669539.jpg",
-   "published": "2026-12-19T08:39:17+00:00",
-   "ts": 1797669557.0,
-   "category": "buzz"
-  },
-  {
-   "title": "கார்த்தியை பிளாக்மெயில் செய்த சந்திரகலா.. சிவனாண்டி விடுதலை.. கார்த்திகை தீபம்!",
-   "url": "https://tamil.filmibeat.com/television/zee-tamil-tv-karthigai-deepam-serial-december-19th-2026-episode-review-188651.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: கார்த்திகை தீபம் சீரியலில் நேற்றைய எபிசோடில் அருணின் இதயம் தான் சாமுண்டீஸ்வரிக்கு பொருத்தப்பட்டு இருப்பதாக கார்த்திக் கூறுகிறார். மேலும், அப்போது அந்த விஷயத்தை அத்தையிடம் சொன்னால் நிச்சயம் அவர் வருத்தப்படுவார், குற்ற உணர்ச்சியால் வேதனைப்படுவார் இதனால் இப்போதைக்கு இந்த…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/kd48-40541797667689.jpg",
-   "published": "2026-12-19T08:09:44+00:00",
-   "ts": 1797667784.0,
-   "category": "buzz"
-  },
-  {
    "title": "DJ Snake brings Anirudh Ravichander on stage in Bengaluru; duo perform Hukum ahead of Mumbai Sunburn concert",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMXBwUkh5SGFqeWV2a0xyMFlaWHMtSy1RSktjVWpvTXdWZTFhOHd4N05fTGg0SWdHaXNsWTQ1blhsZFMtRXdWUG53dUt0ekFsZEFIeDhUOTdaN29kMGRHdDNSYS1zbWRXdmdOY2V5N0pDb0NIcVRmWVNRWFVOanFCb25xLXNVZDA5dkQ3WkFWRl8tTTBReGJhVm5hU3lBSFdqNWNNbkNkMnJGQ0UtUG85MkpkQWpTaW85cTA2NkFQV0w?oc=5",
    "source": "IBTimes India",
@@ -723,56 +836,6 @@
    "published": "2026-12-19T07:38:41+00:00",
    "ts": 1797665921.0,
    "category": "music"
-  },
-  {
-   "title": "Vijay Sethupathi’s ‘Slum Dog’ gets release date",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZXo0VDJWQ1BuN1ZtR1V6ZjVPOVFSVHB0b1UzVTVkTDZyZXJaRnN2SmdTaGtMTHV4WGptZDZuZFltcVB2R3k3bE1XamQzQlI1YjZDVURpcHlDaWFudVdFVHRXMHVIVF9EczhNYmlWUG5nWWI3d0ZxN3ZpTjRDNnhEWHpaMmQxR09Z?oc=5",
-   "source": "News Today",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-19T07:29:36+00:00",
-   "ts": 1797665376.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Rajinikanth's Gangster Drama Kabali Set For Grand Worldwide Re-Release On December 31",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZHNHWkQ2Tndpd3ZHd0FDenpKV3dPRV9VN1JnSUNrOGxhQThPXzkyUzlYWkFRcGdIRDZzcjE2R3RPaDd6VVRlVjJYWUFRLThlZmhZOTZMWlhoSEFJc3p5WldqeFRDYVlDZm80Mkh5Q0hvTUV4aE02VjFCLWNUbTRER3Nnc0MyM2JzZG5FbGRSanJacXNNRXktUVlIdzIxMEF6Q1F5TGd5SlZxS0NVY2JjbDBuZ25aSkhKT2djRDhkY0Q0d1NBdHdzc2RNazZLNXF4S3ZvNFVHVTVqR2xDZHVMY0dESDRuaGdFY0QwV0FSblE3VjQtQU90T3MyZw?oc=5",
-   "source": "NDTV Profit",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-19T07:15:54+00:00",
-   "ts": 1797664554.0,
-   "category": "buzz"
-  },
-  {
-   "title": "நரம்பை உரிஞ்சி ஓட விட்டுருவேன்.. உனக்கு மேல நான் ஆம்பள.. என்னை சீண்டாதீங்க.. சீரியல் நடிகை!",
-   "url": "https://tamil.filmibeat.com/television/actress-jeevitha-hits-back-at-negative-comments-about-subscription-188649.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: சின்னத்திரை நடிகை ஜீவிதா வெளியிட்டுள்ள புதிய வீடியோ தற்போது இணையத்தில் பெரும் சர்ச்சையை ஏற்படுத்தி வருகிறது. சப்ஸ்கிரிப்ஷன் தொடர்பாக அவர் பேசிய பழைய வீடியோ வைரலானதை தொடர்ந்து, பலரும் அவரை விமர்சித்து வந்த நிலையில், தன்னை விமர்சிப்பவர்களுக்கு ஜீவிதா ஆவேசமான பதிலடி…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/dhanush13-72861797664160.jpg",
-   "published": "2026-12-19T07:12:00+00:00",
-   "ts": 1797664320.0,
-   "category": "buzz"
-  },
-  {
-   "title": "ராமரை பார்க்க காணிக்கை தரணுமா?.. ராமாயணா வாடகை ஓடிடியை வச்சு செய்யும் நெட்டிசன்கள்.",
-   "url": "https://tamil.filmibeat.com/ott/netizens-trolled-ramayana-rental-ott-188647.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: இந்த வாரம் ராமாயணா ஓடிடியில் வெளியாகிறது என ரன்பீர் கபூர், ஏ.ஆர். ரஹ்மான் மற்றும் ரகுல் ப்ரீத் சிங் உள்ளிட்ட ராமாயணா நடிகர்களை வைத்து வெளியான விளம்பரத்தையும் தமிழ் ஏஐ டப்பிங் வைத்து ரிலீஸ் செய்த நிலையில், ராமரை பார்க்க காணிக்கை தரணுமா? என நெட்டிசன்கள் கேள்வி எழுப்பி…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/ramayana-54111797663123.jpg",
-   "published": "2026-12-19T06:52:25+00:00",
-   "ts": 1797663145.0,
-   "category": "ott"
-  },
-  {
-   "title": "மாணவர்களின் கல்விக்காக தனுஷ் போட்ட மாஸ்டர் பிளான்.. தனுஷ் டியூஷன் சென்டர் ரெடி!",
-   "url": "https://tamil.filmibeat.com/news/dhanush-tuition-centre-is-ready-and-student-admissions-are-now-open-188645.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: தமிழ் சினிமாவில் முன்னணி நடிகராக வலம் வரும் தனுஷ், தற்போது தனது ரசிகர் மன்றத்தை நற்பணி இயக்கமாக மாற்றி பல்வேறு மக்கள் நல பணிகளில் கவனம் செலுத்தி வருகிறார். குறிப்பாக, தனுஷ் நற்பணி இயக்கம் என பெயர் மாற்றம் செய்யப்பட்டதுடன், சிவப்பு மற்றும் வெள்ளை நிறத்திலான கொடியும்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/181-60671797660028.jpg",
-   "published": "2026-12-19T06:00:49+00:00",
-   "ts": 1797660049.0,
-   "category": "buzz"
   },
   {
    "title": "The Troubling Trend of Exploitative Violence in 2026 Telugu and Tamil Cinema",
@@ -885,16 +948,6 @@
    "category": "ott"
   },
   {
-   "title": "Slum Dog 33 Temple Road release date out: Puri Jagannadh's first film after Liger-Double iSmart debacle to hit screens on March 5, 2027",
-   "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/slum-dog-33-temple-road-release-date-out-puri-jagannadh-first-film-after-liger-double-ismart-debacle-to-hit-screens-on-march-5-2027-101797579702207.html",
-   "source": "Hindustan Times",
-   "summary": "Puri Jagannadh's Slum Dog: 33 Temple Road stars Vijay Sethupathi, Tabu and Samyuktha in lead roles.",
-   "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/Slum_Dog_33_Temple_Road_1797579823120_O4ls_1797579841157_a4BG_14e472fe-2891-4891-8c63-f25135c88ccf_zp2J.jpeg",
-   "published": "2026-12-18T09:18:54+00:00",
-   "ts": 1797585534.0,
-   "category": "buzz"
-  },
-  {
    "title": "Tamil, Malayalam, Telugu And Kannada OTT Releases: OM: Operation Mole, Aakasamlo Oka Tara, Melcow Pondicherry, Sathyavan Savithiri; Movies, Web Series To Watch This Weekend",
    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaE55dW5iNnhZTlFnUkU5TkExR1dGY2lZNDFNZHNfNU9OVjNtV2IxdnJ1dnJxYWhROVlOVE9xN19NVGtyX2dsSkdWTVNnd3lpSlhmMlFVbDQyRzdYdFZzVGt6TlhtZ1hMWWNkNm9vX2oyVDNuQUhxVTlqZ2RSXy1IenFDR0NkZXNLVFpGM09qbmFWNmFWM3h0aTlfUEgxb25EZlJSdkEtakdvZElJVk9QU0RJQXU5LTU3Q3hHV3JiVjFQS0h4SEswR0s4el8xdHRUcGxEb0JrNlZYTnVrcC1sNldFcW5xV0VHVFdmMjNOb2RKRjM0R0V6ejlRQkxDcjJ0MzFSemJkd0s3dTJxWm1iUFhibUh2V3RHS2dOZ0Jua2dobTVuQUtZ?oc=5",
    "source": "NDTV Profit",
@@ -946,10 +999,10 @@
   },
   {
    "title": "How women redefined Tamil cinema’s action star template in 2026",
-   "url": "https://indianexpress.com/article/entertainment/tamil/how-sai-pallavi-samantha-nazriya-redefined-tamil-cinemas-action-star-template-in-2026-11009808/",
-   "source": "Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMWNaamlOOEw3eXZ2VVAzTHh3RTNrcWxscDlDbGdTSm9XaFJ3azM0SGJfbjkyTWp1ZE5XUnlBYlVfUkRKUlBRLUhpaTRobFFiWFpWa1g2MDdnRk10UlRnNWxHNTFia0VlUUhnMFZ5bFdCY0VRQ0Y5dEgtLVRqUVFSLXNSV3ZJbnR5ckJiM2xzVklweDJzcnA1VlhSYWQ4U3RMZ3FDVGZ1QWE3Yms5NmplY1JjQk56UGYwdWhnTHpuNHRyb0JUSEpFd3F6cnl2NlJ5aHYxRUFtQ056ekRENmJJZzJ1TdIB6gFBVV95cUxOdnNkSWhDdndYdDRyNHliTjdIS0hMQ1RMbVA1d2VRS0d1RHo4WEpUdXUyTTUtOGQ2ZmNfQjY5YlFrOHd2RTFCa3dGT3JpNmZ3RVdjZzcxMkgzbU5XLW5QOWwxZkpWT0JoSzVUendBcjdRVjJKM1BkNk5YM2xjNk9sekRreTVpbWRscV95SU44eVU0X1llSzluQzQ2azR3VHoyYzkwYlYwSnFIcnR1ZTFxWG4ydXJETnF6NFBtVEowSC1EQ3BCTVdPWnZaOVRKRWtvd1FrVmFaVl9NMmc5NGJVZEoyNEUyV3ZJQnc?oc=5",
+   "source": "The Indian Express",
    "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/women-in-action-2026.jpg",
+   "image": "",
    "published": "2026-12-18T02:37:08+00:00",
    "ts": 1797561428.0,
    "category": "buzz"
@@ -1105,16 +1158,6 @@
    "category": "ott"
   },
   {
-   "title": "Anirudh Ravichander meditates, performs ‘seva’ in Rishikesh after glamorous wedding",
-   "url": "https://indianexpress.com/article/entertainment/tamil/anirudh-ravichander-meditates-performs-seva-rishikesh-glamorous-wedding-kavya-maran-11008450/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Rishikesh_7678f8.jpg",
-   "published": "2026-12-16T11:46:47+00:00",
-   "ts": 1797421607.0,
-   "category": "music"
-  },
-  {
    "title": "King - Official Tamil Trailer",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGJkYUN6TURUemZiQ09XS2NXVDFGVGdtYTAyMEV4MmV1TEtwbHB2XzF5S2JtaGo5bEJ5LVQ5aXR1cGVMYmxGYlJKbUFHT3ZvemEwNTVjRm5Ub1JTMXl0YmVQcFNKN0FwcUJjWVlpV0N4eGZUYlM4V3lfVWwtTUViSldLZEZvSWhTM01WSUppTmlJbFVOc2ZON0x6MkFmYU0yRllmYzRuZEJCN2JleVdoZTJUSUtvQ3VOZ05lNW5ELWXSAcYBQVVfeXFMT0tJZXFiaHFxbmdmN25reVFmRk42bUJfRUxsbUJiM1ctd0lqOWd6d2pRNkhQNW9fOGw1RlpUOUhfLW5yeVozUkgzRDZ2eUFxU01vZFBsNUxULUY4TV8tbFRKRERwc09jYUVBaUgyOTJGLVJEc3hGVVZMYXFaS05QWGlmZGcwZkRkek5nMzBSNUlxZE84ZFg5QlRuZVNYSUdKNkpqSERHRXlyU2NJdndDVmlMZHhUQ3NXelBKamliaGR6dnJscWtn?oc=5",
    "source": "The Times of India",
@@ -1155,16 +1198,6 @@
    "category": "ott"
   },
   {
-   "title": "Rs 275 Crore In Four States: How Ramayana Got Big Box Office Boost From Malayalam, Tamil, Telugu And Kannada Versions",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOblF6TXBDbjN1MElUaHFDLXBVYWlGU3ZiMUlLa01FalVHNS00dFBJc2psSkVfM1JOYlljaExZZHlNLVY4OUFFZmsxejdfbEVzZTJOZXlRTWNVOEpZWVM2NGZMQXVuUk54Q2dPYWZSRHVwSEE0UkNoaFlaaTlKM3BOZnA5d05mQk5mR1Y3RURSSlhVcXR3bngxYjlNUUl3M01tdkRKNUZpOGhfSWdvTEVQTzFsc2RqNHRCR3ByRjlIQjNRQ0FabTd3NUx1aGpGWjhsVjltb2hjazBKS3RodzBpUEtmS2xYME42c08wUDlzVkdUZ2VuZmlV?oc=5",
-   "source": "NDTV Profit",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-16T05:34:13+00:00",
-   "ts": 1797399253.0,
-   "category": "box-office"
-  },
-  {
    "title": "OM OTT release update: Dhanush, Sai Pallavi and Mammootty starrer Tamil film to stream online in five...",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQak0tZnBxSV9RQWU2enU2bVFGZS0zNl9yN042bnlmLWtkYWxYMGtydFRsWmtXbzYzUmI1d1FHS0lwQUhKdkw5Y2c1Mm5BYURyeHdHdWFzU1ZOakY0d2lON3NIS0dRUzVUQmxkTktLaGktVGNXZzVRb3BMTzNBSWhudUVLeWF1S0lqeVVDWFNfTGFEc2FwOU1XTHJSM2xWbkcyZXp3MHhJcVpNS19lLWcwSTZjQjJ5cWNYWWlmZlNVeFFySm00Z1hQdGdEVnlYN3lyVDlMT3lFSjY3dkFlNEQ4eVh2ME9EUVYxYXhMRmUwNGFwWWdfaGlOXzdlRTBkWWJwbkljctIBigJBVV95cUxNaUNjanhVZUMxeTFHNjZaZHdIa2ZPZnFILW9raFY0SWVkSnhhWXhtVVIyYlVZSHN3MlFUcnNIbnZVYUM5YmlwVS13WVo1bFFldUQ5c3lqUHN2ckdObWtGUkxINEdMazV5d0JSaWpvYlJjUHB3QnZwU3ZyUTFwckRHd0VYaGNLdHRMS2ttOFV4YUEzblJQNFA3NTI1SGxjY29vUUFwR0FBY3Nrdm44VE92S2U3SG82U1MwMUMyMWNVWWJFTlBVaVdGNXRVbVRYUUJKLUU2N20zZWtZVWN3MzR6QV81Sl9YLXNFa3dRU01EbjdPRmRXMDNHMGU1ZGdVaDJQY25tVXU1b0tXQQ?oc=5",
    "source": "Moneycontrol.com",
@@ -1185,16 +1218,6 @@
    "category": "music"
   },
   {
-   "title": "Jyotika says Scene broke Tamil star cliches with no songs, climax action; jokes about Suriya’s pay",
-   "url": "https://indianexpress.com/article/entertainment/tamil/jyotika-says-scene-broke-tamil-star-cliches-with-no-songs-climax-action-11006911/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/jyotika-scene.jpg",
-   "published": "2026-12-15T12:36:16+00:00",
-   "ts": 1797338176.0,
-   "category": "music"
-  },
-  {
    "title": "Stop the filming of Sivakarthikeyan, Kayadu Lohar-starrer SK 27, Dawn Pictures urges Madras High Court",
    "url": "https://www.thehindu.com/news/national/tamil-nadu/stop-the-filming-of-sivakarthikeyan-kayadu-lohar-starrer-sk-27-dawn-pictures-urges-madras-high-court/article71816653.ece",
    "source": "The Hindu",
@@ -1203,16 +1226,6 @@
    "published": "2026-12-15T07:16:05+00:00",
    "ts": 1797318965.0,
    "category": "casting"
-  },
-  {
-   "title": "Asareeri teaser: Fahadh Faasil and 96 fame C Prem Kumar film is unnerving, watch",
-   "url": "https://indianexpress.com/article/entertainment/tamil/asareeri-teaser-fahadh-faasil-and-c-prem-kumars-next-is-unnerving-11005532/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/fahadh-faasil-asareeri-teaser.jpg",
-   "published": "2026-12-14T15:01:44+00:00",
-   "ts": 1797260504.0,
-   "category": "trailers"
   },
   {
    "title": "H Vinoth clarifies his next film with Suriya rumours; explains why he used Tiger for 'Con Babu' teaser",
@@ -1232,196 +1245,6 @@
    "image": "",
    "published": "2026-12-13T08:00:00+00:00",
    "ts": 1797148800.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Tamil actor-director Bharath JS dies of suspected cardiac arrest in theatre",
-   "url": "https://indianexpress.com/article/entertainment/tamil/tamil-actor-director-bharath-js-dies-of-suspected-cardiac-arrest-in-theatre-11003462/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Bharath-JS.jpg",
-   "published": "2026-12-13T03:25:17+00:00",
-   "ts": 1797132317.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Kamal Haasan wishes ‘superhuman’ Rajinikanth on his birthday, calls him a ‘dear friend’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/kamal-haasan-wishes-superhuman-rajinikanth-birthday-dear-friend-11002531/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Kamal-Haasan-Rajinikanth.jpg",
-   "published": "2026-12-12T06:13:31+00:00",
-   "ts": 1797056011.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Pa Ranjith refused to back down amid Makkal Kaavalan CBFC row, crew offered to restore film for free",
-   "url": "https://indianexpress.com/article/entertainment/tamil/pa-ranjith-refused-to-back-down-amid-makkal-kaavalan-cbfc-row-crew-offered-to-restore-film-for-free-11001589/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Makkal-Kaalavan-1.jpg",
-   "published": "2026-12-12T02:37:41+00:00",
-   "ts": 1797043061.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Beyond style and stardom: Why Rajinikanth can still be Tamil cinema’s most convincing villain",
-   "url": "https://indianexpress.com/article/entertainment/tamil/rajinikanth-can-be-tamil-cinemas-most-convincing-villain-11001469/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Rajini_c02c24.png",
-   "published": "2026-12-12T02:36:37+00:00",
-   "ts": 1797042997.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Shashi Tharoor slams CBFC for muting Ambedkar’s name in Makkal Kaavalan: ‘Ridiculous’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/shashi-tharoor-slams-cbfc-for-muting-ambedkars-name-in-makkal-kaavalan-ridiculous-11001345/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Shashi-Tharoor-on-Makkal-Kavalan.jpg",
-   "published": "2026-12-11T10:02:50+00:00",
-   "ts": 1796983370.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Vijay attends Nobel Peace Prize ceremony as Navi Pillay receives prestigious honour, see videos",
-   "url": "https://indianexpress.com/article/entertainment/tamil/vijay-attends-nobel-peace-prize-ceremony-as-navi-pillay-receives-prestigious-honour-11000309/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/vijay-pillay.jpg",
-   "published": "2026-12-10T16:55:51+00:00",
-   "ts": 1796921751.0,
-   "category": "buzz"
-  },
-  {
-   "title": "After 2026 hat-trick, producer calls Suriya biggest Tamil star after Rajinikanth, Kamal Haasan",
-   "url": "https://indianexpress.com/article/entertainment/tamil/after-2026-hat-trick-producer-calls-suriya-biggest-tamil-star-after-rajinikanth-kamal-haasan-11000300/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/suriya44.jpg",
-   "published": "2026-12-10T14:51:35+00:00",
-   "ts": 1796914295.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Rajinikanth denies rumours about being considered for President of India: ‘No truth’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/rajinikanth-denies-rumours-president-of-india-no-truth-10999491/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Rajini.png",
-   "published": "2026-12-10T06:50:28+00:00",
-   "ts": 1796885428.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Vijay Sethupathi defends Rs 30 cr earner Baththa, calls Rs 100 cr benchmark flawed: ‘It’s a hit’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/vijay-sethupathi-defends-rs-30-cr-earner-baththa-calls-rs-100-cr-benchmark-flawed-its-a-hit-10999276/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/10/Vijay-sethupathi.png",
-   "published": "2026-12-10T04:57:13+00:00",
-   "ts": 1796878633.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Makkal Kaavalan makers on CBFC’s U-turn on film: ‘It’s the people’s response’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/makkal-kaavalan-makers-on-cbfc-u-turn-film-peoples-response-10998801/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Makkal-Kaalavan.jpg",
-   "published": "2026-12-09T16:28:56+00:00",
-   "ts": 1796833736.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Makkal Kaavalan wins censorship battle as CBFC restores Ambedkar’s name in the film",
-   "url": "https://indianexpress.com/article/entertainment/tamil/makkal-kaavalan-wins-censorship-battle-cbfc-restores-ambedkar-in-film-10998832/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/makkal-kaavalan-1.jpg",
-   "published": "2026-12-09T14:49:00+00:00",
-   "ts": 1796827740.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Makkal Kaavalan director Santhosh Kumar thanks audience amid CBFC row: ‘Belief in humanity’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/makkal-kaavalan-director-santhosh-kumar-thanks-audience-amid-cbfc-row-10998628/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/makkal-kaavalan.jpg",
-   "published": "2026-12-09T13:01:51+00:00",
-   "ts": 1796821311.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Actor SJ Suryah’s car collides with two-wheeler in Chennai, elderly woman sustains head injury",
-   "url": "https://indianexpress.com/article/entertainment/tamil/actor-sj-suryahs-car-collides-with-two-wheeler-in-chennai-elderly-woman-sustains-head-injury-10998377/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/SJ-Suryah.jpg",
-   "published": "2026-12-09T10:53:50+00:00",
-   "ts": 1796813630.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Makkal Kaavalan director Santhosh on CBFC cuts: ‘I broke down, felt like I’d lost the film’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/makkal-kaavalan-director-santhosh-on-cbfc-cuts-i-broke-down-felt-like-id-lost-the-film-10997263/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/tamilkk.jpg",
-   "published": "2026-12-08T15:02:49+00:00",
-   "ts": 1796742169.0,
-   "category": "buzz"
-  },
-  {
-   "title": "CBFC says Ambedkar’s name muted in Makkal Kaavalan due to ‘revered stature’, to re-examine plea",
-   "url": "https://indianexpress.com/article/entertainment/tamil/cbfc-says-ambedkars-name-muted-in-makkal-kaavalan-due-to-revered-stature-to-re-examine-plea-manikandan-10996491/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/makkal-kaavalan-1.jpg",
-   "published": "2026-12-08T08:42:55+00:00",
-   "ts": 1796719375.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Tamil Nadu SC/ST Commission questions CBFC amid Makkal Kaavalan row: ‘Why mute Ambedkar?’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/tamil-nadu-sc-st-commission-cbfc-makkal-kaavalan-row-why-was-ambedkar-muted-10996069/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/TN-sc-st-commission-demands-CBFC-reply-over-Makkal-Kaavalan-row.jpg",
-   "published": "2026-12-08T04:09:24+00:00",
-   "ts": 1796702964.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Angaali teaser: Shruti Haasan takes on an ancient evil as a paranormal investigator, watch",
-   "url": "https://indianexpress.com/article/entertainment/tamil/angaali-teaser-shruti-haasan-takes-on-an-ancient-evil-as-a-paranormal-investigator-10995539/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Shruti-Haasan.jpg",
-   "published": "2026-12-07T14:31:57+00:00",
-   "ts": 1796653917.0,
-   "category": "trailers"
-  },
-  {
-   "title": "Tamil Nadu minister slams CBFC for muting Ambedkar’s name in Makkal Kaavalan: ‘Deeply painful’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/rajmohan-arumugam-slams-cbfc-for-muting-ambedkar-name-in-makkal-kaavalan-10995287/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Makkal-Kaavalan.png",
-   "published": "2026-12-07T11:33:08+00:00",
-   "ts": 1796643188.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Muting of Ambedkar’s name, blurring of signature in Makkal Kaavalan cause political furore",
-   "url": "https://indianexpress.com/article/entertainment/tamil/muting-of-ambedkars-name-blurring-of-signature-in-makkal-kaavalan-cause-political-furore-10994589/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/makkal-kaavalan.jpg",
-   "published": "2026-12-07T03:57:55+00:00",
-   "ts": 1796615875.0,
    "category": "buzz"
   }
  ]
