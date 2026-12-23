@@ -1,15 +1,13 @@
 {
- "generated": "2026-12-23T17:35:10.775900+00:00",
- "count": 101,
+ "generated": "2026-12-23T22:12:20.362686+00:00",
+ "count": 88,
  "sources": [
-  "Baradwaj Rangan",
   "Cinema Express",
-  "DT Next",
-  "Dailyhunt",
   "EkSukoon",
   "Esquire India",
   "Filmibeat",
   "Filmibeat Tamil",
+  "Flickonclick",
   "Gulf News",
   "Hindustan Times",
   "Howl.link",
@@ -18,8 +16,8 @@
   "Koimoi",
   "Lensmen Reviews",
   "M9.news",
-  "Magzter",
   "Mirchi Plus",
+  "Moneycontrol.com",
   "NDTV",
   "NDTV Profit",
   "Only Kollywood",
@@ -34,12 +32,10 @@
   "The Times of India",
   "The Week",
   "Times of India",
-  "Varnam Malaysia",
-  "YouTube",
-  "www.krihaa.me"
+  "YouTube"
  ],
  "images": {
-  "total": 40,
+  "total": 36,
   "scraped": 24
  },
  "feeds": [
@@ -49,7 +45,7 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.12
+   "seconds": 0.06
   },
   {
    "name": "News18",
@@ -57,15 +53,15 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.15
+   "seconds": 0.1
   },
   {
    "name": "Cinema Express",
    "url": "https://www.cinemaexpress.com/feed",
-   "items": 3,
+   "items": 0,
    "ok": true,
    "error": null,
-   "seconds": 0.68
+   "seconds": 0.21
   },
   {
    "name": "Hindustan Times",
@@ -73,7 +69,7 @@
    "items": 7,
    "ok": true,
    "error": null,
-   "seconds": 0.14
+   "seconds": 0.05
   },
   {
    "name": "Indian Express",
@@ -81,7 +77,7 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.11
+   "seconds": 0.12
   },
   {
    "name": "The Hindu",
@@ -89,7 +85,7 @@
    "items": 3,
    "ok": true,
    "error": null,
-   "seconds": 0.37
+   "seconds": 0.09
   },
   {
    "name": "Filmibeat Tamil",
@@ -97,7 +93,7 @@
    "items": 24,
    "ok": true,
    "error": null,
-   "seconds": 0.48
+   "seconds": 0.08
   },
   {
    "name": "DT Next",
@@ -105,23 +101,23 @@
    "items": 0,
    "ok": true,
    "error": null,
-   "seconds": 0.32
+   "seconds": 0.17
   },
   {
    "name": "Times of India",
    "url": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
-   "items": 3,
+   "items": 2,
    "ok": true,
    "error": null,
-   "seconds": 0.09
+   "seconds": 0.07
   },
   {
    "name": "Google News",
    "url": "https://news.google.com/rss/search?q=kollywood+OR+%22tamil+cinema%22+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "items": 12,
-   "ok": true,
-   "error": null,
-   "seconds": 0.43
+   "items": 0,
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "seconds": 0.51
   },
   {
    "name": "Google News",
@@ -145,7 +141,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.51
+   "seconds": 0.45
   },
   {
    "name": "Google News",
@@ -153,7 +149,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.51
+   "seconds": 0.54
   },
   {
    "name": "Google News",
@@ -161,7 +157,7 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.45
+   "seconds": 0.39
   },
   {
    "name": "Google News",
@@ -169,7 +165,7 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.52
+   "seconds": 0.47
   }
  ],
  "trending": [
@@ -184,18 +180,6 @@
   {
    "term": "Malayalam",
    "count": 5
-  },
-  {
-   "term": "Dhanush",
-   "count": 5
-  },
-  {
-   "term": "Love Bite Box",
-   "count": 4
-  },
-  {
-   "term": "Kollywood",
-   "count": 4
   },
   {
    "term": "Trailer",
@@ -214,11 +198,7 @@
    "count": 4
   },
   {
-   "term": "Office Collection Day",
-   "count": 3
-  },
-  {
-   "term": "Kamal Haasan",
+   "term": "Love Bite Box",
    "count": 3
   },
   {
@@ -226,30 +206,46 @@
    "count": 3
   },
   {
-   "term": "Chiranjeevi",
+   "term": "Rajinikanth",
+   "count": 3
+  },
+  {
+   "term": "Megaverse",
+   "count": 3
+  },
+  {
+   "term": "Hail Mary",
+   "count": 3
+  },
+  {
+   "term": "Santhanam",
+   "count": 3
+  },
+  {
+   "term": "December",
    "count": 3
   }
  ],
  "articles": [
   {
-   "title": "Director Chimbu Deven on Vijay's Puli: 'We were 100 per cent satisfied when we made the film'",
-   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/23/director-chimbu-deven-on-vijays-puli-we-were-100-per-cent-satisfied-when-we-made-the-film",
-   "source": "Cinema Express",
-   "summary": "While, Baahubali: The Beginning (2015) changed the game for big-budget Indian productions, director Chimbu Deven had already established himself as someone who could make such high-concept swashbucklers. While he had made the historical fiction film, Imsai Arasan 23am Pulikesi…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-23/lmepk4ho/Puli-Vijay-Chimbu-Deven.png",
-   "published": "2026-12-23T16:47:39+00:00",
-   "ts": 1798044459.0,
-   "category": "buzz"
+   "title": "Anirudh Ravichander gets into the Christmas spirit, shares fun festive video with Albuquerque Records",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcW9OVDJ5cVRvTzUtZTcyVVlxUkg5QktQOTVXbkNwRi1MTEk3V3d2ZGNzbVpjYTR6WmxUNS1oUFhHZm1aSHZ3RW9SRExRVVgtczZHdjItTHZBalREQ2cwajlqcUdwbWx2ZzRxLVJfVEZoVE5fbkpyOWp2QlNEWHJFbThGTjFhb3pPVFZrNjFTREdBZDJkT2wzYmR5OXZaVVVsRzVPQ1N6ZjgweVRpUkJZVHhGbzlyaE9aaFl4NjNYYllPcWNVRXhYTzIzaVQ5NTRZalYzVFk2OVlNU2EtRkpBVDVINVBITHI5OFZjS2JZNk9ndGs4QzdBZ9IB_gFBVV95cUxQRmJEcnNrTld4dU96eW5telppRmpGNTA1SW1OS3JSZlM3dTlaWXVVUFM2WXNNU3IxLXJpMnM0dEZjUzJJT2t0dWRXaFNrTTIyUFhfZTVaVFFqYjZpY3ZMbnE3SU5rOXdGbUNMc0xtOXR1R0liamQ3cVZQX25VUzdzU0ZQQmlQdWVKLUFVM1pCNmJ0NHZvYVJZeXpDQ0VvRm1NTTAzMkRZQ1JONFU3RndHWGhLQVY3ZmVuaDJmSHVKQWNxVnlLNF9zVUxaVkpDVkZnT29vd0Y3dmVzaXBlRkVWSlg4TF9xbW5rNFBpRmdIVHNqZlluNW9wMzFNMWgxZw?oc=5",
+   "source": "Moneycontrol.com",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-23T18:00:15+00:00",
+   "ts": 1798048815.0,
+   "category": "music"
   },
   {
    "title": "'Cuckoo' from Mani Ratnam's Inji Vellam shows Vijay Sethupathi, Sai Pallavi regaling in romance",
-   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/23/cuckoo-from-mani-ratnams-inji-vellam-shows-vijay-sethupathi-sai-pallavi-regaling-in-romance",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUkozcjl2ckktYWh2Q0EwM3lFNEx0OG56YjVmVzR4bEZ5TjM5c0dkSUc0THQyR0RkbVJhVXFVdjM5MExhYXRBNUc0MEhhUF9WbHBJbE1sOGdnb091d3B6SFhlcjhmX09fWDNXSlpYSVFTUi1VektkYnBtYm5nNm9tc3ZLa2lkaUgybThOWWFXVU1saDBwaW1YNXpRc3FMaUFMMUhPWW8xNE9UQ05UXzBUeVBmRjBPUnpuY0ppMktxb0dRQ2E1X3o2dVJfRTdjS2t1TjNhRzBoaE5vWHdV0gHqAUFVX3lxTE55TWtoRm5FNUcxRzBTcmNrNmVCcjNoSVNIeWNNeG4zTlVQRTRjMzB6MTliY2ZTTmRVX2Vqcjc5NUxHb1lEWEpUSXM4MFhLYmRYNFdQZGtMVkhRWnhoaXRfczdmSlVSUDA0cDhwSFJyZlBhMzlNTlZjRXM0eWJCRzAtT255dDRXdUl0SnJ0aGFlaXZITnBJLVItVC0yRC1LZU9QVDlTWlduZlpMbDBjMUsyTGNyQVA4d0NId0djSVZHMUNieTJON1MwUnNJcm40XzltRDBaaF82eU9CTGpFU0pfZnQ3Vi05dW1UZw?oc=5",
    "source": "Cinema Express",
-   "summary": "The second single from Mani Ratnam's Inji Vellam , titled ' Cuckoo ', has been unveiled by the makers, on Wednesday. AR Rahman has composed music for the film, and has sung for ' Cuckoo '. Featuring some glimpses from Inji Vellam , the video for ' Cuckoo ' shows Vijay Sethupathi…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-23/n1soff8p/Inji-Vellam-Cuckoo.png",
+   "summary": "",
+   "image": "",
    "published": "2026-12-23T15:42:54+00:00",
    "ts": 1798040574.0,
-   "category": "music"
+   "category": "buzz"
   },
   {
    "title": "Janhvi Kapoor in talks for Dhanush’s Film?",
@@ -280,26 +276,6 @@
    "published": "2026-12-23T14:40:00+00:00",
    "ts": 1798036800.0,
    "category": "music"
-  },
-  {
-   "title": "Visa - Vintara Saradaga trailer: It's all about youth, love, friendship and emotions",
-   "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/23/visa-vintara-saradaga-trailer-its-all-about-youth-love-friendship-and-emotions",
-   "source": "Cinema Express",
-   "summary": "The trailer of Visa - Vintara Saradaga was unveiled at an event in Visakhapatnam on Wednesday. The film stars Ashok Galla and Sri Gouri Priya in the lead roles, while Rahul Vijay and Shivathmika Rajasekhar form another pair. The trailer offers a glimpse into a youthful story…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-23/p5wmzsdd/VisaTrailerout.jpg",
-   "published": "2026-12-23T14:28:27+00:00",
-   "ts": 1798036107.0,
-   "category": "trailers"
-  },
-  {
-   "title": "Monster First Glimpse: Salman Khan and Nayanthara's film gets an A-rated certificate? Runtime revealed",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMDM5X0h3dUlmem8ydGZwRjRIT1dwRGgyNWZRaklDcERibEtmV0Nua1dxUUM5X3FraVNBMUR6Ti1mOWRIMXY2SmdGTk1GX0RidV83MDlvVGY0cmNUX01GT3dvd1BRTFlHcjlLZ3E1OFRic0J3eS1tMnRzdUUyN2dLdUZjWUduSzVWZEd6VVR1d3BUREdfNTZleDVSQjJUUmZOWk9JekVOdVNSSmo1RlduZGVFeXhkcDcxampVVFNfWDVMU0JwRU80THBnS2F2cWJoWWRmQUtBONIB3AFBVV95cUxON2xfSjBWQ3pwUk5EalJvYnl3aXVkZS1IYWd6aWU0WkFPVW9nMTFiZ2w5a0MyZVc4Q3ZrRGJCdWJ5MHUzRjVmTmRMSDA2WnFOV3R3dmQzeFJNUEJhclVkMkg3Y2I0NG9qd3JCaTZ1YWctSkNZRk5EWldhS0xkc21YUDVNbTc3MEJiU0hPSWExX08xSEpiTWU3UVpTaS12QTZ3cjlCVUdUVXJ3Yjh5VWxKaVNHNlJHOFdhY2s2YVF4aWhxX0R2UzlFcTJSMGhENVNxcXphalRmTnlvX3dK?oc=5",
-   "source": "Pinkvilla",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-23T13:54:36+00:00",
-   "ts": 1798034076.0,
-   "category": "trailers"
   },
   {
    "title": "Inji Vellam 2nd Single Cuckoo: AR Rahman serenades with romantic number from Vijay Sethupathi, Sai Pallavi starrer",
@@ -362,34 +338,14 @@
    "category": "buzz"
   },
   {
-   "title": "Vijay Sethupathi's 'Slumdog - 33 Temple Road' makers release first single 'Rise' from film",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTF9uU1kxelc5SXV4Y29UMGQtY2dyX0FBS3R0d2d6cERpZndob0h5ZWRndXJiUjBkTUcxV2xIcGlGVXEzVXJYODhKRjZqRy1kVm1mV0hYOGFSMVh1Yno3QXZPMm5CVHFBT0Z1blROS3RSWV82amIyUlExeEVTeGI1Sk5qWjk4SzJLNzcxQVJkeTNjbDc4Mjl1d3ZHSzRPZ3NTY0pCek04aTZpekRDYnRnNVhaM3ctWVlNTV9VRGhuMm5Cek9I0gHSAUFVX3lxTFA5TkVidllkdTNhamE1Mjlxb1hISFl3YVc4ekU1REpQNHpSTEJHM0hLMGE3VUh3TFJGNVpiTVJfWWxqNDd4MjgwTlhmNWpQRDU1M3diclI2akVBSXltTkg1akdBM2pCUDdDWTdSemxzRlVWOWQ2Nl9sZ0FNYmQ5c28xNVByeVpDZFdTSGV4dms5SWZxSFJDT0dDS1hVSktCazkxd1dVOGpfU0tHaUNBYkVFTmJ6a09YMUlXOEw5ODB3RVcwdjNuRkFOckU0XzlRMmdzUQ?oc=5",
-   "source": "DT Next",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-23T11:23:43+00:00",
-   "ts": 1798025023.0,
-   "category": "music"
-  },
-  {
    "title": "6 Tamil and Telugu OTT Releases This Week: From Naga Chaitanya's Vrushakarma to Dulquer Salmaan's Aakasamlo Oka Tara",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVGh1QlM3Q1c1UGdtMmY5STUyZDJHSU5mYTQxeDFreDJ3Zk01NWhCN1Z5bjNWLS1IVzFEZzI1LXc4RzU1TDUxcnJxUGJYa0FtdkhNTGtjLUFJTEU1Y2hOX2xkMm9FRVk2X1dEZGIyVlZubkZ1S3haTDRrU20yOGVCRVkwODQ1Ry1FVFhqNHdNbmttbDI1Uk42SWQwM0cwWkNaRUhTcExQQ2NmTjlxb091QnJhRnQ1aHJkVHVUakVGdXM5ZkNCV21SM2NNTE9TRlhwMjlrZVd0dWJxS1N0VGZjZkpObk1icWlGSWln?oc=5",
    "source": "IIFA",
    "summary": "",
    "image": "",
-   "published": "2026-12-23T10:58:05+00:00",
-   "ts": 1798023485.0,
+   "published": "2026-12-23T10:59:53+00:00",
+   "ts": 1798023593.0,
    "category": "ott"
-  },
-  {
-   "title": "Dhanush to follow Vijay? Is Dhanush going to be Tamil Cinema's Next Political Star?",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWTF3bmV6NWJiM1FiU2VTd0Z5T0ZIdnZtTjRuTjJwSndhTzhvN0M1aUx4RXVyUlFHamktOG80eTlBZnVxUEJTM3ZTM1ZJRjRVSWtuOV9uV0Q3c19OejZqVDZSWTQxZ0M4QWdFWGM5cTVEODYwOHhUNElZS2FtbE55MmFhLS1pZm9uTnZJWEF0ZEczRTJWZ0JKTkZhZDNCSXNYQ3NuQTBhWlhHcEk0Z2Fia1B6QllCWERxcUlEVmdFam96cEp4NUVxWWJqcW05NXExbm8tM1lUY2s4SlFwczJSOUJpS3VXUkNyOEwxYmZSQjdhU3ZDWUUzb0wwX3RDTnRWQjI4X2VBMGhfUQ?oc=5",
-   "source": "Dailyhunt",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-23T10:47:36+00:00",
-   "ts": 1798022856.0,
-   "category": "buzz"
   },
   {
    "title": "நயன்தாராவையே வெட்கத்தில் சிவக்க வைத்த ஸ்ரேயா.. ஆஹா இப்படி ஒரு கேள்விக்கு பதில் சொல்ல முடியலையே?",
@@ -420,16 +376,6 @@
    "published": "2026-12-23T09:52:52+00:00",
    "ts": 1798019572.0,
    "category": "buzz"
-  },
-  {
-   "title": "'Moonwalk' X review: Fans call Prabhu Deva starrer a 'waste of time'",
-   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/moonwalk-twitter-review-prabhu-devas-dance-wins-praise-but-fans-call-the-film-a-waste-of-time/articleshow/136977381.cms",
-   "source": "Times of India",
-   "summary": "Moonwalk drew criticism following December 22 screenings ahead of its December 24 release. Some viewers faulted the story, screenplay, humor and second half, with reports that a few left before the screenings ended. Others praised Prabhu Deva’s dancing and Yogi Babu’s…",
-   "image": "https://static.toiimg.com/photo/msid-136977460,imgsize-234737.cms",
-   "published": "2026-12-23T09:37:42+00:00",
-   "ts": 1798018662.0,
-   "category": "reviews"
   },
   {
    "title": "Siddharth Anand shares heartfelt note for Anirudh Ravichander despite composers exit after recording They Call Him King",
@@ -472,16 +418,6 @@
    "category": "buzz"
   },
   {
-   "title": "Clint Eastwood passes away: Kollywood stars Karthi, Vikram Prabhu, Karthik Subbaraj, and others pay tribu",
-   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxORU9jNVRBekdEMlRpamhFZEZSeWhQcU5PRlNER1hEcnNkc3NQTDhRaEFSVGxzWV8tTGttUjNURUJTeGZxcjVhQzJDRVdJaV9HQmU1N1ZrRHJYbTFaYUtsYXh2U1RpYTlPd3F2X1JkbUp5VjB1RnZLbTgzVUdSY0gwc2Y2NU5IVGVvYU5PZkFuWnVfN3ZMQWFjYW45eFA4TkVHWnBiUFU0SEZnR3Zoa3lyOVk2UHhWMkdlNWVZT1RqMkxTVHlYUlNXSzdKdkFkSHppTWFIRG1FdEhSUURpMVhFZXlRR3ZuZHJXamtySVJ0NWhWMXd6dzhpMXV6TUEzZE9CWnVTTjR5bElubTgwS1Y2NjRhQWZibm5VdWlwbjY2NmpsS3RVVHUzNXRLQkl4YVFFZmVocy1TQzd1VUZwQlHSAcMCQVVfeXFMTVVvWmN1akJUaFRnVk0tdjVkQ1RUbEctUk1zbU4tclA2bWZkZ2M0QVdTME14M2pHUVNCNkttYzdLLWs1QkZnb0Y4TFFaU1JyQUxkMWFLVmphczRRSlc2RFNUTnlZcGV4RlRjSnd4NnZmWEFaVEdiWFVPbTVVYVVBNUtoX09SMDhqNHZtWklaMlhvS1FtV0NHYzEyNUxtNU9aRlEwdGhUemZ6djZaMjdtLTVxc0dGWm82eWJ4ZTJIalZrQmJpM1dGQWV2TzYtN3lyX195Yllta3R2YnhZVnBSa1k1YjJoUTJQZ1VsUGZPQnU2Qldqczh2bU1DU2duWkg5M3lIN2JNZTdpYTNIZWRrQTlGQmFoR0ZWLW0tOTBhdW1JX3VQRkRyZzFLMTE0UTZxem5ydVczSEc4V2lHX3BtbnBkODA?oc=5",
-   "source": "The Times of India",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-23T09:06:00+00:00",
-   "ts": 1798016760.0,
-   "category": "buzz"
-  },
-  {
    "title": "Seyon director Sivakumar Murugesan denies creative differences with Sivakarthikeyan, says actor has complete trust in his vision",
    "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/seyon-director-sivakumar-murugesan-denies-creative-differences-with-sivakarthikeyan-says-actor-has-complete-trust-in-his-vision-101798014507222.html",
    "source": "Hindustan Times",
@@ -489,16 +425,6 @@
    "image": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/_Sivakarthikeyan_Seyon_1798014618239_7Qkr_1798014618427_gS6S_2bee192a-0084-49ae-ab0d-3ee77fc04fd1_pA40.jpg",
    "published": "2026-12-23T08:51:18+00:00",
    "ts": 1798015878.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Remembering Tamil cinema legends, political leaders and public figures who passed away in 2026",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYWZaaHBrUXJSVlJQcXFnSko5VmhNOGtJNEFSdWU0YTZkWWczaUVkS2tQY2VwZTFCamYza1c0QktyUktnbTVMZzFfU1g5X1BBdU4tdHVLX25TMk1VRjNPZVB3TFRTN2ZiRnQ5bnExWDRuRGZ0UVFmTWRUVVhJNGV1YlZMN3VMNXdLcGNBSFV6RVZETF81bHFHN0E3UERVMVl4eW93REd0cTkwQ1IyVm5hQldOQkVlVFBYbEc3V1JoS3hiRkRnYXo2ZWFuU0N4dG83UDBFajZ5bTdFS0ljYnhXONIB4AFBVV95cUxNYWZaaHBrUXJSVlJQcXFnSko5VmhNOGtJNEFSdWU0YTZkWWczaUVkS2tQY2VwZTFCamYza1c0QktyUktnbTVMZzFfU1g5X1BBdU4tdHVLX25TMk1VRjNPZVB3TFRTN2ZiRnQ5bnExWDRuRGZ0UVFmTWRUVVhJNGV1YlZMN3VMNXdLcGNBSFV6RVZETF81bHFHN0E3UERVMVl4eW93REd0cTkwQ1IyVm5hQldOQkVlVFBYbEc3V1JoS3hiRkRnYXo2ZWFuU0N4dG83UDBFajZ5bTdFS0ljYnhXOA?oc=5",
-   "source": "DT Next",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-23T08:47:44+00:00",
-   "ts": 1798015664.0,
    "category": "buzz"
   },
   {
@@ -692,16 +618,6 @@
    "category": "casting"
   },
   {
-   "title": "The good and bad in Kollywood in 2026 | Post - newspaper",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVJpZWUxNF8wTHItYkdNOGJzYzhjdElDdmdLZlhFeGVZZFN0bHZ5N3pYVTRFbk9LR1RmZ0dwTFJYdlNuc21wNkxrb0dMYVM2N3pCNzc1Y0V2WllVRHBLY3J6Z2dKNkoyLVRVMU5keENrVjBmUVFKNkZhR3cydFNvVk9UT2xRZ2FxakRaSQ?oc=5",
-   "source": "Magzter",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-23T04:06:03+00:00",
-   "ts": 1797998763.0,
-   "category": "buzz"
-  },
-  {
    "title": "ஹாலிவுட்டின் கம்பீரம்.. விடைபெற்றார் சினிமா ஜாம்பவான் கிளின்ட் ஈஸ்ட்வுட்!",
    "url": "https://tamil.filmibeat.com/news/hollywood-legend-clint-eastwood-passes-away-at-96-188833.html",
    "source": "Filmibeat Tamil",
@@ -822,16 +738,6 @@
    "category": "buzz"
   },
   {
-   "title": "Silambarasan completes shoot for Ajith Kumar’s Gladiators documentary",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSm9xZkplMmNSSDExTmlKT1h4a19QaXhza1hRTUtoRlZ6X3NDNjA5NmNOVXpVU2pCYTdreDJEdk9YTkszZnFQNjdyVHAxeGJ1QVFVZ1JiaHhqeW10TU4yOUgxeDR0RjZRUmFOSVplNHUzc3RtdUVuZWZDeExyWThPTUdUazNUSkoxSm41N1lXYjc1NEtQRlp2aGpGbjdMMTBm0gGmAUFVX3lxTE95b3lpMmt1ZDM3UG9uRWw4cUFGdTg5Yk1sSVFUdnZZSGhVaG83dkxTSlBBUjNGbHJERTBFVjQ5RGYwWHl1V1dSaVZnWll3NGFSX25WNE12TF9Ka3BfaG1zekJpS1VERkxhbTQwQXk0Y2t5VFRsaDI2RG52VGlYQVQtUDl5RWZ4czlnNUpOcjNyVmV1ajEyUWNvVGkyd240dk5zVUFVRmc?oc=5",
-   "source": "Only Kollywood",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-22T12:18:10+00:00",
-   "ts": 1797941890.0,
-   "category": "buzz"
-  },
-  {
    "title": "Kamal Sridevi: First glimpse of Prabhu Deva and Simran’s film unveiled by Rajinikanth",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGFZODdYSkc1NU5qYUdiYTB5VUlVcFVZdGNoOXpXR3ZmdXJPek9UQTUxNm1oSUNLMWRjdjJFa2wtdzRJcWE2VzhEbFh0anZucWZQb3VjSmY2LTVhWnN3QjhTT1Ryak5GREw1VEVOUXMweTJZNUZJUWdhY3dCNng0bmk4NlhpMVFRTWNKMXg4YmdGQ21qdlRGVWQ5Nm1ETmZMOFgzcDd0ZUhZVzNodGF5dGJSX0bSAboBQVVfeXFMTUdfc1pzZ1lZTGFKZl8yVDNmU2k3SkFXak91YTBtMkx0Nk9qX2NvMWxKeWQ3T0hTOVRfZnl1RmM0a18xT1ZWQ3ZZdy1sTFBoQ0d1TzVyOVV1T3lsc3RwOFEzZWNOY09MdU1rX2FjMU9CVS1wUFo3cnJjLUctbUNBU2FCZkJtd0JiTUVKUnNoVno1MXA4Q2dmTVBUQlRaa25haDdZVi05LWtSbENmY21WWlRfVmNUMWRGWlRR?oc=5",
    "source": "Only Kollywood",
@@ -849,16 +755,6 @@
    "image": "",
    "published": "2026-12-22T11:51:06+00:00",
    "ts": 1797940266.0,
-   "category": "buzz"
-  },
-  {
-   "title": "The Galatta Plus Tamil Cinema Round Table 2026",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb29rNjZiS3FWSExLaFZ2bXMyRmtfbUhpby1XU2hOMTd5cHVHUVVqdzRJT1pkQ2FsZ00zbDltVEJrOThBNzVZSkstV0ZoYkZhY0RLYWJmdnFrdG9kVDZwamlVeTVlMEtLNVg4aVBoT2xhbGpIbXN3UF9ST25DNlR4by00LWNoazJlQ3VHQkNHcm8yUkppU3JRbTM5OA?oc=5",
-   "source": "Baradwaj Rangan",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-22T11:05:35+00:00",
-   "ts": 1797937535.0,
    "category": "buzz"
   },
   {
@@ -912,16 +808,6 @@
    "category": "buzz"
   },
   {
-   "title": "Beyond The Hero’s Love Interest: How Tamil Cinema Wrote Its Women In 2026",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcE5OOGdlVFRXcmYyRWlJb083RFpuRnRCaGdvWm9qd0ZyX1RNb0dDdG9aQ2tLaHFLQVZXOVptVXQ4Q2NtTDh6clFpTDZ6a0lHOERWdFM3ZmQyb1I0aGF1dlpqNTVXYmRyYnlSZG55eHB6bEZDQkdlRm4tQlRXdW9HSnhMQU1zUWhlWE1pSGFWQUJCcjZPdWJ5RWtrVEZGUQ?oc=5",
-   "source": "Varnam Malaysia",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-22T06:00:16+00:00",
-   "ts": 1797919216.0,
-   "category": "buzz"
-  },
-  {
    "title": "Love Bite Box Office Collection Day 4: Santhanam's Film Sees 53% Drop, Nears ₹11 Crore India Net",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb0lhWjUzd242Rll2OVhYQU5RY0VFdDJRa1BhR1BVQkYyTWxoR3NiSG05QXgza3ZrQnNDYXRnYkgxdmowc3BUVWc3ekN0VlVtc0RrYmRtemQzZmFMNmF5OVJBZTBtcmN0bFl1REtQNW84WFo5bFRlRVRmd013Yk5ZQjNMeTlvamFXeGRFUklmVzlmSjRXaWpKREVHdVdBYTFtRlE4NXJEYWQ3dDdLLS1DSjkwX1JXLVZ1SlFTejJobXhMMC1GeFp5TUtMTjU3bUN2TDQ4Y01uSVNPM2c5eDgxVjh6MXBoWlF5?oc=5",
    "source": "Filmibeat",
@@ -950,26 +836,6 @@
    "published": "2026-12-22T00:41:00+00:00",
    "ts": 1797900060.0,
    "category": "box-office"
-  },
-  {
-   "title": "Kamal Haasan says Chiranjeevi could have ruled Tamil cinema",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjdBRGVWZTd6UndScTJ0NHBZd2pYYmlacnBITy1KZllJQzlSR0RuTGxuTGNieFYySGlYQk9DZ2tsRHp6QU84M2E1d0Fld3hnVTI5cWxhOHZMNHJEcUFFTkhnZEFiR1JDcWhwd3pxcHdLS2p4d1ZtdW80ZThaRkNwOUlmVVhHbmR6SDFJeEpnbw?oc=5",
-   "source": "www.krihaa.me",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-21T23:54:20+00:00",
-   "ts": 1797897260.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Top Highest Grossing Kollywood Films Worldwide: Superstar Rajinikanth starrer Jailer 2 first to Rs. 700 Cr",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPY3hBQ3otVHlTbWk4U2FaZTlnYlVobGlzZVpWT0w2WlNqWndZNFBJSG85LXdqc1lYdUN4b2VQOVBDVUJ0LWw1MWU1TWJLTXlfVnl2NHlPb2swbER4dEVsS3NSVVBseUxfQjE1Y3BvWGtuVk1vMlVEeTU5b0paZlRvT28wa0Z3WXdlOGg1b0NRUVhGY2hpYzRGRFdJMHpGQzZwT3pGZFhGYVNyRzRnVS00ZER1cC05LWZVNHktOHhWTk54NmhrYW5zS3BNSzhINjhNeFZiV0FLRldiZms1T0lwMXFZYkZfOXpXZ1pkdU9ueVc5OE9zSHBwNDNla1hpR2tfWVd5TG1JOUZEN0pWUzNiUWMtUGFGT1dra2c?oc=5",
-   "source": "Dailyhunt",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-21T19:43:30+00:00",
-   "ts": 1797882210.0,
-   "category": "buzz"
   },
   {
    "title": "LOVE BITE PUBLIC REVIEW 🔥 | Santhanam Comedy வேற Level-ஆ? 😂 Theatre Full-ஆ சிரிப்பலை| DAY 3 REVIEW",
@@ -1052,6 +918,16 @@
    "category": "buzz"
   },
   {
+   "title": "Love Bite Day 3 Collection: Santhanam Film Crosses ₹6.5 Cr",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vQkJ4N2NhVmlra2ZXd0lxZjlnV0pWa0I3VjBaVDA2MG9FT0Ryc0Z2MTZtdG50SmVSZmdaczQ3NUYwOHlOZHpCV1VLajBoNGxfYlRwTjRDU1BTMFJRemw2U3NWbWhwS0NIVjY4ZTA3cEtjQndDLW5wcw?oc=5",
+   "source": "Flickonclick",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-20T14:00:00+00:00",
+   "ts": 1797775200.0,
+   "category": "buzz"
+  },
+  {
    "title": "Ajith Kumar’s 'Dare Devil' first look revealed: Tamil action film set for October 2027 release",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0FZYXB3UUFJNWdKdWxGa09BZmJua2tDTEZIN05TZFo3YXFtWWtlUkNGUGxmR253WkNpN1ZSNVJkdUw1NFY3U3ZzMm5FWWVmN3Ewa1Jyc2s1RHdvMGFtNE1zTnRnQi10TFFJNUFSOGJhS295bzZOWTJDUGRwcWhqMlNEclU1Nm9pZDlfNnZyMjRtTVZBT1k4NEY3aGFDZl9yaGk00gGoAUFVX3lxTE9DVWhMTkNnZmt5eHBJWEZMU0ZkSjM5Mnd1M2pJT21ON215ZEp5V2pkekpxQUJvQXRSMTc5OVVldWVQUHZsNklXenhnYVVTNER2TldhMkRpaXc1OGROSDM5RlJHWFpPOWJWWEE1R3AtanZ6TnVVQ3FYbzFQZU9mcXJuMnFzYnJ0VUF3Wk1BRTlSeE5MMy1uWUJvd3ZyMW5VY2dLeXNxdllFbQ?oc=5",
    "source": "The Week",
@@ -1060,16 +936,6 @@
    "published": "2026-12-20T05:09:54+00:00",
    "ts": 1797743394.0,
    "category": "trailers"
-  },
-  {
-   "title": "Love Bite Box Office Collection Day 2: Tamil Film Jumps Over 60% On Saturday; Check Earnings",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS1luRGd6d1JEQnNZMUREVHkwa2Q2Uzd1aTRHQWNmcEFwMUxtYWJOV3llMVg4eEk0aldxb2NTMUxoam9jQ05iZmw4SEl2RTQ3blFBZFlQNDVUaEliWW01WDJQUFNBa21SVEFCOE5sSTVSQ0tkTU9QV0xwY3FNSU9vb05zaXo4YkgyUXh4UU9xaGVINm9PaTUyb2ozbFJBVnp3aWVILUNuQ0RMNl9EQzdDSUFWRmJSMGY3ekZ3LVQ0MzdQR3RNel9LRlJvWHlsYWRPS295ZGNCUG1uelJkRDBWTFBB?oc=5",
-   "source": "NDTV Profit",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-20T05:03:40+00:00",
-   "ts": 1797743020.0,
-   "category": "box-office"
   },
   {
    "title": "Hail Mary, Udumbanchola Vision, Bachelor Party D’eux, Once More, Vishakha: Tamil, Telugu, Kannada and Malayalam OTT releases in the week December 21 to December 27, 2026 — The Cinema Post",
