@@ -1,35 +1,39 @@
 {
- "generated": "2026-12-30T15:45:04.111546+00:00",
- "count": 115,
+ "generated": "2026-12-30T21:41:10.140923+00:00",
+ "count": 97,
  "sources": [
+  "123telugu.com",
   "Baap of Movies",
-  "Behindwoods",
-  "Bernama",
   "Bollywood Hungama",
   "Bollywood…",
   "Cinema Express",
   "DT Next",
   "EkSukoon",
+  "Erithazhal News",
+  "Esquire India",
   "Filmibeat",
   "Filmibeat Tamil",
   "Google News",
   "Hindustan Times",
+  "Howl.Link",
+  "IIFA",
   "IMDb",
   "IOL",
   "India Today",
-  "Indian Express",
+  "IndiaGlitz",
   "IndulgExpress",
   "Koimoi",
   "M9.news",
+  "MenaFN",
   "Movie Crow",
   "MovieTalkies",
   "NDTV",
   "NDTV Profit",
   "News18",
-  "NewsBytes",
   "Onmanorama",
   "Pinkvilla",
   "Sacnilk",
+  "TechnoSports Media Group",
   "TeluguOne",
   "The Daily Jagran",
   "The Economic Times",
@@ -37,10 +41,11 @@
   "The Hollywood Reporter India",
   "The Times of India",
   "The Week",
-  "TheWire.in"
+  "TheWire.in",
+  "www.indiagazette.com"
  ],
  "images": {
-  "total": 69,
+  "total": 40,
   "scraped": 23
  },
  "feeds": [
@@ -50,7 +55,7 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.14
+   "seconds": 0.15
   },
   {
    "name": "News18",
@@ -58,31 +63,31 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.15
+   "seconds": 0.14
   },
   {
    "name": "Cinema Express",
    "url": "https://www.cinemaexpress.com/feed",
-   "items": 5,
+   "items": 0,
    "ok": true,
    "error": null,
-   "seconds": 0.24
+   "seconds": 0.29
   },
   {
    "name": "Hindustan Times",
    "url": "https://www.hindustantimes.com/feeds/rss/entertainment/tamil-cinema/rssfeed.xml",
-   "items": 9,
+   "items": 11,
    "ok": true,
    "error": null,
-   "seconds": 0.96
+   "seconds": 0.18
   },
   {
    "name": "Indian Express",
    "url": "https://indianexpress.com/section/entertainment/tamil/feed/",
-   "items": 26,
-   "ok": true,
-   "error": null,
-   "seconds": 0.36
+   "items": 0,
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "seconds": 0.07
   },
   {
    "name": "The Hindu",
@@ -90,7 +95,7 @@
    "items": 6,
    "ok": true,
    "error": null,
-   "seconds": 0.12
+   "seconds": 0.39
   },
   {
    "name": "Filmibeat Tamil",
@@ -103,10 +108,10 @@
   {
    "name": "DT Next",
    "url": "https://www.dtnext.in/feed",
-   "items": 2,
+   "items": 0,
    "ok": true,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.23
   },
   {
    "name": "Times of India",
@@ -114,7 +119,7 @@
    "items": 0,
    "ok": true,
    "error": null,
-   "seconds": 0.13
+   "seconds": 0.19
   },
   {
    "name": "Google News",
@@ -122,7 +127,7 @@
    "items": 12,
    "ok": true,
    "error": null,
-   "seconds": 0.44
+   "seconds": 0.4
   },
   {
    "name": "Google News",
@@ -130,7 +135,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.43
   },
   {
    "name": "Google News",
@@ -138,7 +143,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.51
+   "seconds": 0.5
   },
   {
    "name": "Google News",
@@ -146,7 +151,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.55
+   "seconds": 0.53
   },
   {
    "name": "Google News",
@@ -154,7 +159,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.58
+   "seconds": 0.46
   },
   {
    "name": "Google News",
@@ -162,48 +167,36 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.41
+   "seconds": 0.44
   },
   {
    "name": "Google News",
    "url": "https://news.google.com/rss/search?q=%22tamil%22+film+OTT+release+(Netflix+OR+%22Prime+Video%22+OR+%22JioHotstar%22+OR+%22Aha%22)+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "items": 0,
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "seconds": 0.49
+   "items": 8,
+   "ok": true,
+   "error": null,
+   "seconds": 0.58
   }
  ],
  "trending": [
   {
    "term": "Irandu Vaanam",
-   "count": 14
+   "count": 15
   },
   {
    "term": "Vijay Sethupathi",
+   "count": 10
+  },
+  {
+   "term": "Vishnu Vishal",
    "count": 9
   },
   {
    "term": "Rajinikanth",
-   "count": 9
-  },
-  {
-   "term": "Vishnu Vishal",
-   "count": 6
+   "count": 5
   },
   {
    "term": "Ajith Kumar",
-   "count": 6
-  },
-  {
-   "term": "Mamitha Baiju",
-   "count": 5
-  },
-  {
-   "term": "Dhanush",
-   "count": 5
-  },
-  {
-   "term": "Suriya",
    "count": 5
   },
   {
@@ -211,7 +204,7 @@
    "count": 4
   },
   {
-   "term": "Kamal Haasan",
+   "term": "Gladiators",
    "count": 4
   },
   {
@@ -219,7 +212,7 @@
    "count": 4
   },
   {
-   "term": "Asareeri",
+   "term": "Dhanush",
    "count": 4
   },
   {
@@ -227,19 +220,101 @@
    "count": 4
   },
   {
-   "term": "Jailer",
+   "term": "Train",
    "count": 4
+  },
+  {
+   "term": "Mamitha Baiju's Tamil",
+   "count": 3
+  },
+  {
+   "term": "January",
+   "count": 3
+  },
+  {
+   "term": "Netflix",
+   "count": 3
   }
  ],
  "articles": [
   {
-   "title": "Malavika Mohanan says Super Deluxe made her want to work with Thiagarajan Kumararaja",
-   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/malavika-mohanan-says-super-deluxe-made-her-want-to-work-with-thiagarajan-kumararaja",
-   "source": "Cinema Express",
-   "summary": "Malavika Mohanan plays an important role in director Thiagarajan Kumararaja's upcoming film Pocket Novel , also starring Vijay Sethupathi in a lead role. The film is set for a January 14, 2027, release in theatres. Ahead of its release, Malavika spoke about her experience…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-06-14/llosy3r6/MAMO-and-ThKu.jpg",
-   "published": "2026-12-30T14:37:12+00:00",
-   "ts": 1798641432.0,
+   "title": "Train OTT release date update: When and where to watch Vijay Sethupathi and Shruti Haasan's Tamil action thriller",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOWGpQNE1sUzJjc3FfaHRrLWlJTWdwMVFRRDB2TE1HXzVfSnFhRndNUDZBcnVEeEw1R29FVFdJaWx5cEMyNU4tanpic0dYMXdCal9PWkR3RFhyNTdpVVNhNklNN1VlckN0alZBdlNSMF9RaG5GQ0tSOEpleEF0aXZScXA2bGhJUm4zTmt5Q08yTS1VRkZqdkVvR1ZZVEVCamRVV3BYak16M21nZ2wxMFVkTTBTWjFWcDRVeDNjM0tvQzZEc3NtT3hSUndyZVpKbE85TExtZlpmZ19nbVROdVhJdzZWb3RwZURKel9pM1A4RFVhT0xoQ2RldDExNWp5eFNJTjhRUF9IVU44MFJhbnlqYw?oc=5",
+   "source": "The Economic Times",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T18:29:19+00:00",
+   "ts": 1798655359.0,
+   "category": "ott"
+  },
+  {
+   "title": "Telugu vs Tamil: Kiran Abbavaram Fights, Mahesh Praises",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSDhVWDh2ZVMzdUNOaU1ZeDJ0S0w0SGtwOV9mVXZzMzV0SUFvWEpxNW9wZVkweEducUhDZS1wbXdpcTBPeTVYZ0c2SmRhUW9MUEhuSW53ZzVSTWNvY0Z1RF9QY0Fsb0dzY1FTLW5laDZKVGxGT2dma2RXYWEtZnJVSlN0RGvSAYoBQVVfeXFMTnBobGh4NWRFRGJndl9zNHVyemNxZ1o0VUN3c0RRNzVyRWNxMUZhUTJVNkhaVmdlWmt6c3RJbVFBd0pGeC1ZcWNRLWdIVGpFbHJEMmlLbDhyQjd2blZQQlZRQVBuZlNZRnVKXzQ4TXVvVnljMklwTTN4UWF6MlMyVTVQczZhc1lkc0dn?oc=5",
+   "source": "M9.news",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T17:56:06+00:00",
+   "ts": 1798653366.0,
+   "category": "buzz"
+  },
+  {
+   "title": "ROOT Teaser Out: Dhanush Unveils Gautham Ram Karthik Film",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPN3Rrb083cGlvTV9IWDN5UERjZ1NabnE2S2dBSEo5Qk9vWjJlSEhUZzJZTHI1VkY3a19XbGg1V1NQWTNiWG1HNjlWWUhCbFluSGd0UUwwdC1KYmlnYkF0NEk0dFVXdmZmMDM4aGVtQVUxSkp1alplS013UmU5MWs?oc=5",
+   "source": "TechnoSports Media Group",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T17:47:19+00:00",
+   "ts": 1798652839.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Tamil sleeper hit Irandu Vaanam outearns Bollywood star vehicle King at the box office despite having fewer shows",
+   "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/tamil-vishnu-vishal-mamitha-baiju-irandu-vaanam-outearns-shah-rukh-khan-suhana-king-box-office-despite-fewer-shows-101798636942465.html",
+   "source": "Hindustan Times",
+   "summary": "Ram Kumar's Irandu Vaanam released a day after Siddharth Anand's King. The Tamil film has overtaken the Hindi juggernaut now.",
+   "image": "https://www.hindustantimes.com/ht-img/img/2026/12/30/1600x900/Irandu_Vaanam_King_1798636922865_uQC0_1798636937439_t732_95c661a4-62cd-4150-bded-13e7bdd4df5c_2wTY.jpg",
+   "published": "2026-12-30T17:10:48+00:00",
+   "ts": 1798650648.0,
+   "category": "box-office"
+  },
+  {
+   "title": "Latha Rajinikanth Pressmeet | நான் சொல்லவந்தது இதுதான்..| NEP | Students Education | Gurukulam",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pRTA3WTRwcUZ2bjV1ZWtCVlVDSWVnWVk0M2llOTJ3SGxGVGFkdjNLZ25ndzUwT25ZcVF3?oc=5",
+   "source": "Howl.Link",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T16:55:26+00:00",
+   "ts": 1798649726.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Mahesh Babu reviews Irandu Vaanam, says Vishnu Vishal and Mamitha Baiju-starrer is a lovely film to end the year with",
+   "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/mahesh-babu-reviews-irandu-vaanam-says-vishnu-vishal-and-mamitha-baiju-starrer-is-a-lovely-film-to-end-the-year-with-101798647256163.html",
+   "source": "Hindustan Times",
+   "summary": "Irandu Vaanam is a Tamil film that was released in theatres last week. The film has been doing bumper business at the box office.",
+   "image": "https://www.hindustantimes.com/ht-img/img/2026/12/30/1600x900/logo/mahesh_babu_1798647786253_aqcP_1798647786609_xD9C_42506b6f-9a20-4bd5-907e-eae02e38e016_WNkq.jpg",
+   "published": "2026-12-30T16:32:40+00:00",
+   "ts": 1798648360.0,
+   "category": "box-office"
+  },
+  {
+   "title": "Superstar Rajinikanth praises actor Vishnu Vishal for his performance in the film Irandu Vaanam",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGblhkVGpvWFVHLXJITUxpTDMxeU42eW4yclZGUkRTdmFBZVdTYkZEaV9LdV9RZzRWZ0xJMXZUVUZPZF84VlAyMUtNTDFwaExQNHdr?oc=5",
+   "source": "Erithazhal News",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T15:42:54+00:00",
+   "ts": 1798645374.0,
+   "category": "buzz"
+  },
+  {
+   "title": "After Atlee, Is SRK Stealing Nelson From Kollywood?",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iNEJCbU5zbVZFWEZCLXhENmoycVFXMDFfRktKWUZ1WXVYZ1BTdnd4MVR4WFhLV3Q0dWkxNWZXMWFObmpMaGg5NG9wN1BlN0FJSmtzeU1rMXVNWW15bWUwcjlnUWp0VS1ZY041cWRZTWpScTZzYlZvQ2FQdnXSAYIBQVVfeXFMTUVwSkpRbWpmcC1QdDhzQ1drZ0JsMXNJd19SdVU3ejdYbGtRcS10eDJGVjNONGhodVZELWdWVm5HakdpNXdsMnplU1JiWkJUUWhDdE52UEpFUE91QnIyQTV0UWt6QXdhTUVRelF0SnNnTm8zbDZjWGJmb2pacjJaamdOUQ?oc=5",
+   "source": "M9.news",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T15:01:38+00:00",
+   "ts": 1798642898.0,
    "category": "buzz"
   },
   {
@@ -254,13 +329,23 @@
   },
   {
    "title": "Irandu Vaanam team meets with Rajinikanth; Vishnu Vishal shares moments from meeting",
-   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/irandu-vaanam-team-meets-with-rajinikanth-vishnu-vishal-shares-moments-from-meeting",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdmhFWVNBN19zU3I4bVdyMFBweWpNMFUwUFQzOU1CYkpFR0tjR21OUTdyZ3pfeDJ0RzNuTF8xSXYxc052R2xnU0YycV9zVENTTHUxVUxnOTVRUFlqY1JGcFpJWDdMZURISFRYRkxEcGhRbzhmTEpCQ0YxbEhfR1VxLUZ5am5fczFnZUVzZldKOFAyWDhEVS0tZ2FWeDZ3RWNvZGJXejRjTGhFMGdOUUNkUXdvWWFnR1U2TGVTVEViRlo2SFJ5WkdCejhtd0xMcUZpR0HSAd8BQVVfeXFMT0ZzalFTS1BVNW1UMk91RGJwMDQxT1p6VGh6dVk5SktmZXFnaDFhQ0RtbjdlNmVoVVlxQlowSEdQdThUMmM2V2dKSjFKaDNrSWVSUmFHazdKN1IzNE5OVVFuQjlPa1owaE5DckhlTUtYZXRwWHNScnpFQVJBRl9Rc0ZEd0JMWGNQS01SNnR3YmZEbENIVF9wTWdlMGZwcFJEQTh0eXMtMzhWb2FFRV9GSWJOdnpLSzhnTHI2WjJXSzJkNEVMSTVWQjFXQ0VGRzBSaWV1RV9QYngxZDExRnZlTQ?oc=5",
    "source": "Cinema Express",
-   "summary": "The team of Irandu Vaanam , including director Ram Kumar, actor Vishnu Vishal, and composer Dhibu Ninan Thomas, met with Rajinikanth, on Wednesday. The film opened theatrically on December 25, to critical and commercial success. Writing about meeting with Rajinikanth, Vishnu…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-30/9cu79ueg/Irandu-Vaanam-Rajinikanth.png",
+   "summary": "",
+   "image": "",
    "published": "2026-12-30T13:56:41+00:00",
    "ts": 1798639001.0,
-   "category": "music"
+   "category": "buzz"
+  },
+  {
+   "title": "Vijay Sethupathi’s ‘Train’ Locks OTT Release Date? Check When and Where to Watch",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWFaejVseUZMa0pwLWZVNUhvQkZEb0cxMjJfYnFRdXh0ajlKV25BRVozQURJTUUxa2F3UnpQa3ZYMXI5ZUJmTHZQLVhhZURvLU5yMlMyUU55aU9DV0l0azJhUl9NVkxreG5zMGZIRmk1bllITk9QLXRyRnMyRFJsaTVZSXFpbGFOYmdXa3pFaFcwRzQtT3dTTV9ETlhqTVZj?oc=5",
+   "source": "IndiaGlitz",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T13:55:20+00:00",
+   "ts": 1798638920.0,
+   "category": "ott"
   },
   {
    "title": "Irandu Vaanam Review: If Christopher Nolan's Tenet were made in Kollywood as a romantic fantasy –",
@@ -273,14 +358,14 @@
    "category": "reviews"
   },
   {
-   "title": "Vishal, Tamannaah-starrer Purushan joins Pongal release race",
-   "url": "https://www.dtnext.in/entertainment/cinema/vishal-tamannaah-starrer-purushan-joins-pongal-release-race",
-   "source": "DT Next",
-   "summary": "CHENNAI : Actor Vishal's upcoming Tamil film Purushan, directed by Sundar C, is set to hit screens for Pongal, its makers announced on Wednesday. The exact release date is yet to be confirmed. Zee Studios, which will distribute the film worldwide, made the announcement by…",
-   "image": "https://media.assettype.com/dt-next/2026-12-30/odojj5fg/1-6.jpg",
-   "published": "2026-12-30T13:49:25+00:00",
-   "ts": 1798638565.0,
-   "category": "casting"
+   "title": "Tamil OTT Releases In January 2027: Deluxe To Red Flower, Movies And Shows To Watch On Netflix, Prime, JioHotstar And More",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQaFdyZTJhYlNsSGZKTG01WUx4OURYNkIwQUxkcGVMd3I3QWFJcVZaVGx2dHl0UTVpdk9ydjV5NnlmQllCTWFYTnRUN0pDTDdGZTQzY09BTUhCWXdBZTQzNG1oQzlfdTRSdlNyQzRkQ2R6dV9wMnY2V3drbEhRU2NaN2lDM3V4UlVzbVZJVjZJcmdaNWc4YTE4cFFRUUFGYnRsc0h6V2RHSXY0MDdhYWVqcE9Vd1NQRWVzbU5VeHFHUkRZU2F2N0hWanJFdVRIU011SmhJbUk1N1phQmg0bHVGQ1luYjlyS04yZ1B2MkM0Q2x1bjRCNy1SUy0zamw5MFo5MnNsTHpyY9IBjgJBVV95cUxOSFFCRElOc245TGJuQ2FmOFdqTmxhYm5oVW00YUQ0dU94NS1ldF9mM3pJbFhrVFlMY29TVmFsSkgyM0t1S2wzWlpxcWJidmVQNEVEdG5vbFVwcVZlWWlXTmYzQlNDcjdJOGRFSlVjY015dWFVTFVRQ0w2LVNmMXJOYWY1b3BEVUxITVZHaDZfNDAzeGlpTl9VTS1SRGV2eUZnWWhDZnF5elRNc1V5ZVZCWkxQV0M4cjlFZmxMb1pHQnEyNDRnNVNVZ0tvYlVCV2xtejZaSlVtZ01ncWRtakp3WVNLd05HMDduTmNSbW9XUHRSMWdkQUlrdnFCTmNlbkJGSG5LMDNQQjRRSDJEbFE?oc=5",
+   "source": "The Daily Jagran",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T13:41:00+00:00",
+   "ts": 1798638060.0,
+   "category": "ott"
   },
   {
    "title": "ஜெயிலர் 2 கேமியோவுக்கு நோ.. ஷாருக்கானை வைத்து முழு படமே பண்ணப் போறாராம் நெல்சன்!",
@@ -293,33 +378,13 @@
    "category": "box-office"
   },
   {
-   "title": "Mamitha Baiju says she was unsure about taking on Irandu Vaanam: 'I don't even know Tamil'",
-   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/mamitha-baiju-says-she-was-unsure-about-taking-on-irandu-vaanam-i-dont-even-know-tamil",
-   "source": "Cinema Express",
-   "summary": "Actor Mamitha Baiju opened up about how she landed the role of Kayal in Ramkumar's Irandu Vaanam . The actor revealed that she was initially nervous about taking up the role and even asked director Ramkumar to reconsider his decision. She shared these details in an interview…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-13/5bzee50d/Mami.jpg",
-   "published": "2026-12-30T13:35:05+00:00",
-   "ts": 1798637705.0,
-   "category": "buzz"
-  },
-  {
    "title": "Dhanush unveils teaser of Gautham Ram Karthik's sci-fi thriller ROOT",
-   "url": "https://www.dtnext.in/entertainment/cinema/dhanush-unveils-teaser-of-gautham-ram-karthiks-sci-fi-thriller-root",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNmgtX1NiNEVTeUpaQlJhbnlfM3pIVFA1TFJPM3M4MzdVU05QY1QxZUtTUGlSaWVrMEpBbkx5NFFYUFY1ZEgzcG5QNURsZzM4ZnZIWlNLRUI5WW1mNVplTThaZjNMMDg0R2lhQ1Q2eGh6RjBDdmxOS01lX3owNkZxQXl4Q0hBMlo3eWRuTFB4bFRYVkZiWGNJS3RVWUtjcFJyWjFtc19aR19JNjlzcTZV0gG8AUFVX3lxTE15RjZQZzFOeTBISm4wRlNaOC0xZVRuZGltNzd3TldfLUc0S0lQZUU0M0RXVzhmZ0EwLVlRZkhUZFFhV1dRT21acXRTeXNsajJRSlhwRDFjSnA4a2dIR2hnOHlhdGVIRjVIYjlLbXowNFVUUkxjSExlbmlvQ28zVTAzZmliSjZla1hieTk2bFFweFU5emRweERfQlJnTEtDY3AzZE92TFNnMjZrMjZjenU1S0lfVG9NdkFva1Bj?oc=5",
    "source": "DT Next",
-   "summary": "CHENNAI: Actor Dhanush on Wednesday (December 30) unveiled the teaser of ROOT – Running Out of Time, a sci-fi crime thriller starring Gautham Ram Karthik. The film, directed by Sooriyaprathap S, is scheduled for a worldwide theatrical release on February 5, 2027. The teaser…",
-   "image": "https://media.assettype.com/dt-next/2026-12-30/qz8o34ad/WhatsApp-Image-2026-12-30-at-5.09.48-PM.jpeg",
+   "summary": "",
+   "image": "",
    "published": "2026-12-30T13:21:22+00:00",
    "ts": 1798636882.0,
-   "category": "trailers"
-  },
-  {
-   "title": "Leena Manimekalai's next titled Thookanangkuruvigal; Ilaiyaraaja to compose music",
-   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/leena-manimekalais-next-titled-thookanangkuruvigal-ilaiyaraaja-to-compose-music",
-   "source": "Cinema Express",
-   "summary": "Leena Manimekalai's next feature film has been revealed to be titled, Thookanangkuruvigal ( The Sparrows ). Ilaiyaraaja has been announced to compose music for the upcoming film. While further details about the plot, cast and crew are yet to be revealed, a promotional video,…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-30/k36m16nx/Leena-Manimekalai-Ilaiyaraaja.png",
-   "published": "2026-12-30T13:12:11+00:00",
-   "ts": 1798636331.0,
    "category": "trailers"
   },
   {
@@ -334,7 +399,7 @@
   },
   {
    "title": "You have arrived: Vishnu Vishal shares Rajinikanth's words after Irandu Vaanam",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcHI4RVlnTzdPYVZMV1d6ZjdhVzBkRmdaMldYN0tNZlZ2MFhqLVR5ME5DM0FCRDl4VjN6cHgybUpZQzhHNjJBbDFQOEZyRkVJeXVvbmdfWDlQdURweTU5MWNoVnJXREJ3aWVOUjRIaXMxLTY4LXYwdWVBb21WeHJOa280UVI2YjgwbG81TURPa0xmQ09ycUl1OU1sQ01YUHU2V3Q2ci1Wa0plZ0QzWF9mdC04bmhtdkQ1QVRLcWk5bXRIY09ULU5RNUUwQkliVWFCdFNoODRQcnlHUjc20gHcAUFVX3lxTE5wcjhFWWdPN09hVkxXV3pmN2FXMGRGZ1oyV1g3S01mVnYwWGotVHkwTkMzQUJEOXhWM3pweDJtSllDOEc2MkFsMVA4RnJGRUl5dW9uZ19YOVB1RHB5NTkxY2hWcldEQndpZU5SNEhpczEtNjgtdjB1ZUFvbVZ4ck5rbzRRUjZiODBsbzVNRE9rTGZDT3JxSXU5TWxDTVhQdTZXdDZyLVZrSmVnRDNYX2Z0LThuaG12RDVBVEtxaTltdEhjT1QtTlE1RTBCSWJVYUJ0U2g4NFByeUdSNzY?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcGNKbmQ2aWZmb3dPMlBmVWRvVnNpWHM3MnBsMlU0U2plUjNSX0hkcFJ6OGFfcHJvMjk2RFlwMUp3XzEzS0drRUlua0FlT1BNUnhDS1I0eEJaYlNMNWNZNmVYT3JzNmt6Q2V5dlc1MkMzZ3REYWFqbVZ6azllSkRpb1ZsQjFVc3FGOW5YMjhHRWg2aVNfVlRJREMtekxQM1ZEbWE4eWJqLWhacjlVelFBWVNlTHJxY0lxSWcwWHQ0ZFpkZEExZ2FKSHdtY2doRWRNWmdxQ3hZb9IB3AFBVV95cUxOcHI4RVlnTzdPYVZMV1d6ZjdhVzBkRmdaMldYN0tNZlZ2MFhqLVR5ME5DM0FCRDl4VjN6cHgybUpZQzhHNjJBbDFQOEZyRkVJeXVvbmdfWDlQdURweTU5MWNoVnJXREJ3aWVOUjRIaXMxLTY4LXYwdWVBb21WeHJOa280UVI2YjgwbG81TURPa0xmQ09ycUl1OU1sQ01YUHU2V3Q2ci1Wa0plZ0QzWF9mdC04bmhtdkQ1QVRLcWk5bXRIY09ULU5RNUUwQkliVWFCdFNoODRQcnlHUjc2?oc=5",
    "source": "India Today",
    "summary": "",
    "image": "",
@@ -344,7 +409,7 @@
   },
   {
    "title": "Shah Rukh Khan To Collaborate With Jailer Director Nelson Dilipkumar For His Next Film: Report",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnBNNnU3SXpuVlo4N05oZHBpSzVUM2dPV2hPNzgwZXp0M2szUHJadF9PSm0zdzFQZ0E0ZjE5Q1hhMWNzYkJNdUdlSHV3eDlKbE1MbW0zWlpNZUtBRnlLR0VoNDN4a2psMU1EaHJOempJVWEyOFdTSjRnX0dPbDE5UUpXdXhKZXR4OFVPeXdpb2pEX1RZTWpOdXFYQ19KZHd5V2xTeklrQzRtbFR5bVhKR1dLa1otZ0xwc0tKakJ5YjFXUHhRMkRmVkEtbTl6dWpyMU9N0gHbAUFVX3lxTE5BaVBXMFYzVGdWaVBnTXB5YmlSQVZyTGJ0VUdabGJIUFpzbkVVVHN3WEVCNEZMSjNLSXVvVE1mZmg2Mng3RG94NkU5bEM5TzJqXzluUGRxVGZYWUlVWTFtTmFLT2xEcE1ialAxWWVUYzhuZVptOThSTWZZM1ZyVmJXbWNsSXY5b0VKdzdnRnR0V096SFFNSDZteXN6T05VMWV0eUZsRnVIUFZob3FTY1ZwanNfMXdjWnFTY3VZdWY5M0hHMW1rQ2lwUVdHYkNHZFNVUEl6d2FJOHBEdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOczdlanNXQ1RIR3V6b1Z1LVdiczhGQ2VVS0t4WXlJN1VaS1RQMENLaF9iZWN5d25MSExEWUF6OWRTWkFrTG9oc0dEeGdDQ3VLd3J6Y3VpRVk3U2lrQ3JCT0FraG1YeldqN3JrSXBKZkZmY1hLNmh2ajVjdjB3Vjd4STVrazVobm44WEk4M3R4TjNJTU1ydTBtaTZURkR4elVGWFRzSmFJc3FBNzBFNVhkNVZ4dXAzTWRHLTQxUXRPZW1OYTlGeDZiRGxtNGxvNS1Ma3JhVTRzTXNQN2tVc3Vhd2dmTnpLeThFdHJIcHRTMGZvNThiUFVMTFJOa29TUDhRWjV5SzI3cnU2dDhYY3p4anBmeHdsbG1vOWdmdXZSb0FhVHNDWXdQUkZyMzVHbkRvSlNza3kzeUhzcXRo0gG8AkFVX3lxTE5zN2Vqc1dDVEhHdXpvVnUtV2JzOEZDZVVLS3hZeUk3VVpLVFAwQ0toX2JlY3l3bkxITERZQXo5ZFNaQWtMb2hzR0R4Z0NDdUt3cnpjdWlFWTdTaWtDckJPQWtobVh6V2o3cmtJcEpmRmZjWEs2aHZqNWN2MHdWN3hJNWtrNWhubjhYSTgzdHhOM0lNTXJ1MG1pNlRGRHh6VUZYVHNKYUlzcUE3MEU1WGQ1Vnh1cDNNZEctNDFRdE9lbU5hOUZ4NmJEbG00bG81LUxrcmFVNHNNc1A3a1VzdWF3Z2ZOekt5OEV0ckhwdFMwZm81OGJQVUxMUk5rb1NQOFFaNXlLMjdydTZ0OFhjenhqcGZ4d2xsbW85Z2Z1dlJvQWFUc0NZd1BSRnIzNUduRG9KU3NreTN5SHNxdGg?oc=5",
    "source": "NDTV",
    "summary": "",
    "image": "",
@@ -371,16 +436,6 @@
    "published": "2026-12-30T12:58:05+00:00",
    "ts": 1798635485.0,
    "category": "box-office"
-  },
-  {
-   "title": "Ajith Kumar’s Gladiator trailer shows car catching fire, wife Shalini on race-day nerves",
-   "url": "https://indianexpress.com/article/entertainment/tamil/ajith-kumars-gladiator-trailer-shows-car-catching-fire-wife-shalini-on-race-day-nerves-11027132/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Gladiators.jpg",
-   "published": "2026-12-30T12:48:52+00:00",
-   "ts": 1798634932.0,
-   "category": "trailers"
   },
   {
    "title": "From 'Irundu Vaanam' to 'Dorothy': 2026 belonged to these Kollywood gems",
@@ -423,26 +478,6 @@
    "category": "buzz"
   },
   {
-   "title": "Root teaser: Gautham Ram Karthik and Aparshakti Khurana faceoff in a fight beyond space and time",
-   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/root-teaser-gautham-ram-karthik-and-aparshakti-khurana-faceoff-in-a-fight-beyond-space-and-time",
-   "source": "Cinema Express",
-   "summary": "On Wednesday, the teaser for Root was released online, by Dhanush. Aparshakti Khurana is making his Tamil debut with the film, which stars Gautham Ram Karthik in the lead. Root is written and directed by debutant Sooriyaprathap S. The teaser hints at Gautham's character…",
-   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-30/34ft73zl/Root-Gautam-Karthik-Aparshakti-Khurana.png",
-   "published": "2026-12-30T12:03:07+00:00",
-   "ts": 1798632187.0,
-   "category": "trailers"
-  },
-  {
-   "title": "Irandu Vaanam shows 254% growth, earns Rs 54 cr; Mamitha Baiju eyes Rs 1,000-cr year",
-   "url": "https://indianexpress.com/article/entertainment/tamil/irandu-vaanam-254-percent-growth-earns-rs-54-crore-mamitha-baiju-rs-1000-crore-year-11026783/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Irandu-Vaanam.png",
-   "published": "2026-12-30T11:53:52+00:00",
-   "ts": 1798631632.0,
-   "category": "buzz"
-  },
-  {
    "title": "கட்டிலில் கரன்ட் வைக்கிற சீன் உண்மைச் சம்பவம்.. ’இரண்டு வானம்’ இயக்குநர் ஓபன் டாக்!",
    "url": "https://tamil.filmibeat.com/interview/director-ramkumar-reveals-irandu-vaanam-current-shock-situation-scene-is-based-on-real-incident-189145.html",
    "source": "Filmibeat Tamil",
@@ -453,24 +488,24 @@
    "category": "buzz"
   },
   {
-   "title": "Dhanush’s brother Selvaraghavan announces divorce from second wife Gitanjali",
-   "url": "https://indianexpress.com/article/entertainment/tamil/dhanushs-brother-selvaraghavan-announces-divorce-from-second-wife-gitanjali-after-15-years-11027015/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Dhanushs-brother-Selvaraghavan-announces-divorce-from-his-2nd-wife-Gitanjali-Raman-after-15-years.jpg",
-   "published": "2026-12-30T11:29:34+00:00",
-   "ts": 1798630174.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Anirudh Ravichander vs Vishnu Edavan — Box Office Comparison",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YRWdWOFhFaEpOSTI5MURDcWU0R2ZnR0VQTWNCcDdPZVUybWhycW9fdkNzdE9ybnBhNU5KemktMWtrbGt5emxrbExrOXJZOE16REpBSWZVMXp5aWxTLUl1WlE4MVFYUkhUbzQ4LTlaZy1sd092Skc4?oc=5",
-   "source": "Sacnilk",
+   "title": "Ajith Kumar's documentary 'Gladiators' offers glimpse into his life beyond cinema",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYTdRc1RCY2JYNTFqaWltdHdGY0lGazYyZ3cza1dDTThwOWpUOE1rclBVRlVUYjBJR3BqeHA2SkQ2WmNnMU9YdGJKOXNyUjFJS24zUnVzbXNKSndScWZjT3lJM093V0M2eHZ0d0UtajRScEhuaVM4RUZpdS13dDhOU09LU1ZnRlkwMWZEbVg2ZXFHR2F2M05sY3V1dEl3bHBSbDdMODlLQVdtaDhoaWJ1TTQ1d3ljVTFzcUQ2Sktn?oc=5",
+   "source": "www.indiagazette.com",
    "summary": "",
    "image": "",
-   "published": "2026-12-30T11:26:17+00:00",
-   "ts": 1798629977.0,
-   "category": "box-office"
+   "published": "2026-12-30T11:51:00+00:00",
+   "ts": 1798631460.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Train OTT Release: Vijay Sethupathi’s Film Eyes a Pongal Arrival",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdHctT0Y2SE9SOVR6QW5fS0RLODA5ZlpDNHU1R1pGQ3JJdFZNaWNMRzdXZkpqY1RTWnQtaVVWVkdubUcxeU5UeUo1SWRBVFcwNVp5dmpfNDNuWktzZzRXTE1IR01FODRkWUlLRW9ZemRyV2VmXzN4azh6ZnVvWnlVVVRVd0VyWVB3RHpYeDNqSXJaMzgzdkt5UUtKUXRmdTFMOWtUd9IBrAFBVV95cUxNaE5VTy0wbjR2ekhmUThHVVNZR195RkNvYUlRUDh4OVBFMFh1LThUUnNnZkp6SFpfMUR2U1psRlU1Y2tXLWpkMVZfVjFrcmZGbnE2MTJZaC1xTVQ3aXlqWkY3SmlReThhTTVBWHNlbHJNUVJLOF9tQV9sQ3IxVkE1ak1aZWZTWUppNFpKR0hVV242aW5iVW1MUUhyMGJhQllJUlNUb0U5SzV4OUxH?oc=5",
+   "source": "123telugu.com",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T11:32:00+00:00",
+   "ts": 1798630320.0,
+   "category": "ott"
   },
   {
    "title": "Top 10 Best Tamil Movies of 2026: Dorothy, Baththa, Scene and Where to Watch Them",
@@ -603,16 +638,6 @@
    "category": "buzz"
   },
   {
-   "title": "This Tamil movie just beat SRK's 'King' at box office",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU05nVlNKdkM0b3NWWlBBZC1JVFVhcExSRDd2bFdMOUJvakgwS1JNenRlUHppZHRON1Mzemp6SjVwSzIzazB2eUlpdlViZGlEbkk0U05oQVRxZTJHZ0FDcC1PcGpaUHU1RENSbk9FMmJkNG50N1NSMmFiNGFLaXcwbGFvTnNhbFBfSkxSOHFpSXkxYVp6eDRmdQ?oc=5",
-   "source": "NewsBytes",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-30T08:52:38+00:00",
-   "ts": 1798620758.0,
-   "category": "box-office"
-  },
-  {
    "title": "Irandu Vaanam Box Office Beats Leo With 4.43 Lakh First Tuesday BMS Sales, Ranks Third Among Tamil Films",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN00zSkNpbk5DbEgzaWhYek9xb3hNZGJ6OFI2bFRXV3BiVzZTTC1mTlN2Ylo5WGYzQS1LdlYyZ1dTNkdQNW1QSTBkakdyOU05NUZnRlRHUTNjMlJITWRxRUd1eElmSzMtMFc5bGtIRGkyaS1DNW84dnpGM3dOT25aTUdjcG5idXBPMUJ1LUQ5R3hTZzN4eElTN25iUjZlaFFXeGhCYkZKOXNjZ2V5cjR1YmdJZXljelFRbXlEc2Fad01SMkpoM0RqQWtqSQ?oc=5",
    "source": "Sacnilk",
@@ -638,8 +663,8 @@
    "source": "The Times of India",
    "summary": "",
    "image": "",
-   "published": "2026-12-30T08:17:38+00:00",
-   "ts": 1798618658.0,
+   "published": "2026-12-30T08:17:00+00:00",
+   "ts": 1798618620.0,
    "category": "music"
   },
   {
@@ -691,6 +716,16 @@
    "published": "2026-12-30T07:36:48+00:00",
    "ts": 1798616208.0,
    "category": "buzz"
+  },
+  {
+   "title": "Train OTT Release: Netflix Or Prime? When And Where To Watch Vijay Sethupathi's Thriller Online",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQktOZTQ5LUpGcW1ZNU5NaDhrY1FQREcxT0J6RHM4Tlp2OEQwT2xkTWRwYWtTMlYwQjBWOGJPODRMazBCb0tWNUR0RXVkWHhIbEpUV2FheTlSV1prUzRWRGpMcGt6WDlUU1hfaTlHUzBqQ1BVcldwdGdCN0UzTTlDbkpmc0ZhYmFXak83WnRQT08zQVNaci1TczVIT3FiZDJfTHpPcGY4N0pyOFhNLV9NeE5wOVpkSUlPTWxncXM3VQ?oc=5",
+   "source": "MenaFN",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T07:30:14+00:00",
+   "ts": 1798615814.0,
+   "category": "ott"
   },
   {
    "title": "Tamil Cinema 2026: An incredible turn-around",
@@ -773,7 +808,7 @@
    "category": "buzz"
   },
   {
-   "title": "Irandu Vaanam vs Tamil Cinema's Biggest Recent Sleeper Hits",
+   "title": "Irandu Vaanam vs Tamil Cinema's Biggest Recent Sleeper Hits | Kollywood News",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM0xRVl9CZlRwcnlTM1llOWZnckluV2lEamZrM1M4ZC01OHZSM194VFNsWWlKdV9iMFpWTFl6Wjl4TnFzS05yWWNmSHhTNUl3ZlBuM2tvelR6b1Q4azllbHVzZXBDc2RybHdpLTdtbzVzZ0Y0QmpicVVHN2kwbmVteksxZUo4ZUlnZmZPY2xseFk?oc=5",
    "source": "Sacnilk",
    "summary": "",
@@ -823,16 +858,6 @@
    "category": "buzz"
   },
   {
-   "title": "'Manikanda’ Spotlights Malaysian Talent In Kollywood",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfdXQ2eGFYaXNHd2VFTlJCUnpWU3ZQSl9SUmxSMFhpNVNvUnd5c1U4THN4WlJFcWlHbHZ0VmdoS04tV2ZEVHRUOURIMllXeUpheTBadzY1bU5jSHBvUFhnZkVR?oc=5",
-   "source": "Bernama",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-30T05:08:28+00:00",
-   "ts": 1798607308.0,
-   "category": "buzz"
-  },
-  {
    "title": "மாதவிடாய் மாசா மாசம் வர்றதுதானே.. உனக்கு மட்டும் என்ன வலி? பெண்களின் வலியை பேச வைத்த இரண்டு வானம்!",
    "url": "https://tamil.filmibeat.com/news/women-celebrate-irandu-vaanam-for-talking-about-menstrual-issues-189111.html",
    "source": "Filmibeat Tamil",
@@ -871,6 +896,16 @@
    "published": "2026-12-30T04:04:55+00:00",
    "ts": 1798603495.0,
    "category": "box-office"
+  },
+  {
+   "title": "New Tamil, Telugu OTT Releases This Week (December 28-Jan 3): ZEE5, Netflix, JioHotstar Host 5 Shows And Films",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRmI5RENScjdnQ0sxVTBvY0kzYW9Ka0pyc2dvdWtpUmR1aFBRZjRQTFBINllqUnFEOEk5d0I5LW9SVkZlTHNrRGE5aG93d3FrbV9yLTdOd25ydHVtdXp1U1JKb0Z0TmZNZHVqQ051bDRjRnpENnNyOG52WEtONEtxWTV5dXJnaFYxSDJRNkpSeVN6MHE5ZHFFWlVxY25pN3RZUGdpT25SWVVYZW1UVDJSdmNxeEdHN1hRRTRJcTRRaUFXNnp6VGRTVzhUMkdTVW52YzU1T25sT3NCVGl2SHZwOEJodGRJb3hMLVdxVE1pRnYzemRaZkN30gGEAkFVX3lxTE1sQUZwa0hrRmhHVzVWQmROVWEzd3FVSEJwYXNCa3NPcWNJUl8wNU53ZUFkYlJHZ2NQVGhwRklWVE55SlNVS1pQS2FPZmpPSTlBR3BRNE11N2Jad3ZVdlY4QWVtV25HVnZ2cXM2MXNLc3prUE5DSGFlTXoyRDdiVXo5QnpNbU1vMUJwckxjVkZxczBOcEV5dnhFZVFWYVByLWg1dGpVWENfMDBqaWFKU1FZdjN3dU1Yd1Q3XzQ1UzFFYzR0MUppYXh6WV9sWTJSWnF3Qm42OE9ZQ0J6YXFRWm44ekE5M2tXUUtGUmJHczFhdDNYdzVOMWFfS1dwR3BydDNVVC0x?oc=5",
+   "source": "Esquire India",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T03:37:03+00:00",
+   "ts": 1798601823.0,
+   "category": "ott"
   },
   {
    "title": "சிம்புவைத்தான் கல்யாணம் செய்வேன்.. டி.ஆரிடம் மாப்பிள்ளை கேட்ட நடிகை.. எஸ்டிஆர் ஓகே சொல்வாரா?",
@@ -933,14 +968,14 @@
    "category": "buzz"
   },
   {
-   "title": "Kamal Haasan reveals why he, Rajinikanth stopped working together 45 years ago: ‘Brought us stardom’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/kamal-haasan-reveals-why-he-rajinikanth-stopped-working-together-45-years-ago-brought-us-stardom-11025632/",
-   "source": "Indian Express",
+   "title": "Irandu Vaanam OTT release update: When and where to watch Vishnu Vishal and Mamitha Baiju's Tamil romantic",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPX3ZoclJzLTNEaWR5dXdqOEJCM0phTWE5Sjh3NVZqRG1qN0FqdHFZdUZRS2plaGF6bVZIM0NYaXk4SmppUnNQRlhydER2N0x5ekY3N2xKTFp4YmprV3lOTUlZSnRYRnU3REdvWGNBa1JaSEt3SnA1ckR1R0M2NXVESURDU1IwRXU5UDYxekZIc2p2NTRoZDVWeE1rMVFZQVJXNWQ0eF90QWNuSWdlcXN3SF9EVzJzbGM2cC0xeThnS09nejlSNHJjQmlGWHFSaWVJN1kwRURZQWlYSjl1YWVxNWlUeG5XNXZKTXJHQ3hlQ0JWMXdxbXVBbW5XMUhTbXBublkzTG9OeU5TTE1JSWRIZUxhMUxuRTcz0gGeAkFVX3lxTE43Ujd2RGxOU2wtNEdGX0twTUJwTWthYjdhMmpmMkJnZ0pPaTA3andTSTZaMWpiSVkyUDctRFZKRVVNLVBhNHNOQ3c2ajJFRGVSMjU5UU5aTmdWWHNGWmNITTI3alNWWnhFRjJFeUozZGx2YnI3d1ZCdXVnWGx4U1d0UHV1ZDZ0dDhFUmpweHAwY3ZWaTFtUTJuTVV5eHVTUU9ObTVqQUVXbFFkVWlueF9oRUY4Z1pob3RaRDRxSnJ3ZExDQkRCWWMwWUp2ejBKZFUteVNkTEJhaHdPZklyVFN1aWs5Y3FTTFdHUHNpc3ZFT3FpRFEtOV9tb2I1RXA4RC04SDAzWHoyT0tVZXJTc1RuaVN6VklGLW1nc2NwZ0E?oc=5",
+   "source": "The Economic Times",
    "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/kamal-haasan.jpg",
-   "published": "2026-12-29T11:51:53+00:00",
-   "ts": 1798545113.0,
-   "category": "buzz"
+   "image": "",
+   "published": "2026-12-29T12:24:05+00:00",
+   "ts": 1798547045.0,
+   "category": "ott"
   },
   {
    "title": "Train Box Office (Closing Collection): Vijay Sethupathi’s Film Recovers Just 22% Of Its Budget, Ends As A Flop!",
@@ -951,6 +986,16 @@
    "published": "2026-12-29T11:46:40+00:00",
    "ts": 1798544800.0,
    "category": "box-office"
+  },
+  {
+   "title": "4 Malayalam and Tamil OTT Releases This Week: From Jayasurya’s Mayan: Chapter 1 to Arya’s Hello Kadhal",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVUE1MXI0Tk92V01uUFNoRzNLUFdjUlF1OXFDem1GSHV6QkhxQ0VXeXVFemZseWN3SFFGblUzcFpScGk4QXI4bWtoUHdxQy02YU5oSzdmSDlKZTQ4cGdtbFlxV3lQYzI5X29sa1JxZGVfY1VOcDRFZ3gzZ2FiYWN1V3VSb0tzN3dNV1NGNWZYTTkyM1BzY2xZc21TenpSUU5vb3drMVE0WVhaQlFJcm4wV0xLZUZfWTFkUTZuMGtfSF9HNkVBNmEyWXJjRFY1ZndWRmxQbzBnTQ?oc=5",
+   "source": "IIFA",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-29T11:01:59+00:00",
+   "ts": 1798542119.0,
+   "category": "ott"
   },
   {
    "title": "From 'Jailer 2' to 'Karuppu': 10 biggest Tamil blockbusters of 2026, their box office collections & where to stream",
@@ -1103,14 +1148,14 @@
    "category": "trailers"
   },
   {
-   "title": "Nani praises Vishnu Vishal, Mamitha Baiju film Irandu Vaanam: ‘Worked like magic’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/nani-praises-vishnu-vishal-mamitha-baiju-film-irandu-vaanam-11022472/",
-   "source": "Indian Express",
+   "title": "Iraandu Vanam box office day 1: Vishnu Vishal, Mamitha Baiju's Tamil film opens on a decent note, mints Rs",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNTzdyTnFjT1dFUi1USDNUN2txQTFES1B1OGRuN0JNVlNoNHR2OTRnakY3V19yMGZNd1VlbkZWUU5EYV9vMkVLY1J3anNKekp4d1lQUkJCbzhhS2MtbTB0Sy01RmxtemYzRzBVajlJdGw0RDJUWVJCd0pHZEdBT2lOYkQ4TGJFR1pMdmdmMmxUNExyOFBnY3JPeEN0ZTRWYTdNalQwUUhlZm5pWDVwTFpSSVB2ZThSTGZ6RWVtWExEa2ZlQ2hScU1OVVBtRXpLSl93QUNFaFA2akF5QTE0NC03Q2hLbmg3aUhjWTJ0M2VCTjJMMzl6ZWh2T1BaVXhTSEEyZ21HZW10aFhRTzJhRF9DcjRKQWRRNVdtZFHSAZ8CQVVfeXFMTmlnN0ZUZXB3ZlFqYWI5M0NOWnViaXNnaDJicU5QLXdOUUlELXNocVM5cGhZc0NhUVAtUHE3OW1PM21yc0w5ZWhTVG9SN0VYSGprSWZQTHJITENxRVZDT0RnRUhOcGxad2ZZcm9xQmFHLXFhNW1OV19LT1Z4UlhPa29reHFxVEN1dWZlcGxFMjEyX28wSk1fb0d1WGNJOTNTbnluTmw3SGJkb256azV2OWlsVzBzT2xCNnJpYzFXZFZtSFJ4dUN4U3ViRkpSUFl1aWtoQVJYS3lRMy1JbnU3YnliU3lCdVh6TVNlTUZ3TDY1cjUzcTNNZE9mVUdySTdRMlcwMUtDSlF6Wk9QdnpMbVVvS3lKMXhuMXkwTE9qbUU?oc=5",
+   "source": "The Economic Times",
    "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/MixCollage-27-Dec-2026-09-47-AM-506.jpg",
-   "published": "2026-12-27T05:41:54+00:00",
-   "ts": 1798350114.0,
-   "category": "buzz"
+   "image": "",
+   "published": "2026-12-26T06:11:52+00:00",
+   "ts": 1798265512.0,
+   "category": "box-office"
   },
   {
    "title": "'Asareeri' tamil movie trailers",
@@ -1131,16 +1176,6 @@
    "published": "2026-12-24T16:30:00+00:00",
    "ts": 1798129800.0,
    "category": "reviews"
-  },
-  {
-   "title": "Asareeri trailer: Fahadh Faasil is at mercy of a mysterious caller in C Prem Kumar’s thriller",
-   "url": "https://indianexpress.com/article/entertainment/tamil/asareeri-trailer-fahadh-faasil-is-at-mercy-of-a-mysterious-caller-in-c-prem-kumars-thriller-11020067/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/faasil.jpg",
-   "published": "2026-12-24T15:49:08+00:00",
-   "ts": 1798127348.0,
-   "category": "trailers"
   },
   {
    "title": "Titanic Tamil Movie on Sun NXT: Cast, Story and the 9-Year Delay",
@@ -1171,216 +1206,6 @@
    "published": "2026-12-24T11:18:59+00:00",
    "ts": 1798111139.0,
    "category": "casting"
-  },
-  {
-   "title": "Moonwalk (2026) Tamil Movie | Trailer, Release Date & Songs",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlbS01TVNlMUR3SHVIcWFnTU95SjhnUGllNnhmRlhCTEt5RGJDTnFNbXpjakl0YmpPNGxOY1N4UkZaQ25PSnppckR3NzlQa2hjcGw4NHZMLWswRWd6alVB?oc=5",
-   "source": "Behindwoods",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-24T08:00:00+00:00",
-   "ts": 1798099200.0,
-   "category": "music"
-  },
-  {
-   "title": "Moonwalk X Review: What Audiences Are Saying About Prabhudeva And Yogi Babu's Musical Comedy Film",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzFBTTBXX2dXM2VLWnpvWEhSSUNCb0ZtTkkyR1UtZWY2T3NjRUZINUloSHNNNUNNckNFVGp6RFFfejFneW9DbDJZN2s4dm9TWHNIRW9xbFB0UGJmVGFKc05xZWg3dmRUMUx3X1BadjlyeEY1Y1hqQ2MzS0U4b3BndjFscm9ianY1TlRjaTIyOXJMOXlFMFNKbW9WODhBRloxVW0yRUlrbFlVam1jTmp6eTlHTnhBUGVHRHZSeXczSnl1UFYzNEFSMG9kVGlVdXhIZEZMb3E0QzdaNGNa?oc=5",
-   "source": "Filmibeat",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-24T04:37:21+00:00",
-   "ts": 1798087041.0,
-   "category": "reviews"
-  },
-  {
-   "title": "Kaali Movie | Kaali 2027 Tamil Movie | Kaali Tamil Movie: Release Date, Cast, Story, Ott, Trailer, Photos, Videos",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UX0JWSHRtc1YyYUdFMmRsMTUzU0FKMW9nX2laOTQ1Z2pHZlh6QTNuNkxaRjZ3WjNzbGhkbEVoYU5Ic0hvVjQ0Wk5BTktWczgxekxLOUJEeG9DbXp6dkE?oc=5",
-   "source": "Filmibeat",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-23T08:00:00+00:00",
-   "ts": 1798012800.0,
-   "category": "ott"
-  },
-  {
-   "title": "AR Rahman recalls K Balachander’s short temper, reveals how music calmed him down",
-   "url": "https://indianexpress.com/article/entertainment/tamil/ar-rahman-recalls-k-balachanders-short-temper-reveals-how-music-calmed-him-down-11017022/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/A-R-Rahman.jpg",
-   "published": "2026-12-22T17:11:58+00:00",
-   "ts": 1797959518.0,
-   "category": "music"
-  },
-  {
-   "title": "Rs 836 cr Jailer 2, Suriya’s hat-trick, indie winners: 2026 rewrote Tamil box office rules",
-   "url": "https://indianexpress.com/article/entertainment/tamil/rs-836-cr-jailer-2-suriyas-hat-trick-indie-winners-2026-rewrote-tamil-box-office-rules-11014712/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Tamil-cinema-1.jpg",
-   "published": "2026-12-22T02:43:55+00:00",
-   "ts": 1797907435.0,
-   "category": "box-office"
-  },
-  {
-   "title": "Kamal Sridevi teaser: Prabhu Deva and Simran reunite as childhood sweethearts, watch",
-   "url": "https://indianexpress.com/article/entertainment/tamil/kamal-sridevi-prabhu-deva-and-simran-reunite-as-childhood-sweethearts-11015355/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Kamal-Sridevi.jpg",
-   "published": "2026-12-21T14:45:08+00:00",
-   "ts": 1797864308.0,
-   "category": "trailers"
-  },
-  {
-   "title": "Bigg Boss Tamil 10 winner: TTF Vasan wins Vijay Sethupathi-hosted show; Jason Kaushi is runner-up",
-   "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-winner-ttf-vasan-wins-vijay-sethupathi-hosted-show-jason-kaushi-is-runner-up-11013954/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/TTF-Vasan-wins-Vijay-Sethupathi-hosted-Bigg-Boss-Tamil-Season-10-Jason-Kaushi-is-runner-up.jpg",
-   "published": "2026-12-20T17:41:46+00:00",
-   "ts": 1797788506.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Bigg Boss Tamil Season 10 Winner LIVE Updates: TTF Vasan named grand champion; Jason emerges as runner-up on Vijay Sethupathi’s show",
-   "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-finale-winner-live-updates-vote-result-vijay-sethupathi-11013357/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/bigg-boss-tamil-10-winner-is-ttf-vasan.jpg.jpeg",
-   "published": "2026-12-20T09:31:42+00:00",
-   "ts": 1797759102.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Bigg Boss Tamil 10 Winner is Lakshmi Priya, reveals SCREEN poll",
-   "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-winner-is-lakshmi-priya-reveals-screen-poll-11012864/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Bigg-Boss-Tamil-Season-10-Winner.jpeg",
-   "published": "2026-12-20T05:35:00+00:00",
-   "ts": 1797744900.0,
-   "category": "buzz"
-  },
-  {
-   "title": "How women redefined Tamil cinema’s action star template in 2026",
-   "url": "https://indianexpress.com/article/entertainment/tamil/how-sai-pallavi-samantha-nazriya-redefined-tamil-cinemas-action-star-template-in-2026-11009808/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/women-in-action-2026.jpg",
-   "published": "2026-12-18T02:37:08+00:00",
-   "ts": 1797561428.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Anirudh Ravichander meditates, performs ‘seva’ in Rishikesh after glamorous wedding",
-   "url": "https://indianexpress.com/article/entertainment/tamil/anirudh-ravichander-meditates-performs-seva-rishikesh-glamorous-wedding-kavya-maran-11008450/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Rishikesh_7678f8.jpg",
-   "published": "2026-12-16T11:46:47+00:00",
-   "ts": 1797421607.0,
-   "category": "music"
-  },
-  {
-   "title": "Jyotika says Scene broke Tamil star cliches with no songs, climax action; jokes about Suriya’s pay",
-   "url": "https://indianexpress.com/article/entertainment/tamil/jyotika-says-scene-broke-tamil-star-cliches-with-no-songs-climax-action-11006911/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/jyotika-scene.jpg",
-   "published": "2026-12-15T12:36:16+00:00",
-   "ts": 1797338176.0,
-   "category": "music"
-  },
-  {
-   "title": "Asareeri teaser: Fahadh Faasil and 96 fame C Prem Kumar film is unnerving, watch",
-   "url": "https://indianexpress.com/article/entertainment/tamil/asareeri-teaser-fahadh-faasil-and-c-prem-kumars-next-is-unnerving-11005532/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/fahadh-faasil-asareeri-teaser.jpg",
-   "published": "2026-12-14T15:01:44+00:00",
-   "ts": 1797260504.0,
-   "category": "trailers"
-  },
-  {
-   "title": "Tamil actor-director Bharath JS dies of suspected cardiac arrest in theatre",
-   "url": "https://indianexpress.com/article/entertainment/tamil/tamil-actor-director-bharath-js-dies-of-suspected-cardiac-arrest-in-theatre-11003462/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Bharath-JS.jpg",
-   "published": "2026-12-13T03:25:17+00:00",
-   "ts": 1797132317.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Kamal Haasan wishes ‘superhuman’ Rajinikanth on his birthday, calls him a ‘dear friend’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/kamal-haasan-wishes-superhuman-rajinikanth-birthday-dear-friend-11002531/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Kamal-Haasan-Rajinikanth.jpg",
-   "published": "2026-12-12T06:13:31+00:00",
-   "ts": 1797056011.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Pa Ranjith refused to back down amid Makkal Kaavalan CBFC row, crew offered to restore film for free",
-   "url": "https://indianexpress.com/article/entertainment/tamil/pa-ranjith-refused-to-back-down-amid-makkal-kaavalan-cbfc-row-crew-offered-to-restore-film-for-free-11001589/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Makkal-Kaalavan-1.jpg",
-   "published": "2026-12-12T02:37:41+00:00",
-   "ts": 1797043061.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Beyond style and stardom: Why Rajinikanth can still be Tamil cinema’s most convincing villain",
-   "url": "https://indianexpress.com/article/entertainment/tamil/rajinikanth-can-be-tamil-cinemas-most-convincing-villain-11001469/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Rajini_c02c24.png",
-   "published": "2026-12-12T02:36:37+00:00",
-   "ts": 1797042997.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Shashi Tharoor slams CBFC for muting Ambedkar’s name in Makkal Kaavalan: ‘Ridiculous’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/shashi-tharoor-slams-cbfc-for-muting-ambedkars-name-in-makkal-kaavalan-ridiculous-11001345/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Shashi-Tharoor-on-Makkal-Kavalan.jpg",
-   "published": "2026-12-11T10:02:50+00:00",
-   "ts": 1796983370.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Vijay attends Nobel Peace Prize ceremony as Navi Pillay receives prestigious honour, see videos",
-   "url": "https://indianexpress.com/article/entertainment/tamil/vijay-attends-nobel-peace-prize-ceremony-as-navi-pillay-receives-prestigious-honour-11000309/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/vijay-pillay.jpg",
-   "published": "2026-12-10T16:55:51+00:00",
-   "ts": 1796921751.0,
-   "category": "buzz"
-  },
-  {
-   "title": "After 2026 hat-trick, producer calls Suriya biggest Tamil star after Rajinikanth, Kamal Haasan",
-   "url": "https://indianexpress.com/article/entertainment/tamil/after-2026-hat-trick-producer-calls-suriya-biggest-tamil-star-after-rajinikanth-kamal-haasan-11000300/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/suriya44.jpg",
-   "published": "2026-12-10T14:51:35+00:00",
-   "ts": 1796914295.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Rajinikanth denies rumours about being considered for President of India: ‘No truth’",
-   "url": "https://indianexpress.com/article/entertainment/tamil/rajinikanth-denies-rumours-president-of-india-no-truth-10999491/",
-   "source": "Indian Express",
-   "summary": "",
-   "image": "https://images.indianexpress.com/2026/12/Rajini.png",
-   "published": "2026-12-10T06:50:28+00:00",
-   "ts": 1796885428.0,
-   "category": "buzz"
   }
  ]
 }
