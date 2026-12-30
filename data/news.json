@@ -1,12 +1,13 @@
 {
- "generated": "2026-12-30T01:13:45.157953+00:00",
- "count": 97,
+ "generated": "2026-12-30T07:56:09.212273+00:00",
+ "count": 95,
  "sources": [
-  "Bollywood Hungama",
   "Bollywood…",
   "Cinema Express",
   "DT Next",
   "EkSukoon",
+  "Erithazhal News",
+  "Esquire India",
   "Filmibeat",
   "Filmibeat Tamil",
   "Gulte",
@@ -14,35 +15,32 @@
   "Howl.Link",
   "IIFA",
   "IMDb",
+  "IOL",
   "India TV News",
   "IndulgExpress",
   "Kerala TV",
-  "LiveChennai",
   "M9.news",
   "Mathrubhumi English",
-  "Moneycontrol.com",
+  "Mena FN",
   "Movie Crow",
-  "NDTV",
-  "NDTV Profit",
-  "NYOOOZ",
   "Only Kollywood",
-  "Outlook India",
   "Pinkvilla",
   "Sacnilk",
   "TechPana",
   "TechnoSports Media Group",
-  "The Daily Jagran",
+  "TeluguOne",
   "The Economic Times",
   "The Hindu",
   "The Hollywood Reporter India",
   "The Statesman",
   "The Times of India",
   "The Week",
-  "TheCommuneMag",
+  "Times of India",
+  "behindwoods.com",
   "peepingmoon.com"
  ],
  "images": {
-  "total": 35,
+  "total": 44,
   "scraped": 24
  },
  "feeds": [
@@ -52,7 +50,7 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.11
+   "seconds": 0.13
   },
   {
    "name": "News18",
@@ -60,15 +58,15 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.15
+   "seconds": 0.12
   },
   {
    "name": "Cinema Express",
    "url": "https://www.cinemaexpress.com/feed",
-   "items": 0,
+   "items": 4,
    "ok": true,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.31
   },
   {
    "name": "Hindustan Times",
@@ -76,7 +74,7 @@
    "items": 6,
    "ok": true,
    "error": null,
-   "seconds": 0.24
+   "seconds": 1.03
   },
   {
    "name": "Indian Express",
@@ -84,15 +82,15 @@
    "items": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.08
+   "seconds": 0.06
   },
   {
    "name": "The Hindu",
    "url": "https://www.thehindu.com/entertainment/movies/feeder/default.rss",
-   "items": 5,
+   "items": 6,
    "ok": true,
    "error": null,
-   "seconds": 0.09
+   "seconds": 0.37
   },
   {
    "name": "Filmibeat Tamil",
@@ -100,23 +98,23 @@
    "items": 24,
    "ok": true,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.12
   },
   {
    "name": "DT Next",
    "url": "https://www.dtnext.in/feed",
-   "items": 0,
+   "items": 1,
    "ok": true,
    "error": null,
-   "seconds": 0.25
+   "seconds": 0.21
   },
   {
    "name": "Times of India",
    "url": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
-   "items": 0,
+   "items": 3,
    "ok": true,
    "error": null,
-   "seconds": 0.31
+   "seconds": 0.11
   },
   {
    "name": "Google News",
@@ -124,7 +122,7 @@
    "items": 12,
    "ok": true,
    "error": null,
-   "seconds": 0.36
+   "seconds": 0.39
   },
   {
    "name": "Google News",
@@ -132,15 +130,15 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.39
+   "seconds": 0.48
   },
   {
    "name": "Google News",
    "url": "https://news.google.com/rss/search?q=tamil+movie+box+office+collection+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "items": 10,
-   "ok": true,
-   "error": null,
-   "seconds": 0.44
+   "items": 0,
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "seconds": 0.42
   },
   {
    "name": "Google News",
@@ -148,7 +146,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.46
+   "seconds": 0.61
   },
   {
    "name": "Google News",
@@ -156,7 +154,7 @@
    "items": 10,
    "ok": true,
    "error": null,
-   "seconds": 0.39
+   "seconds": 0.5
   },
   {
    "name": "Google News",
@@ -164,7 +162,7 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.36
+   "seconds": 0.42
   },
   {
    "name": "Google News",
@@ -172,29 +170,21 @@
    "items": 8,
    "ok": true,
    "error": null,
-   "seconds": 0.42
+   "seconds": 0.5
   }
  ],
  "trending": [
   {
    "term": "Vijay Sethupathi",
-   "count": 9
+   "count": 10
   },
   {
    "term": "Irandu Vaanam",
    "count": 9
   },
   {
-   "term": "Story",
+   "term": "Gladiators",
    "count": 5
-  },
-  {
-   "term": "Cast",
-   "count": 5
-  },
-  {
-   "term": "Vishnu Vishal",
-   "count": 4
   },
   {
    "term": "Rajinikanth",
@@ -205,19 +195,19 @@
    "count": 4
   },
   {
-   "term": "Mamitha Baiju's Tamil",
+   "term": "Releases This Week",
    "count": 3
   },
   {
-   "term": "Office Collection Day",
+   "term": "Ajith Kumar's",
    "count": 3
   },
   {
-   "term": "Kamal Haasan",
+   "term": "December",
    "count": 3
   },
   {
-   "term": "Gladiators",
+   "term": "Dorothy",
    "count": 3
   },
   {
@@ -225,15 +215,363 @@
    "count": 3
   },
   {
-   "term": "Jailer",
+   "term": "Balaji",
    "count": 3
   },
   {
-   "term": "Honest Review Roundup",
+   "term": "Story",
+   "count": 3
+  },
+  {
+   "term": "Cast",
+   "count": 3
+  },
+  {
+   "term": "Aha From January",
    "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "கார்த்திகை தீபம் சீரியல் முடிய போகுதா? என்ட்ரியாகும் மூக்குத்தி அம்மன்.. ஜீ தமிழின் அதிரடி மாற்றம்!",
+   "url": "https://tamil.filmibeat.com/television/zee-tamil-changes-timings-of-popular-serials-189129.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: சினிமாவுக்கு என்று தனி ரசிகர்கள் கூட்டம் இருப்பதை போலவே சீரியல்களுக்கும் தனி ரசிகர்கள் பட்டாளமே இருக்கிறது. இரண்டு மணி நேரம் ஓடக்கூடிய திரைப்படங்களை விட, தினமும் நம் வீட்டு வரவேற்பறைக்கே வந்து குடும்ப பெண்களை மகிழ்விக்கும் சீரியல்களை பார்ப்பதற்கென்றே ஏராளமான ரசிகர்கள்…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/1-65231798616175.jpg",
+   "published": "2026-12-30T07:36:48+00:00",
+   "ts": 1798616208.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Train OTT Release: Netflix Or Prime? When And Where To Watch Vijay Sethupathi's Thriller Online",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQktOZTQ5LUpGcW1ZNU5NaDhrY1FQREcxT0J6RHM4Tlp2OEQwT2xkTWRwYWtTMlYwQjBWOGJPODRMazBCb0tWNUR0RXVkWHhIbEpUV2FheTlSV1prUzRWRGpMcGt6WDlUU1hfaTlHUzBqQ1BVcldwdGdCN0UzTTlDbkpmc0ZhYmFXak83WnRQT08zQVNaci1TczVIT3FiZDJfTHpPcGY4N0pyOFhNLV9NeE5wOVpkSUlPTWxncXM3VQ?oc=5",
+   "source": "Mena FN",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T07:30:14+00:00",
+   "ts": 1798615814.0,
+   "category": "ott"
+  },
+  {
+   "title": "Ivana Marriage - லவ் டுடே இவானா திருமணம்.. திடீரென நடந்து முடிந்தது.. குவியும் வாழ்த்துகள்",
+   "url": "https://tamil.filmibeat.com/heroines/ivana-marriage-love-today-actress-ivana-gets-married-to-rijin-wedding-photos-go-viral-189127.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: பிரதீப் ரங்கநாதன் இயக்கத்தில் உருவான லவ் டுடே படத்தில் ஹீரோயினாக நடித்து பிரபலமடைந்தவர் இவானா. அந்தப் படத்துக்கு முன்பும், பின்பும் பல படங்களில் நடித்திருக்கிறார் அவர். சூழல் இப்படி இருக்க அவருக்கும் ரிஜின் என்பவருக்கும் திடீரென திருமணம் நடந்து முடிந்திருக்கிறது.…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/actr-86871798615675.jpg",
+   "published": "2026-12-30T07:28:56+00:00",
+   "ts": 1798615736.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Tamil Cinema 2026: An incredible turn-around",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazdiOUFCUHRZUXhya0k2ZTdaakZHMWhyWWRRcy1pQWlCSnNCOVVlYWtVVWZWREljajFoVDk1SUo5SUM2TjEyajU3MWk1MnlUWmJKOUx1VGRlb3VxUTZZdVFpTVlNTjVWTFJQQnp6Ujk3OG1EOE9uandsX1FoQzY2THd3Rno2WW1qWE9EcHNLN1pkNkotMWJOeFU0Ym4wZERlX2RB?oc=5",
+   "source": "TeluguOne",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T07:28:30+00:00",
+   "ts": 1798615710.0,
+   "category": "buzz"
+  },
+  {
+   "title": "‘Gladiators’ trailer: Ajith Kumar’s documentary on racing joins Pongal race",
+   "url": "https://www.thehindu.com/entertainment/movies/gladiators-trailer-ajith-kumar-racing-documentary-director-vijay-shalini-pongal-release/article71871622.ece",
+   "source": "The Hindu",
+   "summary": "Directed by filmmaker Vijay, the film is produced by Ajith’s wife and actor Shalini under the banner Golden Trophy Film Production",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/7hm1jl/article71871767.ece/alternates/LANDSCAPE_1200/gladiators%20ajith%20kumar.png",
+   "published": "2026-12-30T07:23:49+00:00",
+   "ts": 1798615429.0,
+   "category": "trailers"
+  },
+  {
+   "title": "‘Gladiators’ trailer: Ajith Kumar’s documentary on his racing journey joins Pongal race",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOElkSWp6RUhnMm0xSnZoQ0JYaFU3d0RxYVZkN21Hd21nWjRpOHlvbUNlLWRXTm04YklTbHRIelNWUXFzQzNlc0RqV2RLVk9US3hLVTlBV2xkSmZ6ejFIRVhQaGR5SVRCaVUwQ1kzcUl2Vm02X1VnZlNkNWZOTmNXZl8ya1ZJa3NVZEFoUFQ1Q0lXNHBMNGJHdWVPaVJQMjBmbmFUeEJxR2FXSnpwd1ktRHJhdHhLU0MtcXVMTk9XSmJBLU0tR1dTektPT1I2dFJIVTJDUG5LT2RWVkI0dFdMMXh0RkZUa00z0gHvAUFVX3lxTE02X3hCUFNRUXBpLVVWUk9zdTNNbjZkQmJsX051V3ZkT2FONXlNUkwzM3RrQ28tTl9UMDllR0wxQ0VWLVBuZW56YjdEbWhmU3JGN3IxOVF6LTVjemwxa1lpLVJfbHUxRF9Ya1FZbW10cE1VRmJFclp1N2dXQjdrUUJabFA5UjRuMWFEM1VheElVNmFHOXgxNExlNWZCX2tQU053c25zX2tiNGpwN0dUdXJKMngwanRmamtNdm5ORldiTGtYeGRtMzRqeWl5Zm5qWnZMUUdUdU1kVnhBajhfUGdmcTlfdzlIbkFTTGdsM3hB?oc=5",
+   "source": "The Hindu",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T07:23:49+00:00",
+   "ts": 1798615429.0,
+   "category": "trailers"
+  },
+  {
+   "title": "தாலி கட்டினால் மட்டுமே திருமணமா? 5 முறை தாலி கட்டிய ஹீரோ.. திருமணம் குறித்து மனம் திறந்த ஷபானா!",
+   "url": "https://tamil.filmibeat.com/heroines/actress-shabana-opens-up-about-her-marriage-189125.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: ஜனவரி 1ஆம் தேதி புத்தாண்டு கொண்டாட்டமாக பல திரைப்படங்கள் திரையரங்குகளில் வெளியாகத் தயாராகி வருகின்றன. அந்த வகையில் மைசா, அர்ஜுனன் பேர் பத்து, ஆசரீரி, மணிகண்டா, நாவோரியா, ரூட் கிளியர் ப்ரோ உள்ளிட்ட திரைப்படங்கள் வெளியாக உள்ளன. இந்தப் படங்களின் வரிசையில் மேரேஜ் ஸ்டோரி என்ற…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/sha1-81531798614464.jpg",
+   "published": "2026-12-30T07:08:03+00:00",
+   "ts": 1798614483.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Ajith Kumar's 'Gladiators' trailer unveils emotional moments of the actor",
+   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/ajith-kumars-gladiators-trailer-offers-glimpse-into-his-racing-journey-unveils-emotional-moments-of-the-actor/articleshow/137161678.cms",
+   "source": "Times of India",
+   "summary": "Gladiators: In Pursuit of Challenges traces Ajith Kumar’s racing journey, including preparation, struggles and international competition. His wife Shalini, children and team members describe his motorsport passion and the risks of racing. Trailer footage shows childhood scenes,…",
+   "image": "https://static.toiimg.com/photo/msid-137161719,imgsize-124064.cms",
+   "published": "2026-12-30T07:00:12+00:00",
+   "ts": 1798614012.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Gladiators trailer: Ajith Kumar's documentary takes a deep dive into his passion for racing",
+   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/gladiators-trailer-ajith-kumars-documentary-takes-a-deep-dive-into-his-passion-for-racing",
+   "source": "Cinema Express",
+   "summary": "On Wednesday, the trailer for actor-racecar driver Ajith Kumar's upcoming documentary feature, Gladiators—Pursuit of Challenges was unveiled . The trailer was previously screened in theatres and is now available to watch on YouTube. It features a testimony from Shalini, Ajith…",
+   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-30/ynrx9pjl/Ajith.jpg",
+   "published": "2026-12-30T06:53:40+00:00",
+   "ts": 1798613620.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Irandu Vaanam and the Rise of Content-Driven Tamil Cinema at the Box Office in 2026",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVkgwR2Jhdi1fekI1dDc0c19mRURMaGFRS2lUZTZqcmpWTWxhRjRpWEhfWWdOb09DNWs1YUp4cEgxRFNnTEdLZHRMR2RrOFdQRFREN2U0MklMdlE4ZXllYjVhcjM0WkpYcU5OSlpoYnllMzJJNUpRM1U2QWtXenlULXFua1lXSUFuUGhOVW9MeUYtaVRpX29kT2dpR3N6ZF9mUWZFYWJ4R2JfV0FTS09YenF3?oc=5",
+   "source": "Sacnilk",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T06:46:37+00:00",
+   "ts": 1798613197.0,
+   "category": "box-office"
+  },
+  {
+   "title": "GOs on appointment of Chief Minister's advisers revealed through RTI",
+   "url": "https://www.dtnext.in/news/tamilnadu/gos-on-appointment-of-chief-ministers-advisers-revealed-through-rti",
+   "source": "DT Next",
+   "summary": "CHENNAI: Government Orders relating to the appointment of two advisers to Chief Minister C Joseph Vijay have been revealed through the Right to Information (RTI) Act, seven months after the TVK-led government assumed office. Former fact-check director Iyan Karthikeyan shared…",
+   "image": "https://media.assettype.com/dt-next/2026-12-13/clnq4i4s/Vijay-4.jpg",
+   "published": "2026-12-30T06:44:21+00:00",
+   "ts": 1798613061.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Gladiators Trailer: அஜித் குமாரின் ‘கிளாடியேட்டர்ஸ்’ டிரெய்லர் வெளியானது.. சிஎம் விஜய் வருகிறாரா?",
+   "url": "https://tamil.filmibeat.com/news/ajith-kumars-gladiators-trailer-out-now-but-now-cm-vijay-scenes-in-it-189123.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: இயக்குநர் ஏ.எல். விஜய் இயக்கத்தில் அஜித் குமார் நடித்துள்ள ரியல் ஃபிலிம் என அறிவிக்கப்பட்டுள்ள ‘கிளாடியேட்டர்ஸ்' படத்தின் டிரைலர் தற்போது வெளியாகி அஜித் ரசிகர்களுக்கு புத்தாண்டு ட்ரீட்டாக மாறியுள்ளது. விடாமுயற்சி, குட் பேட் அக்லி என கடந்த ஆண்டு பேக் டு பேக் 2 படங்களை…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/glad-44931798612927.jpg",
+   "published": "2026-12-30T06:42:25+00:00",
+   "ts": 1798612945.0,
+   "category": "trailers"
+  },
+  {
+   "title": "நான் ஒரு சல்லிப்பயல்தான்.. ட்ரெய்ன் மிஷ்கின் ஓபன் டாக்.. போட்டு பொளந்துட்டாரு",
+   "url": "https://tamil.filmibeat.com/news/mysskin-im-nothing-before-ilaiyaraaja-kamal-haasan-directors-honest-confession-goes-viral-189121.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: மிஷ்கின் கடந்த சில வருடங்களாக நடிப்பில் பிஸியாக இருந்தார். ஒருவழியாக ட்ரெய்ன் படத்தை இயக்கி இயக்குநராக ரீ என்ட்ரி கொடுத்தார். அந்தப் படம் பெரும்பாலானவர்களிடம் வரவேற்பை பெற்றது. அடுத்ததாக அவர் இயக்கும் படம் பற்றிய அறிவிப்பு விரைவில் வரும் என்று எதிர்பார்க்கப்படுகிறது.…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/dire-85221798611740.jpg",
+   "published": "2026-12-30T06:23:07+00:00",
+   "ts": 1798611787.0,
+   "category": "casting"
+  },
+  {
+   "title": "Raj B Shetty on Vijay Sethupathi: 'He told Vetri Maaran and Mani Ratnam about me…'",
+   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/raj-b-shetty-on-vijay-sethupathi-he-told-vetri-maaran-and-mani-ratnam-about-me",
+   "source": "Cinema Express",
+   "summary": "Pocket Novel , Thiagarajan Kumararaja's next directorial, is gearing up to open in theatres for Pongal on January 14, 2027. The film marks the director's sophomore collaboration with Vijay Sethupathi after Super Deluxe . The film also marks the Tamil debut of Kannada actor Raj B…",
+   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-30/vqk4txzq/RBS-VJS.jpg",
+   "published": "2026-12-30T06:21:13+00:00",
+   "ts": 1798611673.0,
+   "category": "buzz"
+  },
+  {
+   "title": "ஜீ தமிழில் பிரம்மாண்டமாக உருவாகியுள்ள ‘மூக்குத்தி அம்மன்’ சீரியல்.. எப்போ ஆரம்பம் தெரியுமா?",
+   "url": "https://tamil.filmibeat.com/television/mookuthi-amman-grand-devotional-serial-will-telecast-on-zee-tamil-from-this-date-189119.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: தமிழ் தொலைக்காட்சி ரசிகர்களுக்குத் தொடர்ந்து புதுமையான கதைகளையும், வித்தியாசமான பொழுதுபோக்கு அனுபவங்களையும் வழங்கி வரும் ஜீ தமிழ், தனது அடுத்த பிரம்மாண்டமான படைப்பாக ‘மூக்குத்தி அம்மன்' தொடரை அறிமுகப்படுத்துகிறது. அதிநவீன CG மற்றும் VFX தொழில்நுட்பத்துடன் உருவாகியுள்ள…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/mookuthiammanserial-77271798611564.jpg",
+   "published": "2026-12-30T06:20:07+00:00",
+   "ts": 1798611607.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Irandu Vaanam vs Tamil Cinema's Biggest Recent Sleeper Hits",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM0xRVl9CZlRwcnlTM1llOWZnckluV2lEamZrM1M4ZC01OHZSM194VFNsWWlKdV9iMFpWTFl6Wjl4TnFzS05yWWNmSHhTNUl3ZlBuM2tvelR6b1Q4azllbHVzZXBDc2RybHdpLTdtbzVzZ0Y0QmpicVVHN2kwbmVteksxZUo4ZUlnZmZPY2xseFk?oc=5",
+   "source": "Sacnilk",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T06:09:35+00:00",
+   "ts": 1798610975.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Circle Poster: Kangana Ranaut and R. Madhavan reunite after decade; film to release on Jan 29",
+   "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kangana-ranaut-and-r-madhavan-reunite-after-decade-for-psychological-thriller-circle-the-vijay-directorial-is-set-to-release-on-january-29-2027-new-poster-out/articleshow/137159971.cms",
+   "source": "Times of India",
+   "summary": "Kangana Ranaut and R. Madhavan are set to reunite in Vijay’s psychological thriller Circle, which is scheduled to arrive in theatres on January 29, 2027. The first poster has been revealed, offering an early glimpse of the film. Shot simultaneously in Hindi, Tamil and Telugu, it…",
+   "image": "https://static.toiimg.com/photo/msid-137160063,imgsize-390430.cms",
+   "published": "2026-12-30T05:57:05+00:00",
+   "ts": 1798610225.0,
+   "category": "trailers"
+  },
+  {
+   "title": "Dream Girl 2027: அடுத்த ஆண்டின் கனவுக்கன்னி யார்?.. டாப் 5 போட்டியில் இவங்க தான் இருக்காங்க!",
+   "url": "https://tamil.filmibeat.com/heroines/kayadu-lohar-to-mamitha-baiju-here-is-the-dream-girl-of-2027-list-189117.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: 2027ம் ஆண்டு தொடங்க இன்னும் ஒரு நாள் தான் மீதம் உள்ளது. இந்நிலையில், அடுத்த ஆண்டு ரசிகர்களை தியேட்டர்களில் கொண்டாட வைக்கப் போகிற கனவுக்கன்னி யார்? என்பதை இங்கே பார்க்கலாம் வாங்க.. தமிழ் சினிமாவில் இயக்குநர்கள் மீண்டும் நடிகைகளுக்கு முக்கியத்துவம் கொடுக்கும்…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/actress-50741798609141.jpg",
+   "published": "2026-12-30T05:52:49+00:00",
+   "ts": 1798609969.0,
+   "category": "buzz"
+  },
+  {
+   "title": "ஆள்மாறாட்டத்தைக் கண்டுபிடித்த கார்த்திக்.. ரேவதிக்கு கொடுத்த ரகசிய அசைன்மென்ட்.. கார்த்திகை தீபம்!",
+   "url": "https://tamil.filmibeat.com/television/zee-tamil-tv-karthigai-deepam-serial-december-29th-2026-episode-reviews-189115.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: கார்த்திகை தீபம் சீரியலில், சாமுண்டீஸ்வரி போல வேடமிட்டு வீட்டிற்குள் இருக்கும் புவனேஸ்வரி திருட்டு பழியை மயில்வாகனத்தின் மீது சுமத்தி வெளியில் அனுப்பிவிடுகிறார். பின், சிவனாண்டியும் முத்துவேலும் ஒன்றாக அமர்ந்து மயில்வாகனத்தைக் கிண்டல் செய்து அவமானப்படுத்துகின்றனர். என்ன,…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/kd1-79821798609502.jpg",
+   "published": "2026-12-30T05:47:22+00:00",
+   "ts": 1798609642.0,
+   "category": "buzz"
+  },
+  {
+   "title": "ஏதாவது ஜோக் சொன்னால்.. ஸ்ரீதேவி பற்றி சீக்ரெட் சொன்ன ராதிகா",
+   "url": "https://tamil.filmibeat.com/heroines/sridevi-why-did-actress-sridevi-laugh-behind-closed-doors-radhika-reveals-an-interesting-secret-189113.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: நடிகை ஸ்ரீதேவி இந்திய அளவில் ஃபேமஸான நடிகையாக திகழ்ந்தவர். தமிழ்நாட்டிலிருந்து பாலிவுட்டுக்கு சென்று வெற்றிக்கொடி நாட்டிய நடிகைகளில் அவர் முதன்மையானவர். தன்னுடைய கரியர் பீக்கில் இருக்கும்போதே தயாரிப்பாளர் போனி கபூரை திருமணம் செய்துகொண்டார். போனி கபூருக்கு ஸ்ரீதேவி…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/rad-42431798608760.jpg",
+   "published": "2026-12-30T05:33:17+00:00",
+   "ts": 1798608797.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Rajinikanth to do a film with Ram Kumar? Irandu Vaanam director says, 'I'm open to collaborate if…'",
+   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/rajinikanth-to-do-a-film-with-ram-kumar-irandu-vaanam-director-says-im-open-to-collaborate-if",
+   "source": "Cinema Express",
+   "summary": "Director Ram Kumar, known for Mundasupatti and Ratsasan , recently made a comeback to theatres with Irandu Vaanam , which marked his hattrick hit collaboration with Vishnuu Vishal. The filmmaker is currently fresh off the film's success, decoding various aspects of it at…",
+   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-30/tjqc998e/Raj-Ram.jpg",
+   "published": "2026-12-30T05:28:19+00:00",
+   "ts": 1798608499.0,
+   "category": "buzz"
+  },
+  {
+   "title": "‘Dorothy’ is a masterpiece: 10/10 Tamil film delivers a powerful punch on identity, courage and toxic masculinity",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRlY2ZUlicWwwbExQRGM5NG9pYWF4SjJnSFEwdE53YmRXOVBuZEJoZ3VXWTEzdWl4cEFCcTd0QXRYVkRjdnRlQ3RDZ21nQndpQjd0WkZjR2tpM1lPZ2dwVjFPWFEzNTlCaFhPNkg3WU5LWHNfTlVxWjNWZGcySVNPVkdsclU0N3hjcnVrLXFta2k1blEtZlB4Ulh2U1lyekxYSDdrYVZoQldIYXFWZHpCemhVeEdFTXNVaDBQSmhHSnVYTk1rMW85YVVQVVg3OHRMRW5SYlZkT1V4TG5hMW1kSFI5bVZkZ1hsSGh4cg?oc=5",
+   "source": "IOL",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T05:17:00+00:00",
+   "ts": 1798607820.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Director Perarasu reveals, 'Trisha was not the first choice for Thirupaachi…'",
+   "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/director-perarasu-reveals-trisha-was-not-the-first-choice-for-thirupaachi",
+   "source": "Cinema Express",
+   "summary": "Director Perarasu , known for films like Sivakasi and Thirupathi , has recently revealed an interesting detail about the casting for his debut directorial work, Thirupaachi . While Vijay and Trisha headlined the film, the director revealed that the first choice for the female…",
+   "image": "https://cf-images.assettype.com/cinemaexpress/2026-12-30/y4tivk2a/Per.jpg",
+   "published": "2026-12-30T05:02:55+00:00",
+   "ts": 1798606975.0,
+   "category": "casting"
+  },
+  {
+   "title": "மாதவிடாய் மாசா மாசம் வர்றதுதானே.. உனக்கு மட்டும் என்ன வலி? பெண்களின் வலியை பேச வைத்த இரண்டு வானம்!",
+   "url": "https://tamil.filmibeat.com/news/women-celebrate-irandu-vaanam-for-talking-about-menstrual-issues-189111.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: இயக்குநர் ராம்குமார் இயக்கத்தில் விஷ்ணு விஷால், மமிதா பைஜு நடிப்பில் வெளியாகியிருக்கும் 'இரண்டு வானம்' திரைப்படம் ரசிகர்கள் மத்தியில் நல்ல வரவேற்பை பெற்று வருகிறது. படத்தில் இடம்பெற்றிருக்கும் காதல் காட்சிகள், உணர்வுப்பூர்வமான தருணங்கள், மனதை தொடும் வசனங்கள் என பல…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/8-52111798606795.jpg",
+   "published": "2026-12-30T05:00:28+00:00",
+   "ts": 1798606828.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Mamitha Baiju: மாதா, பிதா, மமிதா.. இந்த ஆண்டு மமிதா பைஜு நடித்த படங்களின் டாப் 5 லிஸ்ட்!",
+   "url": "https://tamil.filmibeat.com/heroines/mamitha-baijus-best-to-worst-movies-of-this-year-2026-top-5-list-is-here-189109.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: ஒரு காலத்தில் த்ரிஷா, ஜோதிகா, நயன்தாரா, அசின் உள்ளிட்ட ஹீரோயின்களை தமிழ் சினிமா ரசிகர்கள் தூக்கி வைத்துக் கொண்டாடினர். அதன் பின்னர், நடிகையர் திலகம் படத்தை பார்த்து விட்டு கீர்த்தி சுரேஷை கொண்டாடித் தீர்த்தனர். லேட்டஸ்ட்டாக அந்த வரிசையில் நடிகை மமிதா பைஜு கோலிவுட்…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/mamithabaijulist-15901798605183.jpg",
+   "published": "2026-12-30T04:37:36+00:00",
+   "ts": 1798605456.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Actor Swasika: ‘My priority has been doing performance-oriented movies’",
+   "url": "https://www.thehindu.com/entertainment/movies/actor-swasika-interview-nooru-saami-karuppu-aakasamlo-oka-tara-irumudi-nikitha-makaali/article71867503.ece",
+   "source": "The Hindu",
+   "summary": "Malayalam actor Swasika on finding her footing in the Tamil and Telugu film industries with her stand-out roles",
+   "image": "https://th-i.thgim.com/public/incoming/h4z5of/article71867888.ece/alternates/LANDSCAPE_1200/29tvm%20swasika4.JPG",
+   "published": "2026-12-30T04:22:06+00:00",
+   "ts": 1798604526.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Mane character energy: Kollywood goes funk,sir!",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORm9GOEszVDJMamlXNzBkVEw0cF9haDRlcC1xMjBNVkFnME05enlmVWI4cFZMbnJCY29fMmNBeGd5djJya0V1WnpiRklkWXpPT2JReU1COThSVVp6ZnJuOFhLNFpjZnVPSW95TkJXVVQ3NG1mT3RYcjlobFJncVVBMmg4a3RtR3VMYkwtMmw1WlNXd05WNFVndXI2cXQyOFA3U1dPLTFSV0FjQkZGR3FneHRVdXJPNk15dzhoYVlGSDJaZDdnZFFqeWtOa1htYnlPZkdqV9IB2gFBVV95cUxNUGZ3ODBrUEZxakpjNEItM1piVVdpZ3FnLXdpODNqMi1zYkNYc01TUHc0TGJLVVlCcWtKR3U3a1hKM2VIX1hqdEt6X0w4TjlQZDl2NENSQURKbFhlODFWWDJqLWZXZ1R3aHdPa1o0bkhNYVEyMEpSUm9wYVBJeWVZOGlfTktiTUVSenFfNmQwNmJIN0Mwc2pvUHlQZW9Eem9pU29Mal81N2oyWmZpVGEyOTE4Z3dPMW9xenZoNjdrejdGdklpbEp3dVNsaE5pWElSaWZWQTllcDU5dw?oc=5",
+   "source": "The Times of India",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T04:00:00+00:00",
+   "ts": 1798603200.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Love Bite Box Office Collection Day 12: Tamil Film Slips 12.5% on Second Tuesday With Rs 0.91 Crore, India Total Reaches Rs 24.82 Crore",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5IaVZRYl8wMXdRd2FteHRTR1FUSWM4M014aENyT3ZsUFJKc1FWN0VFMUJ2amdDRGJQWFh3?oc=5",
+   "source": "Howl.Link",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T03:55:00+00:00",
+   "ts": 1798602900.0,
+   "category": "box-office"
+  },
+  {
+   "title": "RJ Balaji opens up about directing Suriya's 50th film after 'Karuppu'",
+   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/rj-balaji-opens-up-about-directing-suriyas-50th-film-after-karuppu-success-i-am-not-sure-about-the-milestone/articleshow/137157497.cms",
+   "source": "Times of India",
+   "summary": "Balaji is open to directing Suriya again, though he may not be ready to take on the actor’s 50th film. He said milestone projects bring scheduling pressure, as his filmmaking pace differs from Suriya’s. Wanting to top their earlier collaboration, Karuppu, Balaji expects to need…",
+   "image": "https://static.toiimg.com/photo/msid-137157503,imgsize-141993.cms",
+   "published": "2026-12-30T03:40:34+00:00",
+   "ts": 1798602034.0,
+   "category": "casting"
+  },
+  {
+   "title": "New Tamil, Telugu OTT Releases This Week (December 28-Jan 3): ZEE5, Netflix, JioHotstar Host 5 Shows And Films",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRmI5RENScjdnQ0sxVTBvY0kzYW9Ka0pyc2dvdWtpUmR1aFBRZjRQTFBINllqUnFEOEk5d0I5LW9SVkZlTHNrRGE5aG93d3FrbV9yLTdOd25ydHVtdXp1U1JKb0Z0TmZNZHVqQ051bDRjRnpENnNyOG52WEtONEtxWTV5dXJnaFYxSDJRNkpSeVN6MHE5ZHFFWlVxY25pN3RZUGdpT25SWVVYZW1UVDJSdmNxeEdHN1hRRTRJcTRRaUFXNnp6VGRTVzhUMkdTVW52YzU1T25sT3NCVGl2SHZwOEJodGRJb3hMLVdxVE1pRnYzemRaZkN30gGEAkFVX3lxTE1sQUZwa0hrRmhHVzVWQmROVWEzd3FVSEJwYXNCa3NPcWNJUl8wNU53ZUFkYlJHZ2NQVGhwRklWVE55SlNVS1pQS2FPZmpPSTlBR3BRNE11N2Jad3ZVdlY4QWVtV25HVnZ2cXM2MXNLc3prUE5DSGFlTXoyRDdiVXo5QnpNbU1vMUJwckxjVkZxczBOcEV5dnhFZVFWYVByLWg1dGpVWENfMDBqaWFKU1FZdjN3dU1Yd1Q3XzQ1UzFFYzR0MUppYXh6WV9sWTJSWnF3Qm42OE9ZQ0J6YXFRWm44ekE5M2tXUUtGUmJHczFhdDNYdzVOMWFfS1dwR3BydDNVVC0x?oc=5",
+   "source": "Esquire India",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T03:37:03+00:00",
+   "ts": 1798601823.0,
+   "category": "ott"
+  },
+  {
+   "title": "Worst of 2026: Vijay, Nayanthara, Dhanush All Disappoint",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnBYQkdKRVRaVjNsT0ItclV6VmNVYnc1WVpBT2ZUdGxrZS1vRnhDVjc0MjgxMTVzb1hZQ2dvWkhGV19MV3FoTmZidk1QbFFQVnZWdndDTUR2VnEycXFxSl83ZEt4bmFkVWVvUHpEeTJrUnZkdHFKRnZqRUo1dC14ZWZhdnc5aEVM0gGOAUFVX3lxTE5Ob3VENTJzWTBXYVRqRjVqUnVqc01EQWdqUUx3cVBkSnRqTXZQNUNLNWtaSUpuQkF3N0FtMHAyYTNaclBIa2lPQVd4VE8tQ1pEbUc2R3otdnZhaHdJSkk0YVhTQTVHZUMxam9FSk44LVpfT2FKUVV6aHJfZjJ4R1ByYldKdGN0alVmOUtib0E?oc=5",
+   "source": "M9.news",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-30T03:33:34+00:00",
+   "ts": 1798601614.0,
+   "category": "buzz"
+  },
+  {
+   "title": "சிம்புவைத்தான் கல்யாணம் செய்வேன்.. டி.ஆரிடம் மாப்பிள்ளை கேட்ட நடிகை.. எஸ்டிஆர் ஓகே சொல்வாரா?",
+   "url": "https://tamil.filmibeat.com/heroines/simbu-marriage-tv-actress-chanthini-says-she-will-marry-str-makes-marriage-proposal-to-t-rajendar-189107.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: வெற்றிமாறன் இயக்கத்தில் அரசன் படத்தில் நடித்துவருகிறார் சிம்பு. அதன் ஷூட்டிங் விட்டு விட்டு நடைபெற்று வருவதாக தெரிகிறது. அடுத்த வருடத்தில் படம் ரிலீஸாகும் என்றும் எதிர்பார்க்கப்படுகிறது. சூழல் இப்படி இருக்க தான் திருமணம் செய்துகொண்டால் சிம்புவைத்தான் செய்துகொள்வேன் என்று…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/sim-84771798599906.jpg",
+   "published": "2026-12-30T03:05:44+00:00",
+   "ts": 1798599944.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Irandu Vaanam Box Office - இரண்டு வானம் பாக்ஸ் ஆஃபிஸ்.. 5 நாட்களில் 50 கோடி ரூபாய் வசூல்!",
+   "url": "https://tamil.filmibeat.com/news/irandu-vaanam-box-office-vishnu-vishal-mamitha-baijus-film-crosses-54-crore-worldwide-in-5-days-189105.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: ராம்குமார் இயக்கி விஷ்ணு விஷால் ஹீரோவாகவும், மமிதா பைஜு ஹீரோயினாகவும் நடித்திருக்கும் படம் இரண்டு வானம். கடந்த 25ஆம் தேதி வெளியான அப்படம் மிகப்பெரிய வரவேற்பை பெற்றிருக்கிறது. முதல் தடவை பார்த்த ரசிகர்கள் வெகுவாக ஈர்க்கப்பட்டும்; மீண்டும் மீண்டும் தியேட்டருக்கு சென்று…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/irand-39971798597251.jpg",
+   "published": "2026-12-30T02:21:30+00:00",
+   "ts": 1798597290.0,
+   "category": "box-office"
+  },
+  {
+   "title": "Purushan First Review - புருஷன் முதல் விமர்சனம்.. ப்ளாக் பஸ்டர் லோடிங்.. கம்பேக் தந்த சுந்தர்.சி?",
+   "url": "https://tamil.filmibeat.com/reviews/purushan-first-review-sundar-c-vishals-pongal-release-is-a-blockbuster-heres-what-the-buzz-says-189103.html",
+   "source": "Filmibeat Tamil",
+   "summary": "சென்னை: சுந்தர்.சி இயக்கத்தில் விஷால், தமன்னா, யோகிபாபு உள்ளிட்டோர் நடித்திருக்கும் திரைப்படம் புருஷன். பொங்கல் பண்டிகையை முன்னிட்டு ஜனவரி 14ஆம் தேதி படமானது ரிலீஸாகவிருக்கிறது. ஹிப்ஹாப் தமிழா ஆதி இசையமைத்திருக்கிறார். இந்நிலையில் படம் பார்த்த ரசிகை ஒருவர் தனது முதல் விமர்சனத்தை…",
+   "image": "https://images.filmibeat.com/ta/img/2026/12/purush-67441798594700.jpg",
+   "published": "2026-12-30T01:39:11+00:00",
+   "ts": 1798594751.0,
+   "category": "reviews"
+  },
   {
    "title": "Golden Subject, But Tamil Ahead Of Telugu?",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2VQamJXbGNYTWhUa0g4LUNibkN3b0NNZHFPcGxnMGpLSzdNQjFYMU10VjZZYWhqbG91a2ZnQThkd3NTX0Z0bFdXNEhhOEtTeExsSkVIblQ0T2EwaVlNWnJSMGZFS0hZaHV1Mm1lbjhzMzcxdGhyUkF1MmlhWFJUMVExd9IBiAFBVV95cUxPZm5ZOU9FOVFMTi1DRmdYeG85R21QR3VYMlhDZ25hMzA5RXBOVkJncHZacDVKSHZIdTl2MkljOHNDVHVWbTBuZzJvYXBHMDh1RXJTMTBpMllqX2dqZVZpTE1wQzJZM3RHZTBEdjJmSDZLa2JYWVBqU2VVQWUyY24xZjFDQTkyRC1V?oc=5",
@@ -282,6 +620,16 @@
    "image": "",
    "published": "2026-12-29T16:15:00+00:00",
    "ts": 1798560900.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Actor RJ Balaji addresses speculation about directing Suriya's 50th film, citing pressure and acting commitments ahead.",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qWjZ2WXl4eFN2V01wRDdCOUdEVmtVOXJ1TTZHQ0lhel9TQ2dWVG15SW9qZWdiSXBWSFJBWEoya3hlNmZqNE1XSTBqTWNWSlhHZXVN?oc=5",
+   "source": "Erithazhal News",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-29T16:05:20+00:00",
+   "ts": 1798560320.0,
    "category": "buzz"
   },
   {
@@ -335,16 +683,6 @@
    "category": "buzz"
   },
   {
-   "title": "Anirudh Ravichander vs CM. Elangovan — Box Office Comparison",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GaElvanpTVDhrYTNGZHEzQnhWaHhFYzZYTmN2V2xMbERQbkFJYlY3WGNfTDdvaXdxMmVSVVRiS28zeHlvSUZ0ek9CZ2RwNHNQTjBSbi0zNTdQakVtQzI0TEhVeXV4YW1fNFhEcVhxMkNXclZjclE?oc=5",
-   "source": "Sacnilk",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T12:44:38+00:00",
-   "ts": 1798548278.0,
-   "category": "box-office"
-  },
-  {
    "title": "சூரிக்கு கிடைச்ச அங்கீகாரம் கூட கிடைக்கல.. ஏங்கி தவிச்ச விஷ்ணு விஷால்.. சேகுவேரா பேட்டி",
    "url": "https://tamil.filmibeat.com/interview/journalist-che-guevara-speaks-about-vishnu-vishal-189101.html",
    "source": "Filmibeat Tamil",
@@ -362,6 +700,16 @@
    "image": "https://images.filmibeat.com/ta/img/2026/12/vaan-66861798547542.jpg",
    "published": "2026-12-29T12:33:24+00:00",
    "ts": 1798547604.0,
+   "category": "buzz"
+  },
+  {
+   "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
+   "url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
+   "source": "The Hindu",
+   "summary": "Picking ten films after that golden run from Tamil cinema isn’t easy, but we are putting our bets on these ten films to be the finest Tamil films of 2026",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/vwxbgx/article71865366.ece/alternates/LANDSCAPE_1200/Tamil%20cinema%20top%2010%20films%202026.jpg",
+   "published": "2026-12-29T12:25:05+00:00",
+   "ts": 1798547105.0,
    "category": "buzz"
   },
   {
@@ -455,16 +803,6 @@
    "category": "buzz"
   },
   {
-   "title": "Why Kamal Haasan Decided To 'Separate' From Rajinikanth 47 Years Ago And How It Shocked Tamil Cinema?",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZGdXTTZneWh1cmxSc01xWGRXbnBxd1lJcmRMbEdZVVduQ1RWd3RqS2ZUbS10MFBHOHZfRDJoY2sxckNWNHlDYktILWM2eVFkVXZyRU1WMVNmSUxnekJjWDlrWTE3Y0x3aHVXV2o1dW5tRU1MdmtxM0tDbW5xeFZEdjJodzNETnFNeHFZQjZQMlRlcFQtMGkzTnZWSE54aE5Rbkc3T1JUUWs0S29ZMFhQWVU0TUZNN1hPT0thNlV1RURkY1hUT1o2TjNUQVJOcXJmeGU0Mk1fUVdtOFJmMGl0RGZ1NHVPUFQzbWZRbnF30gH0AUFVX3lxTE5BRFRTSGtzcTlmWDdWM21DZkpTc2tIYWtGbTU0OTlYYVJIU2xQYy0zM2RtR0Rpa2tKbHpyc2FHVlVvSWtOUUxQanhZVXVoYkFzNTB5b0F0SFh6dkR0RnIyLU1oZG80dkNmVl9rMjJ2MGVBeDRmRjJFZFdYb1lxd2ZyR2hRWW9oU0NzenZzZUFuLU9YT2JiZlo4Ui1KZGdMVnNGTUJzUW5uQ0ttVUZxcHFlMWJZclBkTVphaVJjSVB2WGJUYVcxTGlMdTJXckg0WThLNC1RUWVKcGpocERlWW4tRllIeE1nUVBwczlkSlBhbkxiVlg?oc=5",
-   "source": "The Daily Jagran",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T09:57:00+00:00",
-   "ts": 1798538220.0,
-   "category": "buzz"
-  },
-  {
    "title": "ரஜினி, விஜய், அஜித் படங்களுக்கே மெயின் ஸ்க்ரீன் இல்லை.. இரண்டு வானம் மேஜிக்.. ரோகிணி தியேட்டர் ஓபன்!",
    "url": "https://tamil.filmibeat.com/news/rajinikanth-vijay-and-ajith-kumars-re-release-movies-didnt-get-main-screens-due-to-irandu-vaanam-189091.html",
    "source": "Filmibeat Tamil",
@@ -472,16 +810,6 @@
    "image": "https://images.filmibeat.com/ta/img/2026/12/iranduvaanam-40691798537354.jpg",
    "published": "2026-12-29T09:55:57+00:00",
    "ts": 1798538157.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Actor Swasika: ‘My priority has been doing performance-oriented movies’",
-   "url": "https://www.thehindu.com/entertainment/movies/actor-swasika-interview-nooru-saami-karuppu-aakasamlo-oka-tara-irumudi-nikitha-makaali/article71867503.ece",
-   "source": "The Hindu",
-   "summary": "Malayalam actor Swasika on finding her footing in the Tamil and Telugu film industries with her stand-out roles",
-   "image": "https://th-i.thgim.com/public/incoming/h4z5of/article71867888.ece/alternates/LANDSCAPE_1200/29tvm%20swasika4.JPG",
-   "published": "2026-12-29T09:48:13+00:00",
-   "ts": 1798537693.0,
    "category": "buzz"
   },
   {
@@ -493,16 +821,6 @@
    "published": "2026-12-29T09:41:34+00:00",
    "ts": 1798537294.0,
    "category": "buzz"
-  },
-  {
-   "title": "From 'Jailer 2' to 'Karuppu': 10 biggest Tamil blockbusters of 2026, their box office collections & where to stream",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFpISS1PV1MxMkdwVXRtbXNZWTRfaWdCR1ItTHBnSlN1QS0yck12Y3JWVlN2MGtmWmZWcFFtNTZVdkpJdDY4T2RxNDJnQUhvSXc4OG90UEU2dGh6OWRsS2thSC1IWFNZYUl6bmloWkJFWDlpcGVrR2xSRnlhZXBNRDZ2cTlrMWRCS2pTYmlSNnJlZmhRUXdvRFBDM3FNZ1ZWVHVxeVlUUW5DcVHSAbABQVVfeXFMTU82UzBBSDN6MTdoNzNsOVR4YVpGc2VmSHVwYjQ2anE4eHJHMS0ybFh2cXo2enhnNjdjNUVuVWJSWXVYSWhmV0hyRlhXdFVHZWp5Q2ZpN3NjWjlucEZKd3prZ3FKa1NRNkNlWmdIcUxrQi1jWHZldnJ1bFVDbEpjOXpGTnVZZTdLa2M5NlRTLVk3d0lDRTNybWpIR0o0djBCMGhEVFg4TW9jdkxPRk1jaWI?oc=5",
-   "source": "The Week",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T09:35:15+00:00",
-   "ts": 1798536915.0,
-   "category": "box-office"
   },
   {
    "title": "Deluxe OTT Release Date – Tamil Anthology Movie to Stream on Aha From January 1, 2027",
@@ -525,26 +843,6 @@
    "category": "ott"
   },
   {
-   "title": "Will CM Vijay make a cameo in Ajith’s Gladiators? Here's what we know",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdUR6LWJDMVJuSzlhUXpTcFB1UmJRekpqdHJIU216TUgtOWhPUWtIdFptU1Vka0ZTRTFtUXFNT3l5UEdPLUl3MUxKLTVjWmxOUHhvMXNGTjAxZlNVVjZYY0hYdmFSRGdjUUFwdG1CS2FUQmQ5MXhoekRpY01UdFVpbngzTXF4X1dWT3U4Y1ZrMk93TUFWejY4TzE3Njk1dVhjV19SdnZDVl9xVTFqazBKaWVNQmlIbG05cDg40gHIAUFVX3lxTE1yOTJhalFZMDY3WU40M19YNkNxOEF1NWd5Mk9OZUR1ZTJtSi1xTDZQMklkMVRCd1NHVzRfdzdyMTJFaXdNeFhHNkdBTXBaVFNRdFo3S3JIb19uaEx5cThSOUJxbHhhRktxNGY1RGpyM3B4RFo2cVl5azV1TF9ISjc2S080NjNvY3lZT0FRbmdUTUo0bm1haUVuYk5CdmlMRXFQTjBoTTBOb1VPbHM4Q2hsNW5lV2gycGRYSWxSWW5DcTlKU2tpUWxJ?oc=5",
-   "source": "Cinema Express",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T09:10:00+00:00",
-   "ts": 1798535400.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Big Budgets, Bigger Egos: How Tamil Cinema Is Driving Producers Into Debt",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVklfbEhpQU95YnVZY3ZMRjNwcDVzQzlSaDE3eFlhRmhIYWl4Mm1HX094MktFc0JmNDRoZ19xYndJVnZwdDVWYk1yT2Q3TGVnSWdTWFp0aGpRR1MyUldUWkxZU3NyZHNHbkUxazlZMXR1dnBmZFo3U1JCbFc5ZnozM3pabl9HeUkzSTREbVZSektWSmNiYnZNMWI2WE5OVFE?oc=5",
-   "source": "TheCommuneMag",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T09:03:00+00:00",
-   "ts": 1798534980.0,
-   "category": "buzz"
-  },
-  {
    "title": "Producer-distributor asks filmmakers to reconsider January 1 releases amid bottleneck of over 8 films, including Asareeri and Mysaa",
    "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/producer-distributor-asks-filmmakers-to-reconsider-january-1-releases-amid-bottleneck-of-over-8-films-including-asareeri-and-mysaa-101798530779753.html",
    "source": "Hindustan Times",
@@ -555,16 +853,6 @@
    "category": "ott"
   },
   {
-   "title": "Kamal Haasan reveals why he asked Rajinikanth to stop doing two-hero films with him: ‘We both deserve...",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZXJsNWdzMFJabFBFT2xJaGM2eW83SE05NldhNm5qVnBSV0JuYTlISmRLRktMblk1R0ZSc01td1dRZTRrYzNHSzc5M0s5R1VvcVR3QVlqWndNWUNlVzNjS1duMmtjdWp3TjlCY3NReDAzbnZmZDJXdE5Rc3VaNS1jWEU4UUJGODNGTUlpRTNYUFIydWY2VGxidzE5c19UOEx6TFhvaWRZbG5jOU5MUE1UZEQyOXZqaDdSTk5oWmlucnBMRVJjUlBDUDk4TjNVLWlxWURqWTdIbm1hYVBwRjJqei11dGRNSVYwRi1CNllyaXJmVTJuelN4T0ZsUkRHbndkNVBaWEp4aEM5WTczOEE00gGUAkFVX3lxTE9KZUFpQllWaEZ1SUo3dnhFNGxVa1F6SjNNMmtxOEk0RDJDUnpMYnQxVkkwOVFyMV8zZ2hvQVJkSXhJZzBpV3kwb2dFRVZtcnFDT0p3ejdkY2R5MFNvSEhqTThqSDlKbkhiaFM5bmUxOEhLVTFBN0h6dVM5ZnlkNFNJT2tYQjdDdWxaSDhqZzJ2RkxmRXkta3lvelBfWm54ZjZsdURxeUNubURwU09rVkVfVUY4UE5uRFJNbGVuSkNodl9ENTNQTUtyVGVaRDRaRklwYlBLdXk2dk9WbHI3RXlsTi0wc2YxemZsbXVfQU44eUctU0dDTGVRTlpxb1VQQjVSdTJJRk5XcndrTXZoQVBUSFBwOQ?oc=5",
-   "source": "Moneycontrol.com",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T08:41:31+00:00",
-   "ts": 1798533691.0,
-   "category": "buzz"
-  },
-  {
    "title": "2027ம் ஆண்டு பிரபாஸ் ஆண்டு தான் போல.. வரிசையா 6 படங்கள் கைவசம் இருக்கே பாஸ்!",
    "url": "https://tamil.filmibeat.com/heroes/actor-prabhas-has-6-movies-for-2027-189085.html",
    "source": "Filmibeat Tamil",
@@ -572,26 +860,6 @@
    "image": "https://images.filmibeat.com/ta/img/2026/12/prabhas-78151798533458.jpg",
    "published": "2026-12-29T08:37:57+00:00",
    "ts": 1798533477.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Here's The Real Reason Why Kamal Haasan, Rajinikanth Didn't Collaborate For 47 Years",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcFZtTkNxWGZnTV9jNDJFMlZOdDNZekRtbGtvQ2lNVkcwUmFzY1M5Tnc3SVV4ZTduQWxhcFM2Q29xcG1KOWRFSmQ4NS11MUpVZVZZRkhUVENWNVhLb0hudi1Td3hEMU9kTUl4a2Y3ZjNTc3VGZVY2QlhyVEFxSGo5d2NGOFZPYXIyTmpRV3RoVV9HOHpqNk9vdjFIWmMwNUgxQVg0dUNhY3FadU9sbjdUczBVVW1oLUR6QWx0UTg1R0U2QjJIbVlz0gHUAUFVX3lxTE8xLUJ4Q1JrbkxyVkUyVUpfZDVsU3poQW9KamxSYTJBTmc2WENIeFhmY2pKcUxGcWZjWE1VRkcyNlZGQXE2RDJpdVhpY0N5X3BJQUxFMmZNT2FUWUlNMVZHTGdnc3MtSmI4NDd6SnpObUF4TEdyaUtNNTFPVnpiYmpmSEFReTBBX050NEt2TTh5WmpBX0o2V0I2S05YSmJPT2IyU1pGX1R6cWZvQ0hiNzh6V2ZxMzJxUnlKN2dYZ3dSaW1ta19oYy1ibzBjS21TYkhHU2FL?oc=5",
-   "source": "Outlook India",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T08:22:57+00:00",
-   "ts": 1798532577.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Irandu Vaanam Effect: Vishnu Vishal reacts to fan calling him 'Aamir Khan of Kollywood'",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbndBRFlzbU0wSGNFTHk0WF9xMUE3TDc4d1ptUEVDN1RTT09MRk9BZnhyZzdxaG5FNFRXNktwa19zV3BPdnpmZ3RwZmtINEN0NUwzTmxGem9RWEs1Ulg4UmlIZ0NNc241TTFaMDV5WmNudXdCUVZHQkZkb0pLanVodGlVSVFlSWg3QmtzS2pJN0t5Z2dvRmxQVkhuelBBazdDSTJVYm9CWE9heEVpMkJVX2xxWjRZbGFQMGZteVk0X3hFQ3l1V3VyYlVBR2huZHp1ZUZz0gHgAUFVX3lxTFB6Zi1kM3ZHRG05U1JwSmRnNWpkYUZiQml0S2lSVU9laVd0YWJDdS1zaUt2OFpHN0pZc3VfRkNJNW14RkNJanhrU2JNc0xSUlYzSUZTblVHYTMydEM0V1luazNPZ0tTMDBxQjJ2SzEwNFJIOTg2LXhnS1RUYWw1cU15aWY3NndCSHlEWU5Ga2pJWG9KU1lEZzdBUzU4Tk55UGM1dDFTTDhSczBrUXBPeHhDM3N4TTlyaHBUMENPSW1yUm5FVTUyZXltc2RrbDhRdjYzV0lEMnFTa09RWG83STkw?oc=5",
-   "source": "Cinema Express",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T08:21:32+00:00",
-   "ts": 1798532492.0,
    "category": "buzz"
   },
   {
@@ -625,16 +893,6 @@
    "category": "ott"
   },
   {
-   "title": "கயலை அடிப்பியா? வெற்றிக்கு இன்ஸ்டாகிராமில் வந்த மெசேஜ்.. பொறுமையாக அவர் கொடுத்த பதில்!",
-   "url": "https://tamil.filmibeat.com/news/fans-slam-irandu-vaanam-actor-vetri-on-instagram-189081.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: இயக்குநர் ராம் குமார் இயக்கத்தில் விஷ்ணு விஷால் மற்றும் மமிதா பைஜு நடிப்பில் வெளியாகியிருக்கும் திரைப்படம் தான் இரண்டு வானம். இந்த படம் ரசிகர்கள் மத்தியில் நல்ல வரவேற்பை பெற்று வருகிறது. படத்தின் கதை, எமோஷனல் காட்சிகள், காதல் காட்சிகள் மற்றும் கதாபாத்திரங்கள் என பல…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/vetr1-86911798530278.jpg",
-   "published": "2026-12-29T07:45:25+00:00",
-   "ts": 1798530325.0,
-   "category": "buzz"
-  },
-  {
    "title": "Karthik Subbaraj likens Irandu Vaanam to a Christopher Nolan sci-fi; former ISRO scientist Nambi Narayanan calls film moving ‘in the age of violence’",
    "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/karthik-subbaraj-isro-scientist-nambi-narayanan-review-vishnu-vishal-mamitha-baiju-irandu-vaanam-sci-fi-christopher-nolan-violence-101798524858094.html",
    "source": "Hindustan Times",
@@ -645,46 +903,6 @@
    "category": "reviews"
   },
   {
-   "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
-   "url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
-   "source": "The Hindu",
-   "summary": "Picking ten films after that golden run from Tamil cinema isn’t easy, but we are putting our bets on these ten films to be the finest Tamil films of 2026",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/vwxbgx/article71865366.ece/alternates/LANDSCAPE_1200/Tamil%20cinema%20top%2010%20films%202026.jpg",
-   "published": "2026-12-29T07:21:23+00:00",
-   "ts": 1798528883.0,
-   "category": "buzz"
-  },
-  {
-   "title": "அசரீரி பட நடிகையை பாராட்டி பிரேம்குமார் எழுதிய கடிதம்.. மகிழ்ச்சியில் மோனிஷா பிளெஸ்ஸி!",
-   "url": "https://tamil.filmibeat.com/heroines/monisha-blessy-shares-asareeri-director-prem-kumar-appreciation-letter-to-her-189079.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: மாவீரன் படத்தில் சிவகார்த்திகேயன் தங்கையாக நடித்து அசத்தியவர் தான் சின்னத்திரை பிரபலம் மோனிஷா பிளெஸ்ஸி. மாவீரன் படத்தைத் தொடர்ந்து கூலி, சுழல் 2, ஜன நாயகன் உள்ளிட்ட பல படங்களில் நடித்த மோனிஷா வரும் ஜனவரி 1ம் தேதி வெளியாக காத்திருக்கும் அசரீரி படத்திலும் முக்கிய…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/monisha-39071798528709.jpg",
-   "published": "2026-12-29T07:19:04+00:00",
-   "ts": 1798528744.0,
-   "category": "buzz"
-  },
-  {
-   "title": "விஜயகாந்த்தால்தான் சாப்பிடுகிறோம்.. ரோபோ சங்கர் மகள் இந்திரஜா உருக்கம்",
-   "url": "https://tamil.filmibeat.com/news/vijayakanth-he-was-very-close-to-our-family-robo-shankars-daughter-indraja-gets-emotional-189077.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: தமிழ்நாட்டில் நடிகராகவும், அரசியல்வாதிகளாகவும் இருந்தவர் விஜயகாந்த். உடல்நல குறைவால் கடந்த 2023ஆம் ஆண்டு உயிரிழந்தார். நேற்று அவரது மூன்றாவது ஆண்டு நினைவு தினம் அனுசரிக்கப்பட்டது. அதனையொட்டி நடிகையும், ரோபோ சங்கரின் மகளுமான இந்திரஜா; விஜயகாந்த்தின் நினைவிடத்துக்கு…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/capp-50551798527095.jpg",
-   "published": "2026-12-29T06:52:13+00:00",
-   "ts": 1798527133.0,
-   "category": "buzz"
-  },
-  {
-   "title": "நயன்தாராவால் விட்டதை தமன்னாவை வைத்து திருப்பி எடுக்கும் சுந்தர். சி.. ’புருஷன்’ பொங்கலாக மாறிடுமோ!",
-   "url": "https://tamil.filmibeat.com/heroines/vishal-and-tamannaah-starrer-purushan-movie-digital-and-sattellite-rights-sold-for-big-amount-189075.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: தீபாவளிக்கு சுந்தர். சி சரியான கம்பேக் கொடுப்பார் என ரசிகர்கள் எதிர்பார்த்துக் காத்திருந்த நிலையில், நயன்தாரா நடித்த மூக்குத்தி அம்மன் 2 திரைப்படம் சூர்யாவின் சீன் படத்துக்கு முன்னால் நிற்க முடியாமல் தோற்று விட்டது. இந்த ஆண்டின் சொதப்பலான படங்களின் வரிசையில் தான்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/tamannah-57391798526875.jpg",
-   "published": "2026-12-29T06:49:08+00:00",
-   "ts": 1798526948.0,
-   "category": "buzz"
-  },
-  {
    "title": "Vijay Sethupathi says cinema has become an easy target amid rising crime debate in Tamil Nadu",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONXlMV3lKUWhoTVRFNTBYWDNSZlZPc3h4QUprM1ZrZkk2NFJJWV9uejFrUlI0WS1xVmVWdktDZnlrLWFvNzZUSy05Z3lOTmxOUWJFcm5zcW9PT0V1MDgyeVY2VGlmR00wZzMzWldtXzRpZWFYNHotRGRqUDJIczRnYlN3Q3lGaEFKVGV6R3dLQ0dKN2daTWdRZEJzWm1ZNmcybGlrTk1fRV9Xa2dRTDN6U215eFFqNk5iM1hvSW4yTzJ2Y0hYeWhTTFVtTWJNamNIWHNNV3ZidDZZQmZWZEow0gHsAUFVX3lxTE1IblFQS1kyQWFNajZwMkozM21SZFZmWEU3RW1MSXVkVVI0QjBoMWN5ZnQwTzVEb1E1blNZNWtob281NnNpSEZDUzZDeFZ0cklZS3A2dHc0c0JrTTV0eXV0am80aWRLa2ttNjlCdDBOZG90QTl3b05xblRUcVk5S0pjSGZSUmt4cjZHc1A1bFItUjJsaTd0bVZDZmdJeEVOS3RnMDRjSmlXNFVYazFXT1VlZkdxN05FaTBJUlVLRFQ4bDd6Z1JCZ3F6a240b1ZzSjFucGx2SUdYenRDRUdVTTdBZHZ5MjRoUTNfMUkx?oc=5",
    "source": "Cinema Express",
@@ -692,56 +910,6 @@
    "image": "",
    "published": "2026-12-29T06:46:09+00:00",
    "ts": 1798526769.0,
-   "category": "buzz"
-  },
-  {
-   "title": "சம்பள பண திருட்டில் சிக்கிய மயில்வாகனம்.. வீட்டை விட்டு வெளியேற்றிய சாமுண்டீஸ்வரி.. கார்த்திகை தீபம்",
-   "url": "https://tamil.filmibeat.com/television/zee-tamil-tv-karthigai-deepam-serial-december-29th-2026-episode-review-189073.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: கார்த்திகை தீபம் சீரியலில் மயில்வாகனத்திடம் கொடுத்து வைத்திருந்த சம்பளப் பணம் திடீரென காணாமல் போகிறது. இதனால் அதிர்ச்சியடையும் மயில்வாகனம், உடனே கார்த்திக்கிடம் சென்று நடந்த விஷயத்தை சொல்கிறார். இதையடுத்து, இருவரும் சேர்ந்து காவல் நிலையத்துக்கு சென்று பணம் காணாமல் போனது…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/1-36011798525238.jpg",
-   "published": "2026-12-29T06:21:09+00:00",
-   "ts": 1798525269.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Why Kamal Haasan Asked Rajinikanth To Stop Doing Two-Hero Films With Him",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWpWREJyVkRraXlrX2M0aEFOeHdZZmhwejkzUV9aa3RENzFoMWNaQ1gtUG5wV0pVRmJBeTRzZF9FcU1kOGlIQjdvaVJ3Qm5VUERPeW1PYWlZLVVQZXBpOTFqTmxBbzczT1hVN2FURDBIYWtOdXhxa0dqZlRrbEJXNHhxLWRxN1lZSkttczZnSVZ2a0xaaGo0SFp6QWtwWHF1UXhDVjdSZmlxRUhQT0RxUHN4MS1wMUxYZ0phaFIwbWhzNmtN0gHMAUFVX3lxTFBpVzNzY2s3QnpBOWZEX05hNXAxbUJ2SDdjY3E4V0xCOG5wMjdxQWgwU1ZKYjBYLUgwWUYyWjhEQzk1ejdJMVNkc3NTY3k1MzdRM21MdlVETTUwTmtmWU8wLXJEMWRlT1dmSjlKS2JCWkFPc1o2LUVURjgzc016eU84SmF5NG4yM2tYNlBxTmNfUE5qX3VHenJQVmpRZW1FN3VrLVU3Ym1rNjBaWEJEV0NwcGhCc1Y1aldZV0VWQ2I0RXdyb0phZEgwSjFSVw?oc=5",
-   "source": "NDTV",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T06:15:57+00:00",
-   "ts": 1798524957.0,
-   "category": "buzz"
-  },
-  {
-   "title": "விண்ணைத்தாண்டி வருவாயா ஜெஸ்ஸி மாதிரி என் கேரக்டரா?.. திரிஷா ஓபன் டாக்..ஆத்தி இவ்வளவு வில்லங்கமா?",
-   "url": "https://tamil.filmibeat.com/throw-back-stories/trisha-im-not-like-jessie-actress-throwback-interview-goes-viral-amid-vijay-controversy-189071.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: திரிஷா நடிப்பில் இந்த வருடம் கருப்பு திரைப்படம் வெளியாகி மெகா ப்ளாக் பஸ்டர் ஆனது. அடுத்ததாக விஸ்வம்பரா படம் வரவிருக்கிறது. அதுவும் தனக்கு மிகப்பெரிய வெற்றியை கொடுக்கும் என்ற நம்பிக்கையில் இருக்கிறார். இந்நிலையில் அவரது த்ரோபேக் பேட்டி ஒன்று சோஷியல் மீடியாவில்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/jess-98971798524383.jpg",
-   "published": "2026-12-29T06:07:12+00:00",
-   "ts": 1798524432.0,
-   "category": "buzz"
-  },
-  {
-   "title": "தாய் கிழவி இயக்குநர் முதல் இரண்டு வானம் இயக்குநர் வரை.. 2026ம் ஆண்டின் 10 சிறந்த இயக்குநர்கள்!",
-   "url": "https://tamil.filmibeat.com/news/sivakumar-murugesan-to-ramkumar-2026-top-best-directors-list-of-tamil-cinema-is-here-189067.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: 200 ரூபாய்க்கு டிக்கெட் எடுத்துக் கொண்டு தியேட்டருக்கு வரும் ரசிகர்களை திருப்திகரமாக அனுப்பினாலே அந்த இயக்குநர் சிறந்த இயக்குநர் வரிசையில் கண்டிப்பாக இடம் பிடித்து விடுவார். இந்த ஆண்டு தமிழ் சினிமாவில் ஏகப்பட்ட இயக்குநர்கள் ரசிகர்களை கண்கலங்கவும், சிரிக்கவும்,…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/top10-88531798523289.jpg",
-   "published": "2026-12-29T06:03:32+00:00",
-   "ts": 1798524212.0,
-   "category": "buzz"
-  },
-  {
-   "title": "என்ன அவசரம் அம்மா.. இனி என் போனை எடுக்க மாட்டியா? தாயை இழந்து தவிக்கும் எஸ்.வி. சேகரின் மகன்!",
-   "url": "https://tamil.filmibeat.com/news/sv-sekars-son-ashwin-shares-emotional-post-after-losing-his-mother-189069.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: நடிகரும் முன்னாள் சட்டமன்ற உறுப்பினருமான எஸ்.வி. சேகரின் மனைவி உமா மகேஸ்வரி கடந்த டிசம்பர் 27ஆம் தேதி மாரடைப்பு காரணமாக உயிரிழந்தார். இவரது மறைவு குடும்பத்தினர் மற்றும் திரையுலகினர் மத்தியில் பெரும் சோகத்தை ஏற்படுத்தியது. இந்நிலையில், தாயை இழந்து தவிக்கும் அவரது மகன்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/sv1-20481798523752.jpg",
-   "published": "2026-12-29T05:56:46+00:00",
-   "ts": 1798523806.0,
    "category": "buzz"
   },
   {
@@ -775,16 +943,6 @@
    "category": "buzz"
   },
   {
-   "title": "ஹார்ட் பிரேக் எமோஜியுடன் மனைவி போட்ட பதிவு.. உடனே டெலீட்.. ஆர்கே சுரேஷ் குடும்பத்தில் என்ன நடந்தது?",
-   "url": "https://tamil.filmibeat.com/news/is-actor-rk-suresh-separating-from-his-wife-madhavi-189065.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: தமிழ் சினிமாவில் நடிகராகவும், தயாரிப்பாளராகவும், விநியோகஸ்தராகவும் இருந்து வருபவர் ஆர்.கே. சுரேஷ். குறிப்பாக பாலா இயக்கத்தில் வெளியான தாரை தப்பட்டை படத்தில் கருப்பையா என்ற வில்லன் கதாபாத்திரத்தில் நடித்து ரசிகர்களின் கவனத்தை ஈர்த்தார். தொடர்ந்து மருது, நம்ம வீட்டுப்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/rk2-12311798521088.jpg",
-   "published": "2026-12-29T05:12:30+00:00",
-   "ts": 1798521150.0,
-   "category": "buzz"
-  },
-  {
    "title": "Dr. Makkal Selvan: Vijay Sethupathi adds honorary doctorate to 16-year acting journey, remembers late father",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQalNJVV9pX3dUVV9yTll5SzZyb3BHSV9GSG5yOEhyNERSeDdyZlFrVkFuM3h3OFJ2b1ZEUk1kQzl5RzNEOFpITjduUDVDXzhNem1rMXBsV2pfQ0hNbHpUdVBEQmFJMS12anRNMjFZZ0hBWFBzb2tnTVZ6U1VGSm0wME9hWnVuYk9FZnFJVEQ1R0g3WWRWX2hBaEYtRUExazh3N2ZTMHNTNFpJSFVCckFDZGE1TTJ2WlBIY2VpOGl1NzFfYTlqQnZjNHIwOWNfankwMlVZUVFncWJNMXNadERJekJ6VjhycXJ2YlE4NlJqOE5mQWFTTFhlVjRoMWQzZzFTUVBaQzRobnlZNzht0gGSAkFVX3lxTE1RQ2JmT3BRVUpRNG80ZVNUQzdEcmtwd1NNU3BIT3dHQ01lSi11MjdwVjZ6clVybGtfNUluQVlZZkV0WVZwTkhlLVlRbUJFN2NSUFFkcGdoY1pXbUs5VzVBaGtKNWNMNGxwM3lkWjc0a1JCU0N0Xy1faFNDMXRzenZvS281Y3didjY3WXlnczZPcFpGanpfNnFMOWNjdUdpck41RXlnQkdpX2hRYmlEbTlwa3dWOUVrd2VZZkM2b1JjWjFWcGJrckhfbGlVMEhsRmUzOEIxLV95eEVoTl9LWGxDSUtJY0o0ckpOYnVyMm81NEw0VVYzemRBcThWOFAxYTFZRTYwd2d1NlhsVHVNQVgxb0E?oc=5",
    "source": "The Statesman",
@@ -793,86 +951,6 @@
    "published": "2026-12-29T04:43:00+00:00",
    "ts": 1798519380.0,
    "category": "buzz"
-  },
-  {
-   "title": "ராம்குமார் போல பிரேம்குமாரும் வரலாறு படைப்பாரா?.. அசரீரி சும்மா அடித்து ஆடப்போகுது!",
-   "url": "https://tamil.filmibeat.com/news/after-ramkumar-its-time-to-premkumar-to-create-box-office-history-with-asareeri-from-new-year-189063.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: இந்தியாவிலேயே தமிழ் சினிமாவில் தான் இந்த ஆண்டு ஏகப்பட்ட வெரைட்டியான நல்ல கதைகளுடன் பல நல்ல படங்கள் வெளியாகி சினிமாவையின் தரத்தை உயர்த்தியுள்ளது. இந்நிலையில், 2027ம் ஆண்டு தொடக்கத்திலேயே பிரேம்குமார் இயக்கத்தில் ஃபகத் ஃபாசில் நடித்துள்ள அசரீரி படம் திரையரங்குகளில் ருத்ர…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/asareeri-11361798518097.jpg",
-   "published": "2026-12-29T04:25:04+00:00",
-   "ts": 1798518304.0,
-   "category": "buzz"
-  },
-  {
-   "title": "என் மனைவி திட்டித்தான் ஒத்துக்கொண்டேன்.. மனம் திறந்து பேசிய விஜய்.. சொன்னதை எல்லாம் கேட்டிருக்காரு!",
-   "url": "https://tamil.filmibeat.com/throw-back-stories/vijays-throwback-video-goes-viral-what-he-said-about-wife-sangeetha-during-thalaivaa-189061.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: விஜய்யும், சங்கீதாவும் பெற்றோர் பார்த்து வைத்து திருமணம் செய்துகொண்டார்கள். திருமணத்துக்கு பின்பு இரண்டு பேரும் நன்றாகவே இருந்தார்கள். ஆனால் சில வருடங்களாக உருவான பிரச்னை பெரிதானதையடுத்து; விஜய்யிடமிருந்து தனக்கு விவாகரத்து வேண்டும் என்று விவாகரத்து மனுத்தாக்கல் செய்து;…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/backthrwo-33361798516396.jpg",
-   "published": "2026-12-29T03:56:01+00:00",
-   "ts": 1798516561.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Love Bite Box Office Collection Day 11: Santhanam Film Drops 54% on Second Monday With Rs 1.04 Crore, India Total Reaches Rs 23.91 Crore",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8wLUdxTjBkX2N6MkQxUEhmMW9iYmotTTBBMFBtSGRQVERaQlp1amVQN3U2d3B0MEN1ZWc4?oc=5",
-   "source": "Howl.Link",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T03:51:00+00:00",
-   "ts": 1798516260.0,
-   "category": "box-office"
-  },
-  {
-   "title": "Irandu Vaanam box office day 4: Vishnu Vishal, Mamitha Baiju's Tamil film earns over three times its openi",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPSnZzYTVsZzVqeUpwV1pDOEMzYjZQeFVDcW5yVk93SjExellHQ05uREJVS0pQdl92RUpIeUd3WlJzNXl1YWNWRUZGLUJudE1MNWtRTFZwMllOTVJ0Vm0xS3BWUjY0Q01MblVtVGlXVEtmNTU4ZUY4VFdGTk5KdWhYamQwV21pbXNtUFJncmtEeGNDTjZBS0xUOUQwSTM4ZkY0MWYtVS15X2lJRG9RZjNDMHhfekQ5c25zZ3p5R0RiTmVDUlFMUDlaQnNuTXcxZmZRSjg5cFFPRWNBck14UjJDRnliSGFNMzdhb0FKWlYwMjRfQWRTXzR6NHVXa2I3Q1NidEZYYkRqRVVNRU8zSkJOc2RhbkhWcTZtakRpZ0pRUG0zZ2V3NGU1X01kNERuWHJRR0lzUWtrRlVmcWs4ZnUwQlo0WGTSAcoCQVVfeXFMTmZmR0dDVnNYOXg0dkV0azVCUWVwanZCdnNmZ0lLTk9WSmJCSmJsLWhGRG13ZUhxUUptaUI5TW5UNEhBby1OMldnWkUtejV0TVUwZG1tdUdwdjlJRkplbHRYTm5WMjlwaGsyNmNneGdjWnJzQ2J5WWQ3RjNJRENkQ21pMmJQQlUyNXdqbzVJZlp3S3E2cXg3RGFDbW1YVGRuZWlPTjNDNGIzaUN6MlhLTVctaVFOUVFJNHc3MzhudThsMXpxQ2xmTy1TM2dfb3NMT0xJeHRJQTRhZlRsanZaTWF2d0Q2bjFqcTNST0hZNUpoNTlpNTFabUNWN0RoQlh6ZkZGNzF5dlFMck85dmwxOVJvNnJYN0NkZW43ZVhLbXVxQ2MwNHdDbFprR2E2RHZIcTNhTVpZcGFLcWZGbm5WTWNfTFExRV9Cem1R?oc=5",
-   "source": "The Economic Times",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T03:44:11+00:00",
-   "ts": 1798515851.0,
-   "category": "box-office"
-  },
-  {
-   "title": "Irandu Vaanam: டூம்ஸ்டே, கிங் படங்களுக்கு மட்டுமல்ல.. ஜனவரி 1 படங்களுக்கும் செக் வைத்த இரண்டு வானம்!",
-   "url": "https://tamil.filmibeat.com/news/8-new-movies-set-to-release-on-jan-1st-2027-facing-big-trouble-with-irandu-vaanam-189059.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: மல்டிவெர்ஸ் டைம்லைன் கதையுடன் பிரம்மாண்டமாக வெளியான டூம்ஸ்டே, ஷாருக்கான் தனது மகளுக்காக பல நூறு கோடி ரூபாயில் எடுத்த கிங் உள்ளிட்ட படங்களுக்கே இரண்டு வானம் செக்மேட் வைத்து உங்களுக்கு எல்லாம் தியேட்டர் இல்லை, கிளம்புங்க பாஸ் என அடித்து விரட்டி உள்ளது. விஷ்ணு விஷால் படம்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/newyear-90921798515488.jpg",
-   "published": "2026-12-29T03:38:28+00:00",
-   "ts": 1798515508.0,
-   "category": "box-office"
-  },
-  {
-   "title": "Tamil Nadu CM Vijay to REUNITE with Ajith Kumar in 'Gladiators'? Rumoured 10-minute cameo report sparks e",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQX3g3d1c4SXhjNm15bFFEZlJiZW9ONE5sUTVHNjYwcnp4YWRubnBZTE9fNllGSnNIR211UnNJWmttczZucGVKOWRWWTZHQ3hoSXp3Tm4zWjlQUWM3b1JkLW41WXlQUHJ4bUdKeDl6TFc4R3V1dmo3STE0Umg2VU5YNHlNU2JxTnU1RzhENndCUXJVeHppSnV6cWdtdmRDQlBCNTJjTFU2QTVUazdQekN2dGR5VmJKdjJBZC1SQ18tNHljdWlFM0k2M29YcVpFaFN5R0Y4X1FqVERmblFJcmhobXBRQVJHTWZ0YlNWZXBzVk1xZXR3R2RGWU9VdDZzLUg0WVBlME82R2JxY3JiZHVub3piY3U4UVJhYVNQNDJtVXFMVktzaXZpZVY4RHdQUdIBswJBVV95cUxNMVhJUnhUTlBQZ1luZFVqU3piRllLSHl6eDJSd1RxS0JtMmVJZXhxVFk1QWI4UDhZNWQ0RmtvRDZhZms5WnR6a3ZTbGRCNE9Tb2YyOERkc2NQR0w4cFVTd0hFbmJ4YV9EbEJzU3daRE5UTmJwOFVrQUZhWVZGOThfWjAtOHBVSjNtazY5NGxvVk1rMDRTbnBwNGVlZk8wakN5cHVobmctd0NNeVp1eERIWlpPNlk3N3otNTJOaXpXS3NsS1Jwbjd5b0dGNXlsS0NRYmlqalFQaWxydXJlLW1rb2pNZ210ZlBJY2c4MWEzMk1oTVpsWDZkMGl4R1pvdlVZV1Ewdnd6TDZKcnJHSllyQjA0cmU5MnByRFdXcm1uUDhDd2Y1VGk3SkVVdmVucF9yQXZZ?oc=5",
-   "source": "The Times of India",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-29T03:33:00+00:00",
-   "ts": 1798515180.0,
-   "category": "buzz"
-  },
-  {
-   "title": "சிவகார்த்திகேயனால் நம்பர் 1 இடத்துக்கு போக முடியாது.. திருப்பூர் சுப்ரமணியம் அதிரடி",
-   "url": "https://tamil.filmibeat.com/heroes/sivakarthikeyan-cannot-become-no-1-hero-tiruppur-subramaniam-takes-a-dig-at-sk-189057.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: சிவகார்த்திகேயன் நடிப்பில் சிவக்குமார் முருகேசன் இயக்கத்தில் சேயோன் படம் உருவாகிவருகிறது. கமல்ஹாசன் இப்படத்தை தயாரித்துவருகிறார். பெரிய எதிர்பார்ப்பை சந்தித்திருக்கும் இப்படம் அடுத்த வருடம் ரிலீஸாகும் என தெரிகிறது. இந்நிலையில் அவர் குறித்து திரையரங்க உரிமையாளர்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/siva-92021798512813.jpg",
-   "published": "2026-12-29T02:54:09+00:00",
-   "ts": 1798512849.0,
-   "category": "buzz"
-  },
-  {
-   "title": "Irandu Vaanam Box Office - இரண்டு வானம் பாக்ஸ் ஆஃபிஸ்.. 4 நாட்கள் வசூல் சூப்பர்",
-   "url": "https://tamil.filmibeat.com/news/irandu-vaanam-box-office-collection-vishnu-vishal-mamitha-baijus-film-earns-39-crore-in-4-days-189055.html",
-   "source": "Filmibeat Tamil",
-   "summary": "சென்னை: விஷ்ணு விஷால், மமிதா பைஜு நடிப்பில் ராம்குமார் இயக்கியிருக்கும் இரண்டு வானம் திரைப்படம் கடந்த 25ஆம் தேதி தியேட்டர்களில் ரிலீஸானது. திபு நினன் தாமஸ் இசையமைத்திருந்தார். படத்துக்கு ஏகோபித்த ஆதரவு கிடைத்திருக்கிறது. வருடத்தின் இறுதியில் தரமான படத்தை கொடுத்திருக்கிறார்…",
-   "image": "https://images.filmibeat.com/ta/img/2026/12/mammi-15331798509054.jpg",
-   "published": "2026-12-29T01:51:39+00:00",
-   "ts": 1798509099.0,
-   "category": "box-office"
   },
   {
    "title": "Kamal Haasan recalls telling Rajinikanth they shouldn't work together anymore 45 years ago, credits split for their superstardom",
@@ -903,26 +981,6 @@
    "published": "2026-12-28T12:52:08+00:00",
    "ts": 1798462328.0,
    "category": "buzz"
-  },
-  {
-   "title": "Tamil cinema looks beyond its next superstar as Vijay exits",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaW1JeFRPUmhOc3paa2pfM0FfUEpoXy1nelJSR1dwd1VmTUljVFN0TWZQb3pxOFhDQ01CNTJQalBiZS1xOFpjcExDSzd6YVcwWnBENmtWUDBkWU9ZN0g4ZnJ5dmpXeE1iUVJDQ1AzNXhSZ2dOcko1UkVrbllaQ3gtYU9fR19sNG0tVjIxU3pvYS0wZEhFeHNEMm9FS1RkVkk0ek5R?oc=5",
-   "source": "NYOOOZ",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-28T10:46:44+00:00",
-   "ts": 1798454804.0,
-   "category": "buzz"
-  },
-  {
-   "title": "King Box Office: Shah Rukh Khan starrer earns a whopping 98.84% from Hindi in opening weekend; Telugu and Tamil contribute just Rs. 1.88 crores combined",
-   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQaW9wRWp6MmgxTEZVclBWSVdBa1JWSTNmNC1YbVhqdEFEellkUEJyR1JITFJQazRyUlItbkhKMnpXR2k5SWU4am9kdEVUejk5eWprTUI3a0FfMkttY2lIMkZEYWNfUENIc2VoaGZMWHhEWlRCNHd0blplMl9zeFN4YkVpWjRZS2JPbUdhZmNwaFhoLXl0YjRLYV9YQjF3V3AtX3F3LUJQMmJwcDBJcldTalFCS2k3LS1ub3BKaVFUUVlvZU1ublVza3VlQ0RHQ1drR0VQMmJPWjFHZHRXaHMyV0RUaThlMFBCWXJtbGE1Rmx3bmp5S0lzaXhhU3Z5ZFp4T25COFpadWNrZE45SDRkdnZWRDdoNVpGTzN0WlB2Vm9uTzY4Z2hzYmJORnVkdEZpM2x6bDBxVndla3PSAcACQVVfeXFMTm90QmU0MTF6cFRjbHFPc3ZoNGI4by16TURBS2kwbHhoVDdPYnJmRTUwTzMzb0xDbnFCZEtMWlRad01jVE9CckNPbzdIWk1HNkR6WVVCQ3A5Z0JfYU1PQlI0ZEIyQWp3YUVWT2FTek9tRC1PTHozUWRxd0dMWDkzTGktRmtsSld6VGZqdHZQdE50ajNXNUROX0p6QlZzUExRYjFPVWFoUUpDZ3l1bnpSR0hxemtyWDRpX1JZX0J4Rm1WdmpIc3B2RGhaY1NHOWl5QVhDVGhId2JwSkgzdmhPc1lqaFNOQTkyWW9wUjZOczRlYURlWlFQOHg5SFVISmo4Nk9fSWk5ZzMtdXhKS0JacHZLdkdSdGhWRWkyT0gzUE1EM29xSVQzbU9vUFBLQWtQQ21BV3ZZemRuODNfWkJKMnE?oc=5",
-   "source": "Bollywood Hungama",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-28T10:00:18+00:00",
-   "ts": 1798452018.0,
-   "category": "box-office"
   },
   {
    "title": "Mamitha Baiju says she's blessed to be a part of Irandu Vaanam, expresses happiness over fans' love and appreciation towards film",
@@ -965,16 +1023,6 @@
    "category": "buzz"
   },
   {
-   "title": "Irandu Vaanam Box Office Collection Day 3: Tamil Film Gains Pace With Weekend Boost, Check Earnings",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNzcyNHA2R3p1MGZrSzl6MGl2bXNZME5sU0xfV0NsaFZGR2xSekRYV2hYSGhMMDEzbGZuZExkd1JZMEhtVExjXzhMUFlvcEU0Mm1JaGtReXBFcDQ5dDRWUnYwM3ZjYndLU19Ea2hpRl9XSTNka0VWbTJuajVpellOemcxSEpGQ0xFUDlnOUZ3T3NWNVVCYS1YV2pkV2ZfWG54SzlLcnI1QlZKX043d1NpcW0zVWg4YnZ2c0hfN3dzRGlLbE4ybGVJTWtTMTZORU1iNjlpYm0zN1B5VjNWcWYzbg?oc=5",
-   "source": "NDTV Profit",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-27T13:17:35+00:00",
-   "ts": 1798377455.0,
-   "category": "box-office"
-  },
-  {
    "title": "‘Monster’: Salman Khan’s next with Vamshi Paidipally gets a title and first look; release date out",
    "url": "https://www.thehindu.com/entertainment/movies/monster-first-look-salman-khan-vamshi-paidipally-nayanthara-vishal-mishra-dil-raju/article71861601.ece",
    "source": "The Hindu",
@@ -1005,46 +1053,6 @@
    "category": "trailers"
   },
   {
-   "title": "Nikitha Movie Release Date Announced – Mamitha Baiju’s Tamil Film to Hit Theatres on 19 February 2027",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzczQ1d0RoSUIxemtkOG9KQUJTSW1CMUk4NEpGamZ6MWU3aGFPb01FS0Y0QlRHSkVSSDcyM3UydDFScFVzMndTMWdHNTZLYnljWkpWeGFHRWlFa0JLbGZtVVpCaGV4VFNQM24xbjJLZGstUdIBd0FVX3lxTE1haWRXR3lTOE5JM1hzemJwRmlxOFplVDBYUmUzb3NRLWc3OUlqdnJybllzYlhVbmJzQ0Z4M1BoeDJsdGtvZ21aUkZUTm5VWFZpZ3lMZWhVb2Y1SUFVdUw0T29IaTdVRzg4UkpiR1RDRExRMTRWUFg0?oc=5",
-   "source": "Kerala TV",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-27T04:13:51+00:00",
-   "ts": 1798344831.0,
-   "category": "casting"
-  },
-  {
-   "title": "Irandu Vaanam OTT Release Date – Netflix Reportedly Secures Streaming Rights of Mamitha Baiju’s Latest Tamil Movie",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZWFowOHlHODJ4QUVkdUoyVF9YNmIxb2ZLQW1zRndmZTJBTG95M1dhNVNrcFZKeXpvQUNZNnJxQUpMalZqZGljS1NHMU1Uek9yaklSMzJDZjBON0tvVk5mZV9FYUZUNzh0aVpHN1hab3FmUdIBd0FVX3lxTE5PUGZNckJTMmtpMUx1X2RoVWsxZUs5QkY2dXNYN3llQV9IczN1RHVHT29YNDRPZmFBamE0ZTcwd0hKUkhmNEJqdktXeTM4eXZUeUQ1bmZvazhibTlMa1BWTXVHRmNsemFPWTRpNlVTdFRRZ1FqaW1J?oc=5",
-   "source": "Kerala TV",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-27T04:12:48+00:00",
-   "ts": 1798344768.0,
-   "category": "ott"
-  },
-  {
-   "title": "Iraandu Vanam box office day 1: Vishnu Vishal, Mamitha Baiju's Tamil film opens on a decent note, mints Rs",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNTzdyTnFjT1dFUi1USDNUN2txQTFES1B1OGRuN0JNVlNoNHR2OTRnakY3V19yMGZNd1VlbkZWUU5EYV9vMkVLY1J3anNKekp4d1lQUkJCbzhhS2MtbTB0Sy01RmxtemYzRzBVajlJdGw0RDJUWVJCd0pHZEdBT2lOYkQ4TGJFR1pMdmdmMmxUNExyOFBnY3JPeEN0ZTRWYTdNalQwUUhlZm5pWDVwTFpSSVB2ZThSTGZ6RWVtWExEa2ZlQ2hScU1OVVBtRXpLSl93QUNFaFA2akF5QTE0NC03Q2hLbmg3aUhjWTJ0M2VCTjJMMzl6ZWh2T1BaVXhTSEEyZ21HZW10aFhRTzJhRF9DcjRKQWRRNVdtZFHSAZ8CQVVfeXFMTmlnN0ZUZXB3ZlFqYWI5M0NOWnViaXNnaDJicU5QLXdOUUlELXNocVM5cGhZc0NhUVAtUHE3OW1PM21yc0w5ZWhTVG9SN0VYSGprSWZQTHJITENxRVZDT0RnRUhOcGxad2ZZcm9xQmFHLXFhNW1OV19LT1Z4UlhPa29reHFxVEN1dWZlcGxFMjEyX28wSk1fb0d1WGNJOTNTbnluTmw3SGJkb256azV2OWlsVzBzT2xCNnJpYzFXZFZtSFJ4dUN4U3ViRkpSUFl1aWtoQVJYS3lRMy1JbnU3YnliU3lCdVh6TVNlTUZ3TDY1cjUzcTNNZE9mVUdySTdRMlcwMUtDSlF6Wk9QdnpMbVVvS3lKMXhuMXkwTE9qbUU?oc=5",
-   "source": "The Economic Times",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-26T06:11:52+00:00",
-   "ts": 1798265512.0,
-   "category": "box-office"
-  },
-  {
-   "title": "Love Bite Box Office Collection Day 8: Santhanam-Aparna Das Film Sees 53% Surge On Christmas, Earns This Amount",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbUNhaVZGQXFoclZudHVzbjhmajNUMlplR29LZHRHSnhGaWRydHZoYURhWXpPeVZYOC1sMWVnd19CdVNMYjJGdjVuTVBsZFRBVzMwaFg3QllzODM4YkF3SmJwZXU4WDE2TEkxX0twWGstZ2lVdlBlTktzTmE1VlFfeEgyd1dGUUxGZ08xWVNhWWVSalB2YW5wUDFydjh3QVBVbUh2cUFZaDN6TXdobHVLOERZX3NrMWJ6aWZZYVViR25LcjVQNVdHeVY3Y2tGaWxQZ1FYd05ab2dkR0lEcDQ4TFdveFJSRlNXV0Q4VzJnSnJPYTM3?oc=5",
-   "source": "NDTV Profit",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-26T05:53:54+00:00",
-   "ts": 1798264434.0,
-   "category": "box-office"
-  },
-  {
    "title": "'Asareeri' tamil movie trailers",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zY0t1UUxPMi12MU0wLWlyV3dYWkl3WHFKaXVDdUZ5cVF3UlN5SWFhS0o1cTh0SlFBcWtNYTRvNXA2dG15NG1jclhGeVU4aUs1Q3ZKVDB4amF5SW1zendHNzVZMG5sWnpnbXd5X1o4cXVibmFuQkRn?oc=5",
    "source": "Movie Crow",
@@ -1053,26 +1061,6 @@
    "published": "2026-12-25T14:25:24+00:00",
    "ts": 1798208724.0,
    "category": "trailers"
-  },
-  {
-   "title": "‘Love Bite’ box office collection Day 7 vs ‘Train’ Day 21: Santhanam’s film earns Rs. 18.15 crore gross i",
-   "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNMDNvRkNpeFNQWWx1NjJzTzhOc2E2TmVpcDl4bDFINGhVM0RTTWJUX2hVRGF4dWd2dTdaN1ZZckltX0JLQUNDcGNYWVdoV0ZSNmZIWlB3YnBBWDZEZ3dDdDU4TlkzYmZtelhXVWZWc0J6YTg3SXRjVU02RFJIcFBGRzN0ZVY5UXp2SFE2OXFoZW1COUdoQ3g1anF3UFJScHRLOW5MMmItRVgtMUJiQ3BXSHU1MjNWMHE2R00wNHNvMlVNN1g1UWFEdmp4aW1ZaENnN01DZzl5cW5nTEhVYWdRTGpjQmQ3b0JYNTBrcmNmTXpvUUZWdy1kNFFiZVBWLW5aOHhGZF9hV0RxQTd4WE1iTWNOaDIzV3djdFU1WEJvRVRwNjc0dlZCM09mYndSam5BZVRHNzlyd3JwcTZtZGlfd3pUUEk2c2h0b0xSX2t3NHVCdHJQSzZ6bkppbVA1RmhqOUZiUGlRM3RkYVJhUXk5UExnVHZOSWNkN0xwbdIBggNBVV95cUxPTHByaWhKQXRPYWk0a25hNHBUWnJuVXdBT01SMDRiTHJwRHdINWxSLXBHRlpBT0NteV9xMkdLREdkYWZqdTlnVFJvN2JDeFRncDNjZ1hqT2pDMXpjRVFsREhEVFlHTm4wd0hOY2VhTnRoS25Od01BSXhDa3FjOXpXeUtFQ3lKbjJOMUpvTkFHcE1YbUdNVlkySnV5ZldVblZuTU5GbHFHUTZnTFRkaTFKYU9SVnYycS16ODRVNm51WEo2X2lIR3IyV3RnUWZ0RTEyLVNnYnpoWXVWU1N2MWlTN0EyVFlCcENpSU5GenpCRXJjSlA1NVV6Uk1RY1N6R1Q0dTNFazV4eEZ5SlNmNWh2UExFYWpDOUY5a2pZakFsRy1DT2xSMmhIT1lQVzZjRTV0NHlmeV9Wekc5UVp6cUNPOUNYWGNQc3NTMFJrRHpCcjBha0JpajNNNlNQNFNDaXFDaGQ3aWZIOEJNdzAtQ0pGSDBGTTJoT242SkoxRHVYUVYtQQ?oc=5",
-   "source": "The Times of India",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-25T01:34:00+00:00",
-   "ts": 1798162440.0,
-   "category": "box-office"
-  },
-  {
-   "title": "Top 10 Tamil Actors with the Highest Box Office Collections in a Single Year - Watch Full Video",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13UElQaXhrZkpwLXZZNXotTEhtVGpnMkxpUDM4UG80LTNfQzV5dmNwMzNBQ0dqcWZTbGhQazVIN3FhU190Mm9fRzhjRGR5aERCa1RIWnNrbnFKdHUtMnRRMjV1ZnZnWXZKZ3pITTZHb3V2Zw?oc=5",
-   "source": "LiveChennai",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-24T18:54:58+00:00",
-   "ts": 1798138498.0,
-   "category": "box-office"
   },
   {
    "title": "Delivery Boy Tamil Movie on Prime Video: Cast, Story and Honest Review Roundup",
@@ -1115,6 +1103,16 @@
    "category": "casting"
   },
   {
+   "title": "Moonwalk (2026) Tamil Movie | Trailer, Release Date & Songs",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlbS01TVNlMUR3SHVIcWFnTU95SjhnUGllNnhmRlhCTEt5RGJDTnFNbXpjakl0YmpPNGxOY1N4UkZaQ25PSnppckR3NzlQa2hjcGw4NHZMLWswRWd6alVB?oc=5",
+   "source": "behindwoods.com",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-24T08:00:00+00:00",
+   "ts": 1798099200.0,
+   "category": "music"
+  },
+  {
    "title": "Moonwalk X Review: What Audiences Are Saying About Prabhudeva And Yogi Babu's Musical Comedy Film",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzFBTTBXX2dXM2VLWnpvWEhSSUNCb0ZtTkkyR1UtZWY2T3NjRUZINUloSHNNNUNNckNFVGp6RFFfejFneW9DbDJZN2s4dm9TWHNIRW9xbFB0UGJmVGFKc05xZWg3dmRUMUx3X1BadjlyeEY1Y1hqQ2MzS0U4b3BndjFscm9ianY1TlRjaTIyOXJMOXlFMFNKbW9WODhBRloxVW0yRUlrbFlVam1jTmp6eTlHTnhBUGVHRHZSeXczSnl1UFYzNEFSMG9kVGlVdXhIZEZMb3E0QzdaNGNa?oc=5",
    "source": "Filmibeat",
@@ -1143,16 +1141,6 @@
    "published": "2026-12-23T06:18:51+00:00",
    "ts": 1798006731.0,
    "category": "buzz"
-  },
-  {
-   "title": "Niram Tamil Movie: Story, Cast, OTT and Honest Review Roundup",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTHVjQ1ZERnpYaXBobU0yWEd1WHhwRU91d2tPanp2NWxGUHd3eEVweVAyeGxmSDM0RHI0QnVwSTJIVk5Well2NHBldW9jcEZacHlQMHMwNkRPaUN3UHFoYm42Tk5pMGZWdFEzdHdR?oc=5",
-   "source": "EkSukoon",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-22T21:45:00+00:00",
-   "ts": 1797975900.0,
-   "category": "reviews"
   },
   {
    "title": "Kirenthi explores the origins of clan deity worship in southern Tamil Nadu",
@@ -1193,16 +1181,6 @@
    "published": "2026-12-18T20:10:14+00:00",
    "ts": 1797624614.0,
    "category": "music"
-  },
-  {
-   "title": "OM Tamil Movie (2026): Release Date, Cast, Ott, Review, Trailer, Story, Box Office Collection",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xdGlTcWtTVEdvSHR5SDBwRWxxdkpaeVd0SWhNc3V1WFMtWE5xOXgxQUJ2Sm9EMnNRTENrU3lVa1NENzJ6eGRub2FOMUxkbVIyQkhTMHd2UGhkdUEzUmFsRURjVHB4ZGRlaHRjOWZB?oc=5",
-   "source": "Filmibeat",
-   "summary": "",
-   "image": "",
-   "published": "2026-12-18T08:00:00+00:00",
-   "ts": 1797580800.0,
-   "category": "box-office"
   }
  ]
 }
